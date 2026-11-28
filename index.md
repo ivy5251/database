@@ -17,13 +17,13 @@ title: Ivy's Emergency Medicine Notes
 ## 症狀導向
 
 > [!section] Chief Complaint
-> - [[14_症狀導向/胸痛]]
-> - [[14_症狀導向/呼吸困難]]
+> - [[15_症狀導向/胸痛]]
+> - [[15_症狀導向/呼吸困難]]
 > - [[腹痛]]
 > - [[06_Neuro/03_頭暈 Dizziness & Vertigo|頭暈 Dizziness]]
 > - [[06_Neuro/02_意識與癲癇/意識改變_AMS|意識改變 AMS]]
-> - [[14_症狀導向/Wheezing與Stridor]]
-> - [[14_症狀導向/水腫與單腳腫]]
+> - [[15_症狀導向/Wheezing與Stridor]]
+> - [[15_症狀導向/水腫與單腳腫]]
 
 > [!section] Resuscitation & Procedures
 > - [[01_流程與處置/初級評估x-ABCDE]]
@@ -99,12 +99,17 @@ title: Ivy's Emergency Medicine Notes
 > - [[10_小兒/小兒Wheezing鑑別]]
 > - [[10_小兒/兒童抗生素使用]]
 
+> [!section] OB/GYN 婦產科
+> - [[13_OBSGYN/子宮外孕 Ectopic Pregnancy]]
+> - [[13_OBSGYN/流產與妊娠滋養層疾病]]
+> - [[13_OBSGYN/妊娠劇吐]]
+> - [[13_OBSGYN/胎盤早期剝離]]
+
 > [!section] Others 其他
-> - [[13_其他/精神科急診]]
-> - [[13_其他/皮疹與藥物過敏]]
-> - [[13_其他/急診影像注意事項]]
-> - [[13_其他/麻醉重點]]
-> - [[13_其他/胎盤早期剝離]]
+> - [[14_其他/精神科急診]]
+> - [[14_其他/皮疹與藥物過敏]]
+> - [[14_其他/急診影像注意事項]]
+> - [[14_其他/麻醉重點]]
 
 ## 學習資源
 - [[01_流程與處置/Tintinalli_索引|Tintinalli 索引]]
