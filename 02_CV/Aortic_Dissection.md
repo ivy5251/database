@@ -18,7 +18,11 @@
 - A：涉及升主動脈（可能進展至弓及胸腹主動脈）
 - B：不涉及升主動脈
 
-### 影像（Heptabase）
+## 診斷
+ADD-RS評估流程
+![](assets/IMG_7850.png)
+
+### 影像
 - 懷疑 aortic dissection ⇒ 做 **CTA of Aorta**
 - **CTA**：只能看清楚大血管，肝臟什麼的都不會比不打藥的清楚
 - **鈣化點**通常出現在血管壁上 ⇒ 從不打藥的地方看
@@ -48,4 +52,4 @@
 （待補）
 
 ## Clinical Pearls
-- [CXR](../03_Chest/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索（見 R1 Checklist）
+- [CXR](../03_Chest/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索

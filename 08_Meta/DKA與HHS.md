@@ -35,24 +35,9 @@
 - DKA、HHS、DM poor control 都有 2 個共同問題：**hyperglycemia、dehydration**
   - 差別在 DKA 身體沒有 insulin，利用 fatty acid 產生 ketone body ⇒ acidosis
   - 酮體：血液驗的 β-hydroxybutyrate（BHB）、尿液驗的 acetoacetic acid；BHB 較快可以測得
-- JBDS：DKA 的病人會**缺水、缺鹽、缺鉀**；typical DKA adult deficits：water 100 mL/kg、Na 7–10 mmol/kg、Cl 3–5 mmol/kg、K 3–5 mmol/kg
+- DKA 的病人會**缺水、缺鹽、缺鉀**；typical DKA adult deficits：water 100 mL/kg、Na 7–10 mmol/kg、Cl 3–5 mmol/kg、K 3–5 mmol/kg
 
 ![DKA／HHS 診斷標準比較](assets/OBN_DKA_1.png)
-
-🖼️ 圖片轉錄（Table 2. Diagnostic criteria for DKA and HHS）
-| 標準 | 嚴重度 | Glucose（mg/dL） | pH | HCO3⁻ | Anion gap | Ketones | BHB（mmol/L） | Mental status |
-|---|---|---|---|---|---|---|---|---|
-| ADA（成人） | Mild | >250 | 7.25–7.30 | 15–18 | >10 | Positive | NA | Alert |
-| | Moderate | >250 | 7.0–7.24 | 10–15 | >12 | Positive | NA | Alert／drowsy |
-| | Severe | >250 | <7.0 | <10 | >12 | Positive | NA | Stupor／coma |
-| JBDS（住院） | — | >200 | <7.3 或 HCO3⁻ <15 | | NA | Positive | >3.0 | NA |
-| ISPAD／NICE（兒童） | Mild | >200 | <7.3 或 HCO3⁻ <15–18 | | NA | ≥2+ | >3.0 | NA |
-| | Moderate | >200 | <7.2 或 HCO3⁻ <10 | | NA | ≥2+ | >3.0 | NA |
-| | Severe | >200 | <7.1 或 HCO3⁻ <5 | | NA | ≥2+ | >3.0 | NA |
-| HHS（ADA） | — | >600 | >7.3 | >15 | Variable | Trace／negative | NA | Stupor／coma | 
-
-
-- ADA guideline 只用 arterial pH；已知有糖尿病的人不需要 glucose >200 mg/dL
 
 ## 治療（OBN）
 - 參考：ADA guideline、英國 JBDS guideline（[JBDS DKA guideline 2023](https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf)）
@@ -62,7 +47,7 @@
 - 原則上 **fluid resuscitation 優先於 insulin**
 
 ### 輸液
-- **DKA**
+- **DKA**：給insulin
   - 選 Normal saline（evidence 上 Lactated Ringer's 是 DKA 更好的選擇，只是多數 guideline 尚未更新）
   - 成人：**有休克** N/S（L-R）500 mL bolus，repeat Q10–15 min for 1 hr；**無休克** N/S（L-R）1000 mL run 1 hr
   - 兒童：初始 30 分鐘內 10 mL/kg（max 75 kg）N/S（L-R），之後依體重與需求維持
@@ -77,23 +62,6 @@
 ![ADA 流程：IV fluids 與 sodium correction](assets/OBN_DKA_3.png)
 
 ![ADA 流程：Euglycemic DKA 的點滴](assets/OBN_DKA_4.png)
-
-🖼️ 圖片轉錄（ADA 流程圖 IV fluids 分支＋投影片註解）
-- Complete initial evaluation：測 capillary glucose 和 serum／urine ketones 確認 hyperglycemia 與 ketonemia／ketonuria；**start IV fluids：0.9% NaCl 1.0 L/hr**
-  - 投影片註解：NS challenge 1000 cc；fluid challenge N/S 20–40 cc/kg
-- 評估 volume status
-  - Severe hypovolemia（沒有 shock）→ 0.9% NaCl 約 1–1.5 L/hr，依臨床評估
-  - Mild hypovolemia → 算 corrected serum Na → 評估 hydration status：Na 高或正常 → **0.45% NaCl 250–500 mL/hr**；Na 低 → **0.9% NaCl 250–500 mL/hr**
-  - Cardiogenic shock → hemodynamic monitoring／pressors
-- 血糖降到 **200 mg/dL** → 改 **5% dextrose with 0.45% NaCl 150–250 mL/hr**
-- 每 2–4 小時驗 electrolytes、BUN、venous pH、creatinine、glucose 直到穩定
-- 投影片註解
-  - 記得用 **Sodium correction for hyperglycemia** 校正
-    - Katz（1973）：Corrected Na = measured Na + 0.016 × (sugar − 100)
-    - Hillier（1999）：Corrected Na = measured Na + 0.024 × (sugar − 100)
-  - 國外 DKA 會在 ICU 監測水分，每小時可給 250–500 cc；急診觀察室擔心監測不易，至少可以減半到每小時 total 120 cc/hr
-  - **Euglycemic DKA**：hyperglycemia 已解決，考慮給含糖點滴：D5S（5% dextrose with 0.9% NaCl）、D5W、D10W
-
 ### Insulin
 - **DKA**
   - 成人：RI 起始 **0.1 U/kg/hr**；目標 FS 每小時降 50 mg/dL、HCO3 每小時 +3 mmol/L，未達標每小時增加 1U；血糖到 **250 mg/dL** 時減量到 **0.05 U/kg/hr**
@@ -153,12 +121,6 @@
 
 ![Bicarbonate](assets/OBN_DKA_9.png)
 
-🖼️ 圖片轉錄（ADA 流程圖 bicarbonate 分支＋Diabetes Care Standards of Care 2024）
-- pH <6.9：NaHCO₃ 100 mEq 稀釋於 400 mL H₂O + 20 mEq KCl，輸注 2 小時；每 2 小時重複直到 pH >7.0；每 2 小時監測 K
-- pH ≥6.9：**不給 HCO₃**
-- Standards of Care 2024：多項研究顯示 DKA 用 bicarbonate 對酸中毒緩解或出院時間沒有差別，一般不建議
-- ⚠️ 原文如此，待查證：文字寫 pH 6.9–7.0 給 50 mmol HCO₃，流程圖寫 pH ≥6.9 不給
-
 ### DKA 的 order 範例
 - 注意 initial fluid replacement 是否完成，該給的水要給
 - **Line 1 RI line**：50U insulin in 500 mL N/S run（體重）mL/hr（＝0.1 U/kg/hr）
@@ -171,10 +133,9 @@
 
 ### DKA resolution 後怎麼辦？
 - **ADA 的 DKA 緩解定義**：臨床症狀改善；血糖 <200 mg/dL；pH >7.3、HCO3⁻ ≥18 mEq/L、anion gap 正常；β-hydroxybutyrate（ketone）正常化
-  - 此時點滴換糖水，RI line 下調到 **0.02–0.05 U/kg/hr**
+  - 此時點滴換糖水，RI line 下調到 **0.02–0.05 U/kg/hr**（改一半的流速）
   - ADA 建議停 IV RI **前 2–4 小時**先打 SC insulin，防止 DKA 復發和反彈高血糖
 - 要停 RI line 改口服 + SC 時，**一定再確認 anion gap 和 β-hydroxybutyrate 是否正常**，以及病人是否還有酮酸中毒症狀
-- 治療不符合預期，重新檢視病人狀況、診斷及用藥
 - **HHS 或 DM poor control**：finger sugar 降到 200–250，hyperglycemia 就解決了
   - 血糖穩定就可以準備讓病人吃；RI 換成 basal 量 0.02–0.05 U/kg/hr（也就是體重/4～體重/2 mL/hr）
   - 先打 SC RI，過 1–2 小時再拿掉 RI line，不然會 rebound hyperglycemia

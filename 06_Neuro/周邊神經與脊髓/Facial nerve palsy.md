@@ -35,5 +35,5 @@
 # Treatment
 ### Tx of Bell's Palsy
 - 口服類固醇
-	- Prednisone 60 mg PO daily for 5 days, followed by a 5-day taper
+	- Prednisone **60 mg PO daily for 5 days**, followed by a 5-day taper
 	- Start early (i.e., within 48–72 hours of symptom onset)
