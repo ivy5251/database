@@ -1,4 +1,4 @@
-# Aortic Dissection
+# Acute Aortic Syndrome
 
 > 📖 **Tintinalli**：[Ch59 Aortic Dissection and Related Aortic Syndromes](https://drive.google.com/file/d/1t6A-MmsP7U-jDnDw8emcWe8hqZrFSSZv/view)
 
@@ -26,6 +26,13 @@ ADD-RS評估流程
 - 懷疑 aortic dissection ⇒ 做 **CTA of Aorta**
 - **CTA**：只能看清楚大血管，肝臟什麼的都不會比不打藥的清楚
 - **鈣化點**通常出現在血管壁上 ⇒ 從不打藥的地方看
+
+
+### Acute Aortic Syndrome的不同型態
+![](assets/Pasted%20image%2020261225112438.jpg)
+
+![](assets/Aortic-Rupture.png)
+
 
 ## Management
 | Type A | Type B |
