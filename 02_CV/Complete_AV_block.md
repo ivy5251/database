@@ -1,9 +1,5 @@
 # Complete AV block
 
-> 📖 **Tintinalli**：[Ch18 › Third-Degree Atrioventricular Block (Complete Heart Block)](https://drive.google.com/file/d/1xBu4lyWYYwagfMeJIdhCzSPhV8H_ALp-/view)｜[Ch33 › Transcutaneous Pacing](https://drive.google.com/file/d/1QTv9b-LA1CbqN6pdfVQvyqFUxLqc7NBV/view)
-
-> Source: Notion「Complete AV block」。原頁只寫到病因。
-
 ## Key Points
 ### 病因
 **Pathologic**
@@ -33,3 +29,13 @@
 
 ## Clinical Pearls
 - Bradycardia 先想酸中毒與高血鉀
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch18 › Third-Degree Atrioventricular Block (Complete Heart Block)](https://drive.google.com/file/d/1xBu4lyWYYwagfMeJIdhCzSPhV8H_ALp-/view)｜[Ch33 › Transcutaneous Pacing](https://drive.google.com/file/d/1QTv9b-LA1CbqN6pdfVQvyqFUxLqc7NBV/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Complete AV block」。原頁只寫到病因。

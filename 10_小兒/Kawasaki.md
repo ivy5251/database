@@ -1,11 +1,8 @@
 # Kawasaki Disease
 
-> 📖 **Tintinalli**：[Ch129 › Kawasaki’s Disease](https://drive.google.com/file/d/1ngaZH4oNslJQSzEbltms04TT6MGy5O2j/view)｜[Ch142 › Kawasaki’s Disease](https://drive.google.com/file/d/12c37xiQpvTcJVFdSaaik5F9di0EgzsfO/view)
-
-> Source: Heptabase「Kawasaki Disease」（參考：[馬偕衛教網站](https://www.mmh.org.tw/child/know_health_view.php?docid=73)）
 > Related: [Fever](../04_Infection/發燒Fever.md)
 
-## Key Points
+## Diagnosis
 
 ### Criteria ⭐️⭐️
 - **發燒五天 ⇒ 必要條件！**
@@ -30,3 +27,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch129 › Kawasaki’s Disease](https://drive.google.com/file/d/1ngaZH4oNslJQSzEbltms04TT6MGy5O2j/view)｜[Ch142 › Kawasaki’s Disease](https://drive.google.com/file/d/12c37xiQpvTcJVFdSaaik5F9di0EgzsfO/view)
+
+### Personal Notes & Sources
+
+> Source: Heptabase「Kawasaki Disease」（參考：[馬偕衛教網站](https://www.mmh.org.tw/child/know_health_view.php?docid=73)）

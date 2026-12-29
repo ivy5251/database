@@ -1,8 +1,12 @@
+---
+aliases: ["HF", "CHF", "心衰竭", "心臟衰竭"]
+type: "disease"
+presentation: ["[[呼吸困難]]"]
+system: ["respiratory", "cardiovascular"]
+status: "draft"
+---
+
 # Heart Failure
-
-> 📖 **Tintinalli**：[Ch53 Acute Heart Failure](https://drive.google.com/file/d/1ecafWC36Yg6reSU2h32b1Px_38-dsdx8/view)
-
-> Source: Notion「Heart Failure(心衰竭)」＋ CV 總頁 DCM；Heptabase「Heart Failure(心衰竭)」「CHF的PE」
 
 ## Key Points
 - Outcome 很差，五年存活率 50%
@@ -16,6 +20,8 @@
 | **A**rrhythmia 心律不整              | **L**abor, loss of medication 出力、停藥 |
 | **R**enal disease 腎病             | **S**tress, shunt 壓力、分流             |
 | **T**hyrotoxicosis 甲狀腺毒症         |                                     |
+
+## Diagnosis
 
 ### CHF 的 PE
 - **JVD、peripheral edema、肝腫大（liver congestion）**
@@ -59,3 +65,18 @@
 ## Clinical Pearls
 - 急性惡化先找 MY HEART FAILS 誘因
 - 相關：[Pulmonary edema](Pulmonary_edema.md)
+
+> [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
+> ![[Related.base#Related]]
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch53 Acute Heart Failure](https://drive.google.com/file/d/1ecafWC36Yg6reSU2h32b1Px_38-dsdx8/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Heart Failure(心衰竭)」＋ CV 總頁 DCM；Heptabase「Heart Failure(心衰竭)」「CHF的PE」

@@ -1,8 +1,5 @@
 # Venous Thromboembolism in Pregnancy
 
-> 📖 **Tintinalli**：[Ch99 Comorbid Disorders in Pregnancy](https://drive.google.com/file/d/1-4ImTbPAEVNEfl61K-SLlsyP-v4gLx4G/view) › [Deep Venous Thrombosis](https://drive.google.com/file/d/1gJo4VrjTGooUuNVLYham8lnvIoNSltoQ/view)｜[Pulmonary Embolism](https://drive.google.com/file/d/1qavGGFUq0ORgh-hWOasopHigpkb77cyR/view)｜[Treatment of DVT and PE](https://drive.google.com/file/d/1yF1uMP9NvybpZIYki8_vBLlA-o544Z7k/view)｜[Treatment of Life-Threatening PE](https://drive.google.com/file/d/1VfgwFHeBSnrGwf3MVJooZEHq8EXoRg5F/view)
-
-> Source: Tintinalli 9th ed. Ch99（p.624–626）
 > Related: [[孕婦內科合併症]]、[[孕婦用藥與放射線]]、[[Pulmonary_Embolism]]、[[DVT與抗凝血藥物]]
 
 ## Overview
@@ -123,3 +120,11 @@
 | Streptokinase | `250,000 U bolus`＋`100,000 U/h` 輸注 24 小時 | 絨毛膜下出血與過敏較多、輸注時間較長 |
 
 - Catheter-directed thrombolysis：再灌流較早，長期肺功能可能比全身性治療好
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch99 Comorbid Disorders in Pregnancy](https://drive.google.com/file/d/1-4ImTbPAEVNEfl61K-SLlsyP-v4gLx4G/view) › [Deep Venous Thrombosis](https://drive.google.com/file/d/1gJo4VrjTGooUuNVLYham8lnvIoNSltoQ/view)｜[Pulmonary Embolism](https://drive.google.com/file/d/1qavGGFUq0ORgh-hWOasopHigpkb77cyR/view)｜[Treatment of DVT and PE](https://drive.google.com/file/d/1yF1uMP9NvybpZIYki8_vBLlA-o544Z7k/view)｜[Treatment of Life-Threatening PE](https://drive.google.com/file/d/1VfgwFHeBSnrGwf3MVJooZEHq8EXoRg5F/view)
+
+> Source: Tintinalli 9th ed. Ch99（p.624–626）

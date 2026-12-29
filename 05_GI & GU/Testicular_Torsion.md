@@ -1,13 +1,11 @@
 # Testicular Torsion
 
-> 📖 **Tintinalli**：[Ch93 › Testicular Torsion](https://drive.google.com/file/d/1gAlaBIJ0bC_uMkWCFWQvYzZzhMe44wSf/view)
-
-> Source: Notion「Testicular Torsion」（小兒外科）
-
 ## Key Points
 - **精索扭轉** → 靜脈回流阻塞 → 血瘀積 → hemorrhagic infarction 的外科急症
 - 小兒外科急症中僅次於闌尾炎
 - 好發 **10–11 歲**（青春期）
+
+## Diagnosis
 
 ### 症狀
 1. 突然睪丸疼痛，**也可能以[腹痛](腹痛.md)表現**
@@ -39,3 +37,13 @@
 
 ## Clinical Pearls
 - 青春期男孩腹痛要檢查睪丸
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch93 › Testicular Torsion](https://drive.google.com/file/d/1gAlaBIJ0bC_uMkWCFWQvYzZzhMe44wSf/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Testicular Torsion」（小兒外科）

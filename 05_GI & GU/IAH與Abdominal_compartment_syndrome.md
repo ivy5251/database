@@ -1,7 +1,5 @@
 # IAH & Abdominal Compartment Syndrome
 
-> Source: Notion「IAH & Abdominal compartment syndrome」（原在 Trauma 底下）
-
 ## Key Points
 - **IAP >20 mmHg** 可定義為 abdominal compartment syndrome
 
@@ -15,6 +13,8 @@
 
 ### 好發情境
 Abdominal hemorrhage、distension、massive ascites、腹部手術後、肝移植後
+
+## Diagnosis
 
 ### 臨床表現
 - **呼吸困難**
@@ -46,3 +46,9 @@ Abdominal hemorrhage、distension、massive ascites、腹部手術後、肝移�
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Personal Notes & Sources
+
+> Source: Notion「IAH & Abdominal compartment syndrome」（原在 Trauma 底下）

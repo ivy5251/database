@@ -1,18 +1,17 @@
 # Atrial Fibrillation
 
-> 📖 **Tintinalli**：[Ch18 › Atrial Fibrillation and Atrial Flutter](https://drive.google.com/file/d/1aI7Ey1Nc4KVft44OjXopS5ONrpDsFvXd/view)｜[Ch23 Defibrillation and Electrical Cardioversion](https://drive.google.com/file/d/1H_mHFlthD_NV9MGjN0wt1nBf3DjEnkWC/view)
-
-> Source: Notion「Atrial Fibrillation」；Heptabase「Atrial Fibrillation」「針對AF病人，要怎麼選擇適合的NOAC?」「因為AF導致中風的病人，什麼時候可以開始吃NOAC?」「2025-11-18（Why AF 要做 TTE?）」
-
 ## Key Points
 - **Irregularly irregular** 最可能的原因
 - 治療目標：**Rate control ＋ Rhythm control ＋ 預防血栓**
+- 為什麼要 rate control？增加 LV filling time ⇒ SV 增加；HR 太快血回不來，還會造成 [肺水腫](Pulmonary_edema.md)
+
+## Diagnosis
+
 - [EKG](EKG判讀.md)：依照 HR 分成 AF with **RVR（>100）**、MVR、SVR（<60）（Heptabase）
 - Why AF 要做 TTE？（Heptabase 2025-11-18）
   1. 評估是否有**潛在性 heart disease**
   2. LVEF 會影響 rate control 的**藥物選擇**
   3. 評估血栓風險
-- 為什麼要 rate control？增加 LV filling time ⇒ SV 增加；HR 太快血回不來，還會造成 [肺水腫](Pulmonary_edema.md)
 
 ## Management
 1. **Rate control（首）**：用「增加 AV block」的藥物
@@ -51,3 +50,13 @@
 
 ## Clinical Pearls
 - WPW + AF 禁用 AV node blockers（見 R1 Checklist）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch18 › Atrial Fibrillation and Atrial Flutter](https://drive.google.com/file/d/1aI7Ey1Nc4KVft44OjXopS5ONrpDsFvXd/view)｜[Ch23 Defibrillation and Electrical Cardioversion](https://drive.google.com/file/d/1H_mHFlthD_NV9MGjN0wt1nBf3DjEnkWC/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Atrial Fibrillation」；Heptabase「Atrial Fibrillation」「針對AF病人，要怎麼選擇適合的NOAC?」「因為AF導致中風的病人，什麼時候可以開始吃NOAC?」「2025-11-18（Why AF 要做 TTE?）」

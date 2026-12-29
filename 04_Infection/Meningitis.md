@@ -1,8 +1,5 @@
 # Meningitis & CNS Infection
 
-> 📖 **Tintinalli**：[Ch174 › Central Nervous System Infections Bacterial Meningitis](https://drive.google.com/file/d/1yTU_F1n21IUx3eASvVD9I1tMIenu8l4H/view)｜[Ch174 › Viral Encephalitis](https://drive.google.com/file/d/16Apni4v-D7HhS4bHD8IIh1Ttza-XIBOd/view)｜[Ch175 › Lumbar Puncture](https://drive.google.com/file/d/1oYU6g7eGgtUgIcTGRC0XdUWV1dGHymLV/view)
-
-> Source: Notion「Meningitis」（原在小兒科底下）；Heptabase「CNS infection」「🔎 CNS infection treatment」「2025-12-12（CSF lactate）」＋ CNS infection 2024 highlights；林口長庚急診 OBN survival guide「[CNS infection protocol](https://lnkemergency.xms.tw/media/4793)」（需登入）
 > Related: [Lines & Procedures](../01_流程與處置/管路與Procedure.md)（LP contraindication）、[05_頭痛](../06_Neuro/05_頭痛.md)
 
 ## Key Points
@@ -10,6 +7,15 @@
 - **跟體溫變化無關的頭痛**更要小心
 - 什麼樣的頭痛需要擔心？無法緩解、越來越痛、痛到早上起來吐
 - **Meningeal sign**：neck stiffness、Kernig's sign、Brudzinski sign
+
+### 致病菌（Heptabase）
+- Viral meningitis：Enterococcus 最多！可是沒有藥醫，所以驗了與沒用 ⚠️ 原文如此，待查證（viral meningitis 卻寫 Enterococcus，可能是 enterovirus 筆誤）
+- Bacterial meningitis
+  - <50：最常見的三隻
+  - >50 y/o 要想到 **Listeria**
+  - 有 head trauma 或是腦部手術 ⇒ 要考慮 GNB、MRSA、Pseudomonas
+
+## Diagnosis
 
 ### CNS infection 症狀（CNS infection 2024 highlight）
 1. Headache（84%）
@@ -30,13 +36,6 @@
   - 可以摸摸看脖子僵不僵硬
   - 症狀：頭痛、噁心、嘔吐…
   - 真的懷疑就做 lumbar puncture
-
-### 致病菌（Heptabase）
-- Viral meningitis：Enterococcus 最多！可是沒有藥醫，所以驗了與沒用 ⚠️ 原文如此，待查證（viral meningitis 卻寫 Enterococcus，可能是 enterovirus 筆誤）
-- Bacterial meningitis
-  - <50：最常見的三隻
-  - >50 y/o 要想到 **Listeria**
-  - 有 head trauma 或是腦部手術 ⇒ 要考慮 GNB、MRSA、Pseudomonas
 
 ### CSF lactate：causes of elevated lactate（Heptabase 2025-12-12）
 - 代表腦部有能量在被消耗掉
@@ -145,3 +144,13 @@
 
 ## Clinical Pearls
 - 不要為了等 LP 或 CT 延遲抗生素（原筆記：LP 後馬上給）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch174 › Central Nervous System Infections Bacterial Meningitis](https://drive.google.com/file/d/1yTU_F1n21IUx3eASvVD9I1tMIenu8l4H/view)｜[Ch174 › Viral Encephalitis](https://drive.google.com/file/d/16Apni4v-D7HhS4bHD8IIh1Ttza-XIBOd/view)｜[Ch175 › Lumbar Puncture](https://drive.google.com/file/d/1oYU6g7eGgtUgIcTGRC0XdUWV1dGHymLV/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Meningitis」（原在小兒科底下）；Heptabase「CNS infection」「🔎 CNS infection treatment」「2025-12-12（CSF lactate）」＋ CNS infection 2024 highlights；林口長庚急診 OBN survival guide「[CNS infection protocol](https://lnkemergency.xms.tw/media/4793)」（需登入）

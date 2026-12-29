@@ -5,6 +5,8 @@ topics:
   - "[[04_癲癇 Seizure]]"
 source: American College of Surgeons
 date: 2026-11-19
+aliases: ["Seizure prevention in TBI", "TBI seizure prophylaxis", "外傷後癲癇預防", "Early PTS prevention"]
+status: reviewing
 ---
 > [!qa] Ｑ：所有TBI的病人都要使用anti-seizure agent嗎？
 

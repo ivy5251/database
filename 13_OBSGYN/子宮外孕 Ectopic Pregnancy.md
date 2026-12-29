@@ -1,7 +1,3 @@
-
-> 📖 **Tintinalli**：[Ch98 Ectopic Pregnancy and Emergencies in the First 20 Weeks of Pregnancy](https://drive.google.com/file/d/1XYpyYqakhX8g8gNHZhpDvrv-F6hU2uig/view) › [Pregnancy Testing](https://drive.google.com/file/d/1wbPwOEZSE6505ykukkHVr9bovdEDIKdo/view)
-
-> Source: Tintinalli 9th ed. Ch98（p.615–620）
 > Related: [[流產與妊娠滋養層疾病]]、[[妊娠劇吐]]、[[腹痛]]、[[POCUS]]、[[胎盤早期剝離]]
 
 ## Overview
@@ -334,3 +330,11 @@ flowchart TD
 | 不穩定、懷疑 ectopic                                         | 急救、緊急會診、手術                     |
 | 穩定、β-hCG 高於 discriminatory zone、空子宮（不論有無其他 ectopic 發現） | 視為 ectopic → **急診會診婦產科**       |
 | 穩定、β-hCG 低於 discriminatory zone、超音波 indeterminate      | 急診會診，或出院後 **2 天**回診複查並重驗 β-hCG |
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch98 Ectopic Pregnancy and Emergencies in the First 20 Weeks of Pregnancy](https://drive.google.com/file/d/1XYpyYqakhX8g8gNHZhpDvrv-F6hU2uig/view) › [Pregnancy Testing](https://drive.google.com/file/d/1wbPwOEZSE6505ykukkHVr9bovdEDIKdo/view)
+
+> Source: Tintinalli 9th ed. Ch98（p.615–620）

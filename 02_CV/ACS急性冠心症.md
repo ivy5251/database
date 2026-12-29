@@ -1,8 +1,5 @@
 # Acute Coronary Syndrome (ACS)
 
-> 📖 **Tintinalli**：[Ch49 Acute Coronary Syndromes](https://drive.google.com/file/d/1ez2KlnukcroahyngGtQyv2os8ghmjIHP/view)｜[Ch49 › Electrocardiography](https://drive.google.com/file/d/1EFhbf1eh1TjSFw78NiQdi2_1YczthjYU/view)｜[Ch48 Chest Pain](https://drive.google.com/file/d/1uXHAWfGnHVxVqiK-AIN7so5yijk_njIy/view)
-
-> Source: Notion「急性冠心症(ACS)」；Heptabase「有哪些症狀是noncardiac pain」「Symptoms commonly associated with myocardial ischemia」「Mechanical」「Arrhythmic」「啟動STEMI⇒做cath」「Takotsubo cardiomyopathy」「章魚壺心肌症」「什麼時候懷疑Takotsubo cardiomyopathy?」；林口長庚急診 OBN survival guide「[Troponin I f/u 原則](https://lnkemergency.xms.tw/media/1315)」「[MI 用藥須知](https://lnkemergency.xms.tw/media/1317)」（需登入）
 > Related: [EKG判讀](EKG判讀.md)、[胸痛](../15_症狀導向/胸痛.md)、[Pacemaker, ICD & LVAD](Pacemaker_ICD_LVAD.md)
 
 ## Key Points
@@ -10,6 +7,8 @@
 - 怎麼區分？
   - NSTEMI、STEMI 會 cardiac enzyme 高
   - STEMI 的心電圖表現明顯；UA、NSTEMI 不明顯、不 specific
+
+## Diagnosis
 
 ### 哪些症狀是 noncardiac pain（Heptabase）
 - Pleuritic
@@ -83,6 +82,8 @@
 3. Dobutamine + Echo
 4. CTA（少用）
 5. **CAG（gold standard）**：70% stenosis 是需要治療的標準
+
+## 併發症與相關疾病
 
 ### ACS 併發症（Heptabase）
 - **Mechanical**：acute [heart failure](Heart%20Failure.md), cardiogenic [shock](../04_Infection/Shock.md), mitral valve dysfunction from papillary muscle rupture or dysfunction, left ventricular aneurysms, free wall rupture, ventricular septal defect, aneurysm, pseudoaneurysm
@@ -207,3 +208,13 @@
 
 ## Clinical Pearls
 - CKMB 可偵測 re-infarction（Troponin 要 2 週才降）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch49 Acute Coronary Syndromes](https://drive.google.com/file/d/1ez2KlnukcroahyngGtQyv2os8ghmjIHP/view)｜[Ch49 › Electrocardiography](https://drive.google.com/file/d/1EFhbf1eh1TjSFw78NiQdi2_1YczthjYU/view)｜[Ch48 Chest Pain](https://drive.google.com/file/d/1uXHAWfGnHVxVqiK-AIN7so5yijk_njIy/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「急性冠心症(ACS)」；Heptabase「有哪些症狀是noncardiac pain」「Symptoms commonly associated with myocardial ischemia」「Mechanical」「Arrhythmic」「啟動STEMI⇒做cath」「Takotsubo cardiomyopathy」「章魚壺心肌症」「什麼時候懷疑Takotsubo cardiomyopathy?」；林口長庚急診 OBN survival guide「[Troponin I f/u 原則](https://lnkemergency.xms.tw/media/1315)」「[MI 用藥須知](https://lnkemergency.xms.tw/media/1317)」（需登入）

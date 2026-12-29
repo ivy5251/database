@@ -19,7 +19,7 @@
 
 ### 不同機轉有不同的治療方式
 - **Thrombosis** → 用 anti-platelet
-- **Embolic** → 用 anti-coagulation（NOAC）：因 AF 導致中風什麼時候開始吃 NOAC、NOAC 選擇 → 見 [Atrial Fibrillation](../../02_CV/Atrial_Fibrillation.md)
+- **Embolic** → 用 anti-coagulation（NOAC）：因 AF 導致中風什麼時候開始吃 NOAC、NOAC 選擇 → 見 [Atrial Fibrillation](../02_CV/Atrial_Fibrillation.md)
 
 ### Spontaneous ICH
 - 血壓控制目標：**<140**（若本身的 SBP：150–220）

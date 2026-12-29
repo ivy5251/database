@@ -1,11 +1,6 @@
 # Pediatric Vomiting & AGE
 
-> 📖 **Tintinalli**：[Ch131 Vomiting, Diarrhea, and Dehydration in Infants and Children](https://drive.google.com/file/d/1fi-azQhnYWnLUJZLQzpVLw7eorkxIL9J/view)
-
-> Source: 合併自 Notion「小孩噁心嘔吐怎麼辦？」＋「AGE」
-> 參考：UpToDate — Approach to the infant or child with nausea and vomiting
-
-## Key Points
+## Diagnosis
 ### PE
 **腹部**
 - **Intestinal obstruction**：聽不到腸音或 high-pitched bowel sounds、嚴重腹痛、**膽汁性嘔吐（bilious）**、可見腸型
@@ -46,3 +41,17 @@
 
 ## Clinical Pearls
 - 膽汁性嘔吐是 intestinal obstruction 的線索；IHPS 不會吐膽汁
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch131 Vomiting, Diarrhea, and Dehydration in Infants and Children](https://drive.google.com/file/d/1fi-azQhnYWnLUJZLQzpVLw7eorkxIL9J/view)
+
+### Guidelines & Papers
+
+> 參考：UpToDate — Approach to the infant or child with nausea and vomiting
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion「小孩噁心嘔吐怎麼辦？」＋「AGE」

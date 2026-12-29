@@ -1,5 +1,3 @@
-> 📖 **Tintinalli**：[Ch172 › Acute Peripheral Neuropathies](https://drive.google.com/file/d/1sHnldXcKVSEUm3wfQ171pbkdZfMoAjJD/view)｜[Ch172 › Distinguishing Central and Peripheral Lesions](https://drive.google.com/file/d/129tJMukYWNDnIi3eFWDemgmFUa8HFmPu/view)
-
 ![250](assets/Pasted%20image%2020261007083133.png)
 
 > 口令動作：**用力閉眼、眼睛往上看、露齒微笑**
@@ -37,3 +35,9 @@
 - 口服類固醇
 	- Prednisone **60 mg PO daily for 5 days**, followed by a 5-day taper
 	- Start early (i.e., within 48–72 hours of symptom onset)
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch172 › Acute Peripheral Neuropathies](https://drive.google.com/file/d/1sHnldXcKVSEUm3wfQ171pbkdZfMoAjJD/view)｜[Ch172 › Distinguishing Central and Peripheral Lesions](https://drive.google.com/file/d/129tJMukYWNDnIi3eFWDemgmFUa8HFmPu/view)

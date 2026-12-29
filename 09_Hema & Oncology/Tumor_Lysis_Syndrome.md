@@ -1,13 +1,8 @@
 # Tumor Lysis Syndrome (TLS)
 
-> Source: 林口長庚急診 OBN survival guide「Tumor lysis syndrome 診斷及治療」
 > Related: [高血鉀](../07_Nephro/高血鉀.md)、[化療與免疫療法血液副作用](化療與免疫療法血液副作用.md)、[Anemia與TTP](Anemia與TTP.md)
 
 ## Key Points
-- **血癌最近做化療又突然 AKI** ⇒ 一定要想到 Tumor lysis syndrome！記得加驗 **LDH**！
-- 或是**新發現 hyperleukocytosis** 的 case（定義：**WBC >10 萬/µL**）
-- 表現：**高鉀 + 高磷 + 高尿酸 + 低鈣 + AKI**
-
 ![Tumor lysis syndrome](assets/OBN_TLS_1.png)
 
 🖼️ 圖片轉錄：癌症治療讓 lymph node 等處的癌細胞崩解，細胞內容物釋放到血中 ⇒ **K、P、uric acid 上升，Ca 下降** ⇒ 臨床異常：腎損傷與腎衰竭、心律不整、肌肉抽筋無力、seizure
@@ -20,6 +15,12 @@
   - **Purine nucleic acids** → hypoxanthine → xanthine → **↑ uric acid**（xanthine oxidase 催化，**allopurinol** 抑制這兩步）→ allantoin（**uricase／rasburicase** 催化）
   - **↑ Phosphorus** → 和 Ca 結合成 calcium phosphate → **↓ Calcium**（腦：seizure）；calcium phosphate 和 uric acid 傷腎
   - Lactate 和其他代謝物
+
+## Diagnosis
+
+- **血癌最近做化療又突然 AKI** ⇒ 一定要想到 Tumor lysis syndrome！記得加驗 **LDH**！
+- 或是**新發現 hyperleukocytosis** 的 case（定義：**WBC >10 萬/µL**）
+- 表現：**高鉀 + 高磷 + 高尿酸 + 低鈣 + AKI**
 
 ## Management
 - **IV hydration + 降尿酸**；severe AKI with AEIOU 要考慮**洗腎**
@@ -73,3 +74,9 @@
 
 ## Clinical Pearls
 - 血癌化療後 AKI → 想 TLS，加驗 LDH
+
+## References
+
+### Courses & Workshops
+
+> Source: 林口長庚急診 OBN survival guide「Tumor lysis syndrome 診斷及治療」

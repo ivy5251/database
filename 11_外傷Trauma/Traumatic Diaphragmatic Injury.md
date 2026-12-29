@@ -1,7 +1,5 @@
 # Traumatic Diaphragmatic Injury（創傷性橫膈膜損傷）
 
-> 📖 **Tintinalli**：[Ch261 › Pulmonary Trauma](https://drive.google.com/file/d/1u1I0OdHCRACU8CWsrDO2QCuTXvMmyYxO/view)（Diaphragmatic Injury 小節）｜[Ch263 › Diaphragmatic Injuries](https://drive.google.com/file/d/1o745EabTF1Q-xbZJR5_TbikaizRbL2-D/view)｜[Ch264 › Trauma to the Flank and Buttocks](https://drive.google.com/file/d/13cgOckx7fP_a0zKOIuZCaA7K5KbDbYH3/view)
-> Source: Jensen LR et al.「Traumatic Diaphragmatic Injuries in Blunt and Penetrating Trauma in a European Trauma Centre」Langenbeck's Arch Surg 2026;411:299（[doi](https://doi.org/10.1007/s00423-026-04169-1)）
 > Related: [胸部外傷](../11_外傷Trauma/胸部外傷.md)（Rib fracture、Hemothorax 手術適應症）、[Trauma Overview](../11_外傷Trauma/Trauma總論.md)（腹部外傷）
 
 ## Key Points
@@ -83,3 +81,13 @@
 
 ## Clinical Pearls
 - **右側 penetrating TDI 的 NOM 選擇條件**：EAST 2018 和 StatPearls 都沒有給出明確條件（待確認：院內做法，問外傷科 VS）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch261 › Pulmonary Trauma](https://drive.google.com/file/d/1u1I0OdHCRACU8CWsrDO2QCuTXvMmyYxO/view)（Diaphragmatic Injury 小節）｜[Ch263 › Diaphragmatic Injuries](https://drive.google.com/file/d/1o745EabTF1Q-xbZJR5_TbikaizRbL2-D/view)｜[Ch264 › Trauma to the Flank and Buttocks](https://drive.google.com/file/d/13cgOckx7fP_a0zKOIuZCaA7K5KbDbYH3/view)
+
+### Guidelines & Papers
+
+> Source: Jensen LR et al.「Traumatic Diaphragmatic Injuries in Blunt and Penetrating Trauma in a European Trauma Centre」Langenbeck's Arch Surg 2026;411:299（[doi](https://doi.org/10.1007/s00423-026-04169-1)）

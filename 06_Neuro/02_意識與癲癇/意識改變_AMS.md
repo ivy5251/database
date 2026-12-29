@@ -1,7 +1,5 @@
 # Altered Mental Status
 
-> 📖 **Tintinalli**：[Ch168 Altered Mental Status and Coma](https://drive.google.com/file/d/1f2jadqzvgObFGg30wwJdwxCipj2pHYG3/view)
-
 ## Key Points
 ### ⭐ AEIOU TIPS
 | | |
@@ -86,3 +84,9 @@
 
 ## Clinical Pearls
 - 意識改變是休克灌流不足最早的表現（見 [Shock](../../04_Infection/Shock.md)）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch168 Altered Mental Status and Coma](https://drive.google.com/file/d/1f2jadqzvgObFGg30wwJdwxCipj2pHYG3/view)

@@ -1,9 +1,5 @@
 # DKA & HHS
 
-> 📖 **Tintinalli**：[Ch225 Diabetic Ketoacidosis](https://drive.google.com/file/d/1FXeHaGiCrE73zVDQhJ8Hie_TW0dydosU/view)｜[Ch227 Hyperosmolar Hyperglycemic State](https://drive.google.com/file/d/1_AukpGY-HsPAbLarUHoGvu9opS-DNe8a/view)
-
-> Source: Heptabase「DKA」「2025-12-22（EDKA）」；林口長庚急診 OBN survival guide「[DKA/HHS 正確診斷/治療/resolution 如何處理](https://lnkemergency.xms.tw/media/1299)」
-
 ## 誘發因子（Heptabase）
 - DKA 的誘發因子（**6I**）
   - Insulin deficiency
@@ -14,7 +10,7 @@
   - Intoxication（酒精、藥物）
 - SGLT2 造成 EDKA（sugar 不高）（Heptabase 2025-12-22）
 
-## 診斷
+## Diagnosis
 - **診斷 DKA／HHS 請先確認病人整體狀況，只照 lab 數字診斷病人是很危險的**
   - 如：septic shock 的病人可同時有血糖高 + 代謝性酸中毒 + poor intake ketosis
   - 許多單純 DM poor control 被上 RI line，一下就低血糖，這對病人有害！
@@ -149,3 +145,13 @@
 ## Clinical Pearls
 - 高血糖不會死人，但低血鉀會；finger show high 沒有 lab 不要 bolus RI（OBN）
 - DKA 的 acidosis 比 ketosis 先消失：不酸了但酮體還高，RI 要繼續、繼續 NPO（OBN）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch225 Diabetic Ketoacidosis](https://drive.google.com/file/d/1FXeHaGiCrE73zVDQhJ8Hie_TW0dydosU/view)｜[Ch227 Hyperosmolar Hyperglycemic State](https://drive.google.com/file/d/1_AukpGY-HsPAbLarUHoGvu9opS-DNe8a/view)
+
+### Personal Notes & Sources
+
+> Source: Heptabase「DKA」「2025-12-22（EDKA）」；林口長庚急診 OBN survival guide「[DKA/HHS 正確診斷/治療/resolution 如何處理](https://lnkemergency.xms.tw/media/1299)」

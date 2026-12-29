@@ -1,13 +1,11 @@
 # Cardiac Tamponade
 
-> 📖 **Tintinalli**：[Ch55 › Nontraumatic Cardiac Tamponade](https://drive.google.com/file/d/1fbLS8ROC-s7ycXosS0zDb4sGTqtxe3jy/view)｜[Ch34 Pericardiocentesis](https://drive.google.com/file/d/11kFW7j8Ujad_b1zf_QZvV3Wn2AnqYy0T/view)
-
-> Source: 合併自 Notion「Cardiac Tamponade」（醫學筆記）＋「Cardiac Tamponade 心包填塞」（醫學小筆記，POCUS）＋「pulsus paradoxus」；Heptabase「Cardiac Temponade」
-
 ## Key Points
 > 💡 Pericardial effusion 的 **fluid 量 ≠ 壓力**（tamponade 嚴重程度）！
 
 ![Tamponade 示意](assets/Tamponade_示意.png)
+
+## Diagnosis
 
 ### Beck's triad（臨床上容易觀察）
 1. **Muffled heart sound**
@@ -45,3 +43,13 @@
 ## Clinical Pearls
 - 積液量不等於嚴重度，要看壓力（echo 看 RA/RV collapse）
 - 鑑別：[Constrictive Pericarditis](Constrictive_Pericarditis.md) 是 Kussmaul sign
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch55 › Nontraumatic Cardiac Tamponade](https://drive.google.com/file/d/1fbLS8ROC-s7ycXosS0zDb4sGTqtxe3jy/view)｜[Ch34 Pericardiocentesis](https://drive.google.com/file/d/11kFW7j8Ujad_b1zf_QZvV3Wn2AnqYy0T/view)
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion「Cardiac Tamponade」（醫學筆記）＋「Cardiac Tamponade 心包填塞」（醫學小筆記，POCUS）＋「pulsus paradoxus」；Heptabase「Cardiac Temponade」

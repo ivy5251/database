@@ -1,8 +1,5 @@
 # Fever
 
-> 📖 **Tintinalli**：[Ch87 › Fever](https://drive.google.com/file/d/1jt9GVFuOf7LCEXoBt0EAvvPC1slit1ZI/view)
-
-> Source: Heptabase「Fever🔑」（內容與 for PGY 的臨床筆記 highlight 相同）「術後發燒5W」「Fever of Unknown Origin (FUO)」「FUO要抽的血」
 > Related: [感染總論與流感](感染總論與流感.md)、[Antibiotics](抗生素.md)、[Meningitis](Meningitis.md)、[Febrile Neutropenia](Febrile_Neutropenia.md)
 
 ## Key Points
@@ -27,7 +24,7 @@
 ## Management
 
 ### Fever survey
-- 常規抽血（CBC/DC、Cr、**ALT**、Na、K）、B/C 2 套（2 套為優）、U/A（urine routine）、U/C、[CXR](../03_Chest/Chest_X-Ray判讀.md)、sputum culture
+- 常規抽血（CBC/DC、Cr、**ALT**、Na、K）、B/C 2 套（2 套為優）、U/A（urine routine）、U/C、[CXR](../03_Chest/Investigations/Chest_X-Ray判讀.md)、sputum culture
 - Influenza A+B（選 antigen）跟 COVID（選 SRAS-Covid-Ag）視情況驗（有症狀再驗即可）
 - CRP（不一定要驗，我自己不太 routine 驗；小兒的話建議驗，因為 mycoplasma，WBC 可能還好但 CRP 會高，可以當追蹤指標）；lactate & procalcitonin（septic shock 或看起來很 toxic 的再驗即可）
 - 記得換抗生素
@@ -94,3 +91,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch87 › Fever](https://drive.google.com/file/d/1jt9GVFuOf7LCEXoBt0EAvvPC1slit1ZI/view)
+
+### Personal Notes & Sources
+
+> Source: Heptabase「Fever🔑」（內容與 for PGY 的臨床筆記 highlight 相同）「術後發燒5W」「Fever of Unknown Origin (FUO)」「FUO要抽的血」

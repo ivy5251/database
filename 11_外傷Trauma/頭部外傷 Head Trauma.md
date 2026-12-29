@@ -1,9 +1,6 @@
-
-> 📖 **Tintinalli**：[Ch257 Head Trauma](https://drive.google.com/file/d/1tuoA-X0-J_u8NK3dlwaUai0xPfav4RPZ/view)
-
 > Related: [Trauma總論](Trauma總論.md)（頭部外傷：ICP monitoring、CRASH-3、TTM）、[IICP](../06_Neuro/頭痛與顱內壓/IICP.md)、[01_中風Stroke](../06_Neuro/01_中風Stroke.md)（Hemorrhagic stroke CT、ICH 原因表）
 
-## Key Points
+## Diagnosis
 
 ### 什麼時候要做 Brain CT？
 - Loss of consciousness
@@ -75,7 +72,7 @@ Racoon eye, Battle sign, discharge from ears and noses
   - Loading dose：前 10 分鐘 1 g
   - 之後 8 hr 也是 1 g
 
-![Seizure prevention in TBI](../卡片/Seizure%20prevention%20in%20TBI.md)
+![Seizure prevention in TBI](../卡片/所有%20TBI%20病人都需要預防性使用抗癲癇藥物嗎？.md)
 
 
 ## Disposition
@@ -83,3 +80,12 @@ Racoon eye, Battle sign, discharge from ears and noses
 
 ## Clinical Pearls
 （待補）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch257 Head Trauma](https://drive.google.com/file/d/1tuoA-X0-J_u8NK3dlwaUai0xPfav4RPZ/view)

@@ -1,9 +1,5 @@
 # Acute Aortic Syndrome
 
-> 📖 **Tintinalli**：[Ch59 Aortic Dissection and Related Aortic Syndromes](https://drive.google.com/file/d/1t6A-MmsP7U-jDnDw8emcWe8hqZrFSSZv/view)
-
-> Source: Notion「Aortic Dissection」（原在 Trauma 底下）；Heptabase「胸痛」「Aorta」
-
 ## Key Points
 ### 分類
 ![Aortic dissection 分類](assets/AorticDissection_分類.png)
@@ -18,7 +14,7 @@
 - A：涉及升主動脈（可能進展至弓及胸腹主動脈）
 - B：不涉及升主動脈
 
-## 診斷
+## Diagnosis
 ADD-RS評估流程
 ![](assets/IMG_7850.png)
 
@@ -27,12 +23,10 @@ ADD-RS評估流程
 - **CTA**：只能看清楚大血管，肝臟什麼的都不會比不打藥的清楚
 - **鈣化點**通常出現在血管壁上 ⇒ 從不打藥的地方看
 
-
 ### Acute Aortic Syndrome的不同型態
 ![](assets/Pasted%20image%2020261225112438.jpg)
 
 ![](assets/Aortic-Rupture.png)
-
 
 ## Management
 | Type A | Type B |
@@ -59,4 +53,14 @@ ADD-RS評估流程
 （待補）
 
 ## Clinical Pearls
-- [CXR](../03_Chest/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索
+- [CXR](../03_Chest/Investigations/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch59 Aortic Dissection and Related Aortic Syndromes](https://drive.google.com/file/d/1t6A-MmsP7U-jDnDw8emcWe8hqZrFSSZv/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Aortic Dissection」（原在 Trauma 底下）；Heptabase「胸痛」「Aorta」

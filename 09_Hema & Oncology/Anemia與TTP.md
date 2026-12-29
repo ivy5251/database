@@ -1,9 +1,10 @@
 # Hemolytic Anemia & TTP
 
-> Source: 林口長庚急診 OBN survival guide「Hemolytic anemia 的鑑別診斷，與何時要想到 TTP」（[原文](https://lnkemergency.xms.tw/p/anemia)，需登入）
 > Related: [輸血](輸血.md)、[化療與免疫療法血液副作用](化療與免疫療法血液副作用.md)、[TIC外傷性凝血病變](../11_外傷Trauma/TIC外傷性凝血病變.md)
 
-## 貧血 work-up 怎麼驗
+## Diagnosis
+
+### 貧血 work-up 怎麼驗
 - **CBC/DC**
 - **排除 DIC**：PT、aPTT、D-dimer、FDP、Fibrinogen（很嚴重的 DIC 才會看到 fibrinogen 下降，表示 outcome 不佳）
 - **懷疑溶血**
@@ -18,8 +19,8 @@
 - **血液抹片**：peripheral blood smear／RBC morphology
 - 懷疑造血原料不足：B12、folate、Iron & TIBC
 
-## 溶血鑑別：AIHA、DIC、TMA
-### Anemia + thrombocytopenia 的思路
+### 溶血鑑別：AIHA、DIC、TMA
+#### Anemia + thrombocytopenia 的思路
 🖼️ 圖片轉錄（OBN 流程圖）
 1. 先確定有沒有 **hemolytic anemia**：bilirubin T/I、reticulocyte、LDH 會上升（haptoglobin 會下降，但檢驗時間較久，臨床即時判斷角色較少）
 2. 分 **MAHA 還是 AIHA**
@@ -41,7 +42,7 @@
   - PT/aPTT↑、D-dimer↑、fibrinogen↓ → **DIC**
   - GOT/GPT↑ → **HELLP syndrome**
 
-### 不是 AIHA、不是 DIC，就要想到 TMA
+#### 不是 AIHA、不是 DIC，就要想到 TMA
 TMA 包含 TTP、HUS、atypical HUS
 - **TMA**：血管內皮異常導致 microvascular thrombosis；是**病理診斷**，可能只發生在特定部位
 - **MAHA**：非免疫性，描述血球經過血管時被破壞造成的溶血性貧血
@@ -50,7 +51,7 @@ TMA 包含 TTP、HUS、atypical HUS
 - **Shiga-toxin associated HUS**：shiga toxin 活化血小板凝集、卡在內皮細胞，vWF 沒辦法被切成有用的樣子
 - **Atypical HUS**：其他因素（懷孕、藥物、免疫、癌症、idiopathic）造成補體不正常活化
 
-### DIC、TTP、ITP、AIHA 怎麼分？
+#### DIC、TTP、ITP、AIHA 怎麼分？
 ![ITP、TTP、DIC、AIHA 比較](assets/OBN_Anemia_3.png)
 
 🖼️ 圖片轉錄
@@ -110,3 +111,9 @@ TMA 包含 TTP、HUS、atypical HUS
 ## Clinical Pearls
 - 不是 AIHA、不是 DIC 的溶血 → 想 TMA（TTP、HUS、aHUS）
 - TTP 不要輸血小板
+
+## References
+
+### Courses & Workshops
+
+> Source: 林口長庚急診 OBN survival guide「Hemolytic anemia 的鑑別診斷，與何時要想到 TTP」（[原文](https://lnkemergency.xms.tw/p/anemia)，需登入）

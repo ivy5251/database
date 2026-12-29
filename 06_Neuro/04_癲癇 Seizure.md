@@ -1,8 +1,6 @@
 # Seizure & Status Epilepticus
-> 📖 **Tintinalli**：[Ch171 Seizures and Status Epilepticus in Adults](https://drive.google.com/file/d/1Q-NaJYQeOyHw6Y9u3FwWu-8P9dg7sFLu/view)
 
-> Source: 合併自 Notion「Seizure」（小兒科）＋ POMD「Epilepsy (Seizure)」（空白頁）；Heptabase「Seizure：找原因」「Early onset post-stroke seizure」「late-onset Post-stroke seizure」「出血造成的seizure」「Seizure的預防(ASM)」。熱痙攣見 [Febrile_Seizure](../10_小兒/Febrile_Seizure.md)。
-> Source（補充）：ANLS 癲癇課程投影片翻拍（2026/03/28）——SE 分期與 Stage I–III 用藥。
+> 熱痙攣見 [Febrile_Seizure](../10_小兒/Febrile_Seizure.md)。
 
 ## Key Points
 ### 名詞
@@ -34,8 +32,10 @@
   - Q：在腦部哪些位置 abnormality 較容易有 seizure？A：**cortical（皮質）**
 - CAA 也可以是 seizure 的 etiology（見 [01_中風Stroke](01_中風Stroke.md)）
 
-## Survey
-### Seizure：找原因（Heptabase）
+## Diagnosis
+
+### Survey
+#### Seizure：找原因（Heptabase）
 - 在病房遇到 seizure ⇒ 有沒有**「醒」**，因為要排除 **status**
 - History：要先排除 head trauma！
 - Lab：CBC、electrolytes（**Na、Ca、Mg**）、PO4、fasting blood／glucose、Cr、liver enzymes、**CK（可以確定剛剛的發作真的是 seizure）**、prolactin、**thyroid fx**（TSH、T3、T4）
@@ -113,7 +113,7 @@
 	-  Dilatin
 	- Depakine
 	- **Keppra**：藥的交互作用少，如果不會就無腦用Keppra
-- **PTS（post traumatic seizure）**：用一週（7 days）**以後就可以開始 taper 劑量**（哪些 TBI 需要預防：見 [Seizure prevention in TBI](../卡片/Seizure%20prevention%20in%20TBI.md)）
+- **PTS（post traumatic seizure）**：用一週（7 days）**以後就可以開始 taper 劑量**（哪些 TBI 需要預防：見 [Seizure prevention in TBI](../卡片/所有%20TBI%20病人都需要預防性使用抗癲癇藥物嗎？.md)）
 ### 其他
 - Carbapenem 副作用有 seizure；吃 Depakine 的人避免使用（見 [抗生素](../04_Infection/抗生素.md)）
 - Quinolone 副作用也有 seizure
@@ -125,3 +125,20 @@
 - **Use BZD EARLY**（持續5min就開始給藥！）
 - **Underdosing is common**：BZD 與第二線 ASM 都常給不夠量
 - BZD 呼吸抑制的風險，**遠小於**持續癲癇的風險
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch171 Seizures and Status Epilepticus in Adults](https://drive.google.com/file/d/1Q-NaJYQeOyHw6Y9u3FwWu-8P9dg7sFLu/view)
+
+### Courses & Workshops
+
+> Source（補充）：ANLS 癲癇課程投影片翻拍（2026/03/28）——SE 分期與 Stage I–III 用藥。
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion「Seizure」（小兒科）＋ POMD「Epilepsy (Seizure)」（空白頁）；Heptabase「Seizure：找原因」「Early onset post-stroke seizure」「late-onset Post-stroke seizure」「出血造成的seizure」「Seizure的預防(ASM)」。

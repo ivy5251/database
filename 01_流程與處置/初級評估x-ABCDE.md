@@ -1,7 +1,5 @@
 # Primary Survey (x-ABCDE)
 
-> 📖 **Tintinalli**：[Ch254 Trauma in Adults](https://drive.google.com/file/d/1ac7ZJ_bXYvHnWGHaEP5j5S_HlJviPq-N/view)
-
 > Related: [POCUS](POCUS.md)、[Intubation & Airway](插管與氣道.md)
 
 ## Key Points
@@ -14,7 +12,7 @@
 
 ### Breathing
 要排除的重症：
-- **Tension [Pneumothorax](../03_Chest/Pneumothorax.md)**
+- **Tension [Pneumothorax](../03_Chest/Diseases/Pneumothorax.md)**
 - Hemothorax
 - Flail chest
 
@@ -42,3 +40,9 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch254 Trauma in Adults](https://drive.google.com/file/d/1ac7ZJ_bXYvHnWGHaEP5j5S_HlJviPq-N/view)

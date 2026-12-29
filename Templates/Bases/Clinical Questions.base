@@ -1,0 +1,128 @@
+filters:
+  and:
+  - file.ext == "md"
+  - '!file.inFolder("Templates")'
+  - note.type == "臨床問題"
+properties:
+  file.name:
+    displayName: 臨床問題
+  note.topics:
+    displayName: 相關主題
+  note.status:
+    displayName: 查證狀態
+  note.date:
+    displayName: 記錄日期
+views:
+- type: table
+  name: All Questions
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+- type: table
+  name: Unanswered
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+  filters:
+    and:
+    - note.status == "unanswered"
+- type: table
+  name: Reviewing
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+  filters:
+    and:
+    - note.status == "reviewing"
+- type: table
+  name: Answered
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+  filters:
+    and:
+    - note.status == "answered"
+- type: table
+  name: By Topic
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: topics
+    direction: ASC
+  columnSize:
+    file.name: 392
+  groupBy:
+    property: topics
+    direction: ASC
+- type: table
+  name: Missing Source
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+  filters:
+    and:
+    - "!note.source"
+- type: table
+  name: Recently Added
+  order:
+  - file.name
+  - date
+  - topics
+  - status
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+- type: table
+  name: Related Questions
+  order:
+  - file.name
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392
+  filters:
+    and:
+    - list(note.topics).contains(this)

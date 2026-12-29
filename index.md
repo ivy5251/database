@@ -11,7 +11,7 @@ title: Ivy's Emergency Medicine Notes
 > - [[01_流程與處置/ACLS]]
 > - [[01_流程與處置/常用藥物]]
 > - [抗生素](04_Infection/抗生素.md)
-> - [[03_Chest/ABG與酸鹼平衡|ABG]]
+> - [[03_Chest/Investigations/ABG與酸鹼平衡|ABG]]
 > - [[06_Neuro/01_中風/NIHSS score|NIHSS]]
 
 ## 症狀導向
@@ -43,12 +43,14 @@ title: Ivy's Emergency Medicine Notes
 > - [[Syncope]]
 
 > [!section] Respiratory & Acid–Base 呼吸與酸鹼
-> - [[03_Chest/ABG與酸鹼平衡]]
-> - [[03_Chest/Asthma]]
-> - [[03_Chest/COPD]]
-> - [[03_Chest/Pneumonia]]
-> - [[03_Chest/Pneumothorax]]
-> - [[03_Chest/Chest_X-Ray判讀|Chest X-Ray 判讀]]
+> - [[03_Chest/Respiratory Medicine|呼吸系統總覽]] · [[呼吸困難|Dyspnea]]
+> - [[呼吸衰竭]] · [[HFNC]] · [[ROX Index]]
+> - [[03_Chest/Investigations/ABG與酸鹼平衡|ABG與酸鹼平衡]]
+> - [[03_Chest/Diseases/Asthma|Asthma]]
+> - [[03_Chest/Diseases/COPD|COPD]]
+> - [[03_Chest/Diseases/Pneumonia|Pneumonia]]
+> - [[03_Chest/Diseases/Pneumothorax|Pneumothorax]]
+> - [[03_Chest/Investigations/Chest_X-Ray判讀|Chest X-Ray 判讀]]
 
 > [!section] Shock & Infection 休克與感染
 > - [[04_Infection/Shock]]
@@ -112,4 +114,5 @@ title: Ivy's Emergency Medicine Notes
 > - [[14_其他/麻醉重點]]
 
 ## 學習資源
+- 💭 [[卡片/Clinical Questions|臨床問題庫]]
 - [[01_流程與處置/Tintinalli_索引|Tintinalli 索引]]

@@ -1,8 +1,15 @@
+---
+aliases: ["氣喘", "哮喘", "支氣管氣喘"]
+type: "disease"
+presentation: ["[[呼吸困難]]", "[[Wheezing與Stridor]]"]
+system: ["respiratory"]
+status: "draft"
+---
+
 # Asthma
 
-> 📖 **Tintinalli**：[Ch69 Acute Asthma and Status Asthmaticus](https://drive.google.com/file/d/1h79ysac55tl4BF3b7pwCm4EtOqcWPEtC/view)
-
-> Source: Notion「Asthma(氣喘)」。資源：**GINA guideline**
+> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [[#急性發作嚴重度（以下需住院）|急性發作評估]] · [[Wheezing與Stridor]] · [[呼吸衰竭]]
 
 ## Key Points
 - 病因：氣管過度敏感 → 接觸過敏原 → **平滑肌收縮**
@@ -10,6 +17,8 @@
 - 小孩懷疑 asthma 可特別問
   - PH：allergic rhinitis、eczema
   - FH：asthma、allergy、atopic dermatitis
+
+## Diagnosis
 
 ### 急性發作的 PE
 - 呼吸及心跳急促、咳嗽、**wheezing**、呼氣時間延長
@@ -30,7 +39,7 @@
 
 ## Management
 （待補）
-- [插管](../01_流程與處置/插管與氣道.md) induction 可考慮 ketamine（支氣管擴張，見 R1 Checklist）
+- [插管](../../01_流程與處置/插管與氣道.md) induction 可考慮 ketamine（支氣管擴張，見 R1 Checklist）
 
 ## Medications
 （待補）
@@ -40,3 +49,18 @@
 
 ## Clinical Pearls
 - **Silent chest 是危險徵象，不是好轉**
+
+> [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
+> ![[Related.base#Related]]
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch69 Acute Asthma and Status Asthmaticus](https://drive.google.com/file/d/1h79ysac55tl4BF3b7pwCm4EtOqcWPEtC/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Asthma(氣喘)」。資源：**GINA guideline**

@@ -39,7 +39,7 @@
 
 #### ICH（Intracranial hemorrhage）
 - 分成 traumatic ICH、spontaneous ICH
-- **[HTN](../../02_CV/高血壓.md) ICH**
+- **[HTN](../02_CV/高血壓.md) ICH**
   - Risk factor：**三高**
   - 最容易 HTN ICH 的地方：putamen（basal ganglia／internal capsule）、thalamus、pons、cerebellum
   - 相對在「比較小條的血管」

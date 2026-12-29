@@ -1,11 +1,7 @@
 # Dizziness & Vertigo
 
-> 📖 **Tintinalli**：[Ch170 Vertigo](https://drive.google.com/file/d/1v2YoJge4en4JID5Q8Hz7paLQ9AUIslxB/view)
-
-> Related: [01_中風Stroke](01_中風Stroke.md)（Posterior stroke 5D）、[Syncope](../../02_CV/Syncope.md)
+> Related: [01_中風Stroke](01_中風Stroke.md)（Posterior stroke 5D）、[Syncope](../02_CV/Syncope.md)
 > 止暈藥：Diphenidol、Benamine、Vena（見 [常用藥物](../01_流程與處置/常用藥物.md)）
-
-
 
 ![[頭暈與前庭/頭暈 Red Flag]]
 ![](assets/Pasted%20image%2020261025172307.png)
@@ -18,7 +14,7 @@
 | 前庭症候群                   | 常見良性（非致命性）病因                  | 重要危險（可能危及生命）的鑑別診斷                                 | 其他重要但較少見的病因                                                                                                                |
 | ----------------------- | ----------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | AVS（約 30%） 急性前庭症候群      | • 前庭神經炎（Vestibular neuritis）  | • 後循環缺血性中風（Posterior circulation ischemic stroke） | • 後顱窩出血（Posterior fossa hemorrhage）<br>• Wernicke syndrome<br>• Labyrinthitis<br>• 多發性硬化症（Multiple sclerosis）<br>• 藥物或毒物中毒 |
-| s-EVS（約 40%） 自發性陣發前庭症候群 | • 前庭性偏頭痛（Vestibular migraine） | • 後循環暫時性腦缺血發作（Posterior circulation TIA）          | • 心律不整<br>• 肺栓塞（[Pulmonary embolism](../../02_CV/Pulmonary_Embolism.md)）<br>• 恐慌發作<br>• 梅尼爾氏症（Ménière disease）             |
+| s-EVS（約 40%） 自發性陣發前庭症候群 | • 前庭性偏頭痛（Vestibular migraine） | • 後循環暫時性腦缺血發作（Posterior circulation TIA）          | • 心律不整<br>• 肺栓塞（[Pulmonary embolism](../02_CV/Pulmonary_Embolism.md)）<br>• 恐慌發作<br>• 梅尼爾氏症（Ménière disease）             |
 | t-EVS（約 30%） 誘發性陣發前庭症候群 | • BPPV<br>• 姿勢性低血壓            | • 中樞結構性病灶引起的中樞性姿勢性眩暈（CPPV），例如後顱窩腫塊或中風             | • 椎動脈壓迫症候群引起的後循環 TIA<br>• 頸動脈竇症候群（Carotid sinus syndrome）<br>• 姿勢性直立心搏過速症候群（POTS）                                          |
 
 ### 影像限制
@@ -72,7 +68,7 @@
 4. **中樞紅旗**：複視、構音困難、吞嚥困難、聲音改變、共濟失調（指鼻不準、走路歪）、感覺異常、**能不能獨立站立**、突發劇烈頭痛、**近期頸部過度伸展／推拿／外傷（椎動脈剝離）**
 5. **周邊前庭線索**：單側聽力下降、耳鳴、耳脹、近期 URI（支持前庭神經炎，但不能因此排除中樞）
 6. **心源性紅旗**：心悸、胸痛、喘、仰臥發作、運動中發作、無前驅暈厥、CAD/HF/心律不整/結構性心臟病、家族猝死史
-7. **血管風險**：[HTN](../../02_CV/高血壓.md)、DM、抽菸、AF、過去中風/TIA、年齡
+7. **血管風險**：[HTN](../02_CV/高血壓.md)、DM、抽菸、AF、過去中風/TIA、年齡
 8. **用藥**：降壓藥、利尿劑、α/β blocker、安眠藥、BZD、抗癲癇藥、耳毒性藥（aminoglycoside、cisplatin、大劑量 loop diuretics）、最近換藥或加量
 9. **頭頸外傷、氣壓傷、潛水、飛行**與症狀的時間關係
 10. **精神與功能**：焦慮、恐慌、過度換氣、慢性失能、空間恐懼（支持 PPPD，但前提是先排除危險原因）
@@ -89,3 +85,9 @@
 ## Clinical Pearls
 - 順序：**時序 → 誘發 → 分成急性／發作性／慢性 → 中樞紅旗＋心源性紅旗 → 決定影像或心臟評估**
 - **CT 陰性不能排除後顱窩中風**；HINTS 中樞型要 MRI，早期 MRI 陰性也要追
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch170 Vertigo](https://drive.google.com/file/d/1v2YoJge4en4JID5Q8Hz7paLQ9AUIslxB/view)

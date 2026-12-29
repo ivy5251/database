@@ -1,8 +1,5 @@
 # GI Bleeding
 
-> 📖 **Tintinalli**：[Ch75 Upper Gastrointestinal Bleeding](https://drive.google.com/file/d/10wZ9SUxV95WI4JM1I9bx-LRuzWlbOxMg/view)｜[Ch76 Lower Gastrointestinal Bleeding](https://drive.google.com/file/d/1dlLHaSUFNu0ZVZ18qMqb-EuRDluG0FM8/view)｜[Ch78 › Hemorrhage](https://drive.google.com/file/d/1Zq-ZMA-wOuH6r5PpkOzYf92omNnlifZk/view)
-
-> Source: 合併自 Notion：「GI bleeding」（醫學小筆記，2026/6）＋ POMD「腸胃道出血(GI bleeding)」＋「Forrest classification」；Heptabase「Upper GIB」「Lower GIB」mindmap、「GIB的BUN會高！」「Upper GIB不要用Tranxamin！！」「Peptic Ulcer Disease」「Portal vein HTN」；林口長庚急診 OBN survival guide「[GI bleeding 處置流程](https://lnkemergency.xms.tw/p/GIbleeding)」（需登入）
 > Related: [肝硬化腹水](肝硬化腹水.md)、[輸血](../09_Hema%20&%20Oncology/輸血.md)
 > 學習項目（R1 Checklist）：[Glasgow-Blatchford](https://www.mdcalc.com/calc/518/glasgow-blatchford-bleeding-score-gbs)、massive [transfusion](../09_Hema%20&%20Oncology/輸血.md) 時機、PPI／octreotide／肝硬化[抗生素](../04_Infection/抗生素.md)、何時緊急內視鏡
 
@@ -11,6 +8,8 @@
   - 🖼️ Blood in upper GI tract → elevated blood urea：lysis of red cells → Hb → protein → peptide → amino acids → portal vein → liver → urea（Heptabase 圖片）
 
     ![GIB BUN](assets/GIB_BUN上升機轉.png)
+
+## Diagnosis
 
 ### Upper GIB 鑑別（Heptabase mindmap）
 - DRE？
@@ -143,3 +142,13 @@
 
 ## Clinical Pearls
 - Forrest Ia–IIb 需內視鏡治療＋高劑量 PPI＋NPO 24–48 hr
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch75 Upper Gastrointestinal Bleeding](https://drive.google.com/file/d/10wZ9SUxV95WI4JM1I9bx-LRuzWlbOxMg/view)｜[Ch76 Lower Gastrointestinal Bleeding](https://drive.google.com/file/d/1dlLHaSUFNu0ZVZ18qMqb-EuRDluG0FM8/view)｜[Ch78 › Hemorrhage](https://drive.google.com/file/d/1Zq-ZMA-wOuH6r5PpkOzYf92omNnlifZk/view)
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion：「GI bleeding」（醫學小筆記，2026/6）＋ POMD「腸胃道出血(GI bleeding)」＋「Forrest classification」；Heptabase「Upper GIB」「Lower GIB」mindmap、「GIB的BUN會高！」「Upper GIB不要用Tranxamin！！」「Peptic Ulcer Disease」「Portal vein HTN」；林口長庚急診 OBN survival guide「[GI bleeding 處置流程](https://lnkemergency.xms.tw/p/GIbleeding)」（需登入）

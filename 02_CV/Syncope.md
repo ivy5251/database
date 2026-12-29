@@ -1,9 +1,5 @@
 # Syncope
 
-> 📖 **Tintinalli**：[Ch52 Syncope](https://drive.google.com/file/d/1TcI6pcpSpp4iYzqhfUBKx-U_fgDf7pI7/view)
-
-> Source: Notion「Syncope」；Heptabase「Syncope」「Collapse的鑑別診斷」
-
 ## Key Points
 - 定義：sudden transient loss of consciousness due to **global cerebral hypoperfusion**
 - Collapse 的鑑別診斷
@@ -43,3 +39,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch52 Syncope](https://drive.google.com/file/d/1TcI6pcpSpp4iYzqhfUBKx-U_fgDf7pI7/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Syncope」；Heptabase「Syncope」「Collapse的鑑別診斷」

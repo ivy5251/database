@@ -1,8 +1,5 @@
 # Hyponatremia & SIADH
 
-> 📖 **Tintinalli**：[Ch17 › Hyponatremia](https://drive.google.com/file/d/1gm1zRX-4-fXAWu8rOZpN1aP3OtwOneAv/view)
-
-> Source: 合併自 Notion：「低血鈉(Hyponatremia)」（醫學筆記）＋「低血鈉(Hyponatremia)」（醫學小筆記）＋「SIADH」（兩處內容相同）；Heptabase「🔎低血鈉(hyponatremia)」白板（與 Notion 大致相同，以下只補 Notion 沒有的：低血鈉症狀、Cerebral salt wasting、UNa 流程圖、低血鈉治療矯正速度）
 > Related: [高血鈉](高血鈉.md)、[脫水](脫水.md)
 
 ## Key Points
@@ -14,12 +11,14 @@
   - **慢性低血鈉：可以適應！** astrocyte 可以減少細胞內 osmolality；比較不那麼嚴重：N/V、disturbance、headache、confusion
   - ⚠️ 原文如此，待查證：Notion 版把 nausea、malaise 列在急性低血鈉，Heptabase 版把 N/V 列在慢性低血鈉
 
+## Diagnosis
+
 ### SIADH
 
 - 定義：**低血鈉＋euvolemia＋低血漿滲透壓**
 - 常見原因
   - CNS：[腦膜炎](../04_Infection/Meningitis.md)、腦炎、急性精神病、[中風](../06_Neuro/01_中風Stroke.md)、[頭部外傷 Head Trauma](../11_外傷Trauma/頭部外傷%20Head%20Trauma.md)、腦瘤、brain metastasis
-  - 肺：pneumonia、TB、正壓通氣、急性[呼吸衰竭](../03_Chest/呼吸衰竭.md)、**小細胞肺癌**
+  - 肺：pneumonia、TB、正壓通氣、急性[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、**小細胞肺癌**
 - 症狀：體重增加但**無水腫**（低鈉 → ECF 的水跑進細胞 → 細胞水腫，所以會腦水腫）
 - 診斷
   - Hypo-osmotic hyponatremia
@@ -31,7 +30,6 @@
   3. **Hypertonic saline（3% NaCl，513 mEq/L）± furosemide**
   4. V2 antagonists
 
-## Management
 ### Step 1：看血液 osmolality 是否真的低（**Posm <280**）
 1. **低滲透性**低血鈉 ⇒ 真的低血鈉，才進下一步
 2. 等滲透性低血鈉 = **假性低血鈉（pseudohyponatremia）**
@@ -89,6 +87,7 @@
 
 ![UNa volume status](assets/低血鈉_volume_status_UNa.png)
 
+## Management
 ### 矯正速度
 - 急性 vs 慢性界線：**48 hr**（腦部水腫代償需要 48 小時）
 - **Na 上升太快 → 腦細胞脫水**
@@ -107,5 +106,15 @@
 
 ## Clinical Pearls
 - **低血鈉不要用 thiazide！Thiazide 會讓鈉變低**
-- 肺炎＋低血鈉 → 想 Legionella（見 [Pneumonia](../03_Chest/Pneumonia.md)）
+- 肺炎＋低血鈉 → 想 Legionella（見 [Pneumonia](../03_Chest/Diseases/Pneumonia.md)）
 - 腦下垂體中風也有 40% 會低血鈉（見 [內分泌急症](../08_Meta/內分泌急症.md)）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch17 › Hyponatremia](https://drive.google.com/file/d/1gm1zRX-4-fXAWu8rOZpN1aP3OtwOneAv/view)
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion：「低血鈉(Hyponatremia)」（醫學筆記）＋「低血鈉(Hyponatremia)」（醫學小筆記）＋「SIADH」（兩處內容相同）；Heptabase「🔎低血鈉(hyponatremia)」白板（與 Notion 大致相同，以下只補 Notion 沒有的：低血鈉症狀、Cerebral salt wasting、UNa 流程圖、低血鈉治療矯正速度）

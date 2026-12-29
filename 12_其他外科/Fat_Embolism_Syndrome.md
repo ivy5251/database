@@ -1,8 +1,5 @@
 # Fat Embolism Syndrome (FES)
 
-> Source: Notion「Fat Embolism Syndrome」（含報告段落）
-> 參考：Madisi & Oropello, Postoperative Management After Specialty Surgery；Drew et al., Management of Common Perioperative Complications in Orthopedic Surgery
-
 ## Key Points
 > 💡 **Long bone fracture！**
 
@@ -16,6 +13,8 @@
 - **生化**：free fatty acid、cytokines、CRP
 
 ![FES 機轉](../11_外傷Trauma/assets/FES_機轉.png)
+
+## Diagnosis
 
 ### 臨床表現
 - 通常受傷後 **24–72 小時**出現
@@ -65,3 +64,13 @@
 
 ## Clinical Pearls
 - 長骨骨折後 1–3 天出現喘＋意識改變＋腋下瘀點 → 想 FES
+
+## References
+
+### Guidelines & Papers
+
+> 參考：Madisi & Oropello, Postoperative Management After Specialty Surgery；Drew et al., Management of Common Perioperative Complications in Orthopedic Surgery
+
+### Personal Notes & Sources
+
+> Source: Notion「Fat Embolism Syndrome」（含報告段落）

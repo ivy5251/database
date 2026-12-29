@@ -1,9 +1,5 @@
 # Bowel Obstruction (Ileus & SBO)
 
-> 📖 **Tintinalli**：[Ch83 Bowel Obstruction](https://drive.google.com/file/d/1hGNM-BPa9hRz_XSNXQkp8N4bfb5rDa5V/view)
-
-> Source: 合併自 Notion「Ileus」＋「Small Bowel Obstruction (SBO)」；Heptabase「腸阻塞(Ileus)」「Ileus的CT」
-
 ## Key Points
 - 定義：食物過不去！
 
@@ -16,6 +12,8 @@
 ### 常見原因
 - **小腸**：腹部或骨盆手術後**沾黏（~50%，最常見）**、**疝氣（~25%）**、腫瘤；較少見：Crohn（3–7%）、gallstone（2%）、volvulus（4–15%）、intussusception
 - **大腸**：大腸癌、volvulus、diverticulitis
+
+## Diagnosis
 
 ### 急性 SBO 臨床表現
 1. **Nausea、vomiting**
@@ -51,3 +49,13 @@
 ## Clinical Pearls
 - **不要忘記 incarcerated hernia**（檢查腹股溝）
 - 有腹部手術史 → 想沾黏
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch83 Bowel Obstruction](https://drive.google.com/file/d/1hGNM-BPa9hRz_XSNXQkp8N4bfb5rDa5V/view)
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion「Ileus」＋「Small Bowel Obstruction (SBO)」；Heptabase「腸阻塞(Ileus)」「Ileus的CT」

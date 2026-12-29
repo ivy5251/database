@@ -1,11 +1,11 @@
 # Shock & Septic Shock
 
-> 📖 **Tintinalli**：[Ch12 Approach to Nontraumatic Shock](https://drive.google.com/file/d/1_-7K7cghtBDttli6WR5kb4xnJkFFjlYi/view)｜[Ch151 Sepsis](https://drive.google.com/file/d/1zM0X3nFtV2mjbyooBZkbWAtr6kk8P6zi/view)
-
-> Source: 合併自 Notion「Shock」＋「Septic shock」；Heptabase「Shock」mindmap（Shock的鑑別診斷、Cardiogenic shock、Hypovolemic shock、🔎Septic shock、三線升壓藥、Levophad的開法、怎麼決定要不要灌水？）；林口長庚急診 OBN survival guide「[有關常用升壓劑們](https://lnkemergency.xms.tw/media/3905)」（Ver 1.1 revised by 張亦鑫，需登入）。血行動力學參數見 [血行動力學與重症](../01_流程與處置/血行動力學與重症.md)。
+> 血行動力學參數見 [血行動力學與重症](../01_流程與處置/血行動力學與重症.md)。
 
 ## Key Points
 ![Shock 分類表](assets/Shock_分類表.png)
+
+## Diagnosis
 
 ### 如何評估 shock（器官灌流不足）
 1. **Conscious change**：腦部灌流不足，**最先受影響**
@@ -185,3 +185,13 @@ Afterload（SVRI）：septic、neurogenic、anaphylactic 低；cardiogenic 高
 ## Clinical Pearls
 - CBC/DC 出現 band 要小心進展成 sepsis
 - 意識改變是灌流不足最早的表現
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch12 Approach to Nontraumatic Shock](https://drive.google.com/file/d/1_-7K7cghtBDttli6WR5kb4xnJkFFjlYi/view)｜[Ch151 Sepsis](https://drive.google.com/file/d/1zM0X3nFtV2mjbyooBZkbWAtr6kk8P6zi/view)
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion「Shock」＋「Septic shock」；Heptabase「Shock」mindmap（Shock的鑑別診斷、Cardiogenic shock、Hypovolemic shock、🔎Septic shock、三線升壓藥、Levophad的開法、怎麼決定要不要灌水？）；林口長庚急診 OBN survival guide「[有關常用升壓劑們](https://lnkemergency.xms.tw/media/3905)」（Ver 1.1 revised by 張亦鑫，需登入）。

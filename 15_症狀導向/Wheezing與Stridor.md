@@ -1,8 +1,16 @@
+---
+aliases: ["Wheezing", "Stridor", "喘鳴", "喉鳴"]
+type: "presentation"
+system: ["respiratory"]
+status: "draft"
+---
+
 # Wheezing & Stridor
 
-> 📖 **Tintinalli**：[Ch62 Respiratory Distress](https://drive.google.com/file/d/151Auez-wUbJVfgBkNWDUHMrkZXP2eVCw/view)｜[Ch126 Stridor and Drooling in Infants and Children](https://drive.google.com/file/d/1DzMhv5F_a2rQhdC_rPw6a27J8AVbezF0/view)
+> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [[../03_Chest/Concepts/呼吸音與吸入裝置|呼吸音]] · [[呼吸困難]] · [[插管與氣道]]
 
-> Source: POMD「哮喘(Wheezing)& Stridor」（連結 COPD、Asthma）。小兒版本見 [小兒Wheezing鑑別](../10_小兒/小兒Wheezing鑑別.md)。
+> 小兒版本見 [小兒Wheezing鑑別](../10_小兒/小兒Wheezing鑑別.md)。
 
 ## Key Points
 > 💡 發生原因：**氣道變窄**
@@ -11,8 +19,8 @@
 ### Wheezing DDx
 - Proximal airways：**Bronchitis**
 - Distal airways
-  1. **[Asthma](../03_Chest/Asthma.md)**
-  2. **[COPD](../03_Chest/COPD.md)**
+  1. **[Asthma](../03_Chest/Diseases/Asthma.md)**
+  2. **[COPD](../03_Chest/Diseases/COPD.md)**
   3. [Pulmonary edema](../02_CV/Pulmonary_edema.md)
   4. [Pulmonary embolism](../02_CV/Pulmonary_Embolism.md)
   5. Bronchiectasis
@@ -28,6 +36,12 @@
 
 - 大氣道阻塞：喉（腫瘤、聲帶麻痺、發炎、喉痙攣）、氣管（狹窄、腫瘤）、異物
 
+## 依主訴查找疾病
+
+只列出已在 presentation 標記本頁的疾病，完整鑑別請參考原筆記。
+
+![[Diseases.base#Presentation]]
+
 ## Management
 - 喉頭水腫造成 stridor：Adrenaline（Bosmin）吸入（見 [常用藥物](../01_流程與處置/常用藥物.md#inhalation-選擇)）
 - Anaphylaxis：Epinephrine 0.3–0.5 mg IM 大腿外側（R1 Checklist）
@@ -40,3 +54,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch62 Respiratory Distress](https://drive.google.com/file/d/151Auez-wUbJVfgBkNWDUHMrkZXP2eVCw/view)｜[Ch126 Stridor and Drooling in Infants and Children](https://drive.google.com/file/d/1DzMhv5F_a2rQhdC_rPw6a27J8AVbezF0/view)
+
+### Personal Notes & Sources
+
+> Source: POMD「哮喘(Wheezing)& Stridor」（連結 COPD、Asthma）。

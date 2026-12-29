@@ -1,0 +1,75 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("Templates")'
+    - note.type == "disease"
+properties:
+  file.name:
+    displayName: 筆記
+  note.system:
+    displayName: 系統
+  note.presentation:
+    displayName: 主訴
+  note.status:
+    displayName: 整理狀態
+  file.mtime:
+    displayName: 最後修改
+  note.type:
+    displayName: 類型
+views:
+  - type: table
+    name: All Diseases
+    order:
+      - file.name
+      - system
+      - presentation
+      - status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Presentation
+    filters:
+      and:
+        - list(note.presentation).contains(this)
+    order:
+      - file.name
+      - system
+      - status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Draft
+    filters:
+      and:
+        - note.status == "draft"
+    order:
+      - file.name
+      - system
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Reviewing
+    filters:
+      and:
+        - note.status == "reviewing"
+    order:
+      - file.name
+      - type
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Recently Updated
+    order:
+      - file.name
+      - type
+      - status
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC

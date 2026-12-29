@@ -1,9 +1,5 @@
 # ACLS
 
-> 📖 **Tintinalli**：[Ch24 Cardiac Resuscitation](https://drive.google.com/file/d/1OYNaPgIrVUR-KRsiwNz_d8NyZ8Ijrxlz/view)｜[Ch18 › Initial Approach to the Unstable Patient](https://drive.google.com/file/d/1f6orrNwrLLQvJZ321woDqzbjKTBgzhKY/view)｜[Ch26 Post–Cardiac Arrest Syndrome](https://drive.google.com/file/d/1d1iwnsC429d5gk4YOYP7bUZ0L8rvrHKj/view)
-
-> Source: Notion「ACLS」（原頁只有一張 Tachycardia algorithm 圖）；Heptabase「5H5T-cardiac arrest口訣」「Post-cardiac arrest的處理」。
-
 ## Key Points
 
 ### 5H5T（心跳停止口訣）
@@ -51,7 +47,7 @@
   - Provide continuous or intermittent EEG monitoring
   - Provide lung-protective ventilation
 - Evaluate and treat rapidly reversible etiologies；involve expert consultation for continued management
-- H's and T's：hypovolemia、hypoxia、hydrogen ion（acidosis）、hypokalemia/[hyperkalemia](../07_Nephro/高血鉀.md)、hypothermia、tension [pneumothorax](../03_Chest/Pneumothorax.md)、tamponade（cardiac）、toxins、thrombosis（pulmonary）、thrombosis（coronary）
+- H's and T's：hypovolemia、hypoxia、hydrogen ion（acidosis）、hypokalemia/[hyperkalemia](../07_Nephro/高血鉀.md)、hypothermia、tension [pneumothorax](../03_Chest/Diseases/Pneumothorax.md)、tamponade（cardiac）、toxins、thrombosis（pulmonary）、thrombosis（coronary）
 
 ## Medications
 （待補）
@@ -61,3 +57,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch24 Cardiac Resuscitation](https://drive.google.com/file/d/1OYNaPgIrVUR-KRsiwNz_d8NyZ8Ijrxlz/view)｜[Ch18 › Initial Approach to the Unstable Patient](https://drive.google.com/file/d/1f6orrNwrLLQvJZ321woDqzbjKTBgzhKY/view)｜[Ch26 Post–Cardiac Arrest Syndrome](https://drive.google.com/file/d/1d1iwnsC429d5gk4YOYP7bUZ0L8rvrHKj/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「ACLS」（原頁只有一張 Tachycardia algorithm 圖）；Heptabase「5H5T-cardiac arrest口訣」「Post-cardiac arrest的處理」。

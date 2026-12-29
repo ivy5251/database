@@ -1,4 +1,9 @@
-2026/12/15 workshop
+---
+aliases: ["氣切", "Tracheostomy", "Trach", "氣切管"]
+type: "procedure"
+system: ["respiratory"]
+status: "draft"
+---
 
 有沒有cuff
 - 一般：low pressure cuff
@@ -18,5 +23,10 @@
 	- 內徑相同時，外徑可能不同！！
 - 外徑：影響氣切管舒適度
 
-
 如果沒有任何氣切管，就直接用endo放在stomy裡面
+
+## References
+
+### Courses & Workshops
+
+2026/12/15 workshop

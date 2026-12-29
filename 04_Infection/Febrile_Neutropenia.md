@@ -1,11 +1,17 @@
 # Febrile Neutropenia
 
-> 📖 **Tintinalli**：[Ch240 › Febrile Neutropenia and Infection](https://drive.google.com/file/d/1ir6WRNfdXWfYZOdzlSqW-iyz7HLS5Lyq/view)
-
-> Source: Heptabase「Febrile Neutropenia」「G-CSF (granulocyte colony-stimulating factor)」；林口長庚急診 OBN survival guide「[給 G-CSF 前要注意門診有沒有打過](https://lnkemergency.xms.tw/media/2696)」（需登入）
 > Related: [化療與免疫療法血液副作用](../09_Hema%20&%20Oncology/化療與免疫療法血液副作用.md)、[Antibiotics](抗生素.md)（Neutropenic fever 經驗性抗生素）、[Fever](發燒Fever.md)
 
 ## Key Points
+
+### 病生理學
+1. GI mucosa integrity change，normal flora **translocate**
+2. Immune response（化療自己會造成 IL-6、TNF 等等 cytokine 上升）
+
+### Pathogen
+- GPC（因為病人會用很多管路、Port-A）> GNB（GI tract）
+
+## Diagnosis
 
 ### 定義
 - Fever：單次 38.3，或 38 持續一個小時
@@ -16,13 +22,6 @@
 - **Monocyte 成長的路徑最短**，所以類似一個前哨兵的概念，可以用 monocyte 來預測接下來白血球的趨勢
 - Febrile neutropenia 還要再分成 high 和 low risk（MASCC）
 - 通常 hematologic malignancy 的人要做的化療比較強
-
-### 病生理學
-1. GI mucosa integrity change，normal flora **translocate**
-2. Immune response（化療自己會造成 IL-6、TNF 等等 cytokine 上升）
-
-### Pathogen
-- GPC（因為病人會用很多管路、Port-A）> GNB（GI tract）
 
 ## Management
 - 第一線使用 **anti-PsA** 的抗生素
@@ -73,3 +72,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch240 › Febrile Neutropenia and Infection](https://drive.google.com/file/d/1ir6WRNfdXWfYZOdzlSqW-iyz7HLS5Lyq/view)
+
+### Personal Notes & Sources
+
+> Source: Heptabase「Febrile Neutropenia」「G-CSF (granulocyte colony-stimulating factor)」；林口長庚急診 OBN survival guide「[給 G-CSF 前要注意門診有沒有打過](https://lnkemergency.xms.tw/media/2696)」（需登入）

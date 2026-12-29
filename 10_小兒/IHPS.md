@@ -1,12 +1,10 @@
 # Infantile Hypertrophic Pyloric Stenosis (IHPS)
 
-> 📖 **Tintinalli**：[Ch116 › Symptom-Based Neonatal Problems](https://drive.google.com/file/d/1KI68qpazXitTq4jUADlMJu99FvvJ790w/view)｜[Ch133 › Neonates and Young Infants (0 to 3 Months)](https://drive.google.com/file/d/1tzdL5Vn0bdLQUD-yKYgjZERw0wnrFpfR/view)｜[Ch131 › Vomiting](https://drive.google.com/file/d/1uepxIwxpmcpfS7HBjlpfzE0FR9PVqG5c/view)
-
-> Source: Notion「Infantile Hypertrophic Pyloric Stenosis (IHPS)」（小兒外科）
-
 ## Key Points
 - 典型：**出生 2–3 週的嬰兒一直吐**
 - 病因：幽門肌肉不明原因肥厚
+
+## Diagnosis
 
 ### 症狀
 1. **噴射狀嘔吐**（餵食後馬上）
@@ -41,3 +39,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch116 › Symptom-Based Neonatal Problems](https://drive.google.com/file/d/1KI68qpazXitTq4jUADlMJu99FvvJ790w/view)｜[Ch133 › Neonates and Young Infants (0 to 3 Months)](https://drive.google.com/file/d/1tzdL5Vn0bdLQUD-yKYgjZERw0wnrFpfR/view)｜[Ch131 › Vomiting](https://drive.google.com/file/d/1uepxIwxpmcpfS7HBjlpfzE0FR9PVqG5c/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Infantile Hypertrophic Pyloric Stenosis (IHPS)」（小兒外科）

@@ -1,0 +1,57 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("Templates")'
+    - file.path != this.file.path
+    - file.name != "index"
+    - note.type != "map"
+    - file.name != "AGENTS"
+    - file.name != "CLAUDE"
+formulas:
+  Shared: list(this.file.links).filter(list(file.links).contains(value)).unique().filter(value.asFile() && value.asFile().ext == "md" && value.asFile().name != "index" && value.asFile().name != "Respiratory Medicine" && !value.asFile().inFolder("Templates"))
+  Count: formula.Shared.length
+properties:
+  file.name:
+    displayName: 筆記
+  formula.Count:
+    displayName: 數量
+  formula.Shared:
+    displayName: 共同連結
+  note.type:
+    displayName: 類型
+views:
+  - type: table
+    name: Related
+    filters:
+      and:
+        - formula.Count > 0
+    order:
+      - file.name
+      - formula.Count
+      - formula.Shared
+    sort:
+      - property: formula.Count
+        direction: DESC
+    limit: 10
+  - type: table
+    name: Backlinks
+    filters:
+      and:
+        - file.hasLink(this.file)
+    order:
+      - file.name
+      - type
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Outgoing
+    filters:
+      and:
+        - this.file.hasLink(file)
+    order:
+      - file.name
+      - type
+    sort:
+      - property: file.name
+        direction: ASC

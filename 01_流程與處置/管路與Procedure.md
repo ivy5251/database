@@ -1,16 +1,12 @@
 # Lines & Procedures
 
-> 📖 **Tintinalli**：[Ch31 Vascular Access](https://drive.google.com/file/d/1RYNeC8xRdgMjyXq5R9iXqKwWxb6G4L7T/view)｜[Ch175 › Lumbar Puncture](https://drive.google.com/file/d/1oYU6g7eGgtUgIcTGRC0XdUWV1dGHymLV/view)｜[Ch261 › Tube Thoracostomy](https://drive.google.com/file/d/18pMlcq5LFwd27yS6r0VjmRWv_axlalNl/view)｜[Ch86 › Nasogastric Aspiration](https://drive.google.com/file/d/186vaz-qnAlPM26xomJPZqlWcXdvhzpm2/view)｜[Ch95 Complications of Urologic Procedures and Devices](https://drive.google.com/file/d/1YHgmWHIbEfHfT-181naYWusA9FEsIiJO/view)
-
-> Source: 合併自 Notion「Echo-guided CVC」「靜脈導管」「IV+B/C」＋「臨床問題特輯」CVC 位置題；Lumbar puncture 來自 Notion「醫學筆記(其他)」／Lumbar puncture；Heptabase「Chest tube」「放NG」「確認位置」「放入foley」「備物」「消毒」「無菌面x4」「固定：」「Lumbar puncture」＋ CNS infection 2024 highlight。
-
 ## Key Points
 
 ### Echo-guided CVC
 - **Indication**：生理監測、[休克](../04_Infection/Shock.md)病患給予大量輸液、高濃度藥物注射
 - **Contraindication**：沒有絕對禁忌症
 - **CVC 尖端位置**：**RA & SVC 交界上方 1–2 cm**
-  - [CXR](../03_Chest/Chest_X-Ray判讀.md) landmark：① 與 right main bronchus 平行處 ② 第 6 肋間
+  - [CXR](../03_Chest/Investigations/Chest_X-Ray判讀.md) landmark：① 與 right main bronchus 平行處 ② 第 6 肋間
 
 ### Lumbar puncture：Contraindication
 - 不確定的話，puncture 前先做 CT
@@ -37,10 +33,10 @@
 - **Indication**
   1. 引流 pleural space 的東西
      1. 血 ⇒ Hemothorax
-     2. 水 ⇒ [pleural effusion](../03_Chest/胸水與膿胸.md)
+     2. 水 ⇒ [pleural effusion](../03_Chest/Diseases/胸水與膿胸.md)
      3. 乳糜 ⇒ chylothorax
      4. 膿 ⇒ empyema
-     5. 氣 ⇒ [pneumothorax](../03_Chest/Pneumothorax.md)：
+     5. 氣 ⇒ [pneumothorax](../03_Chest/Diseases/Pneumothorax.md)：
         - large or progressive
         - 呼吸器（→ barotrauma）
         - broncho-pleural fistula
@@ -145,3 +141,13 @@
 
 ## Clinical Pearls
 （待補）
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch31 Vascular Access](https://drive.google.com/file/d/1RYNeC8xRdgMjyXq5R9iXqKwWxb6G4L7T/view)｜[Ch175 › Lumbar Puncture](https://drive.google.com/file/d/1oYU6g7eGgtUgIcTGRC0XdUWV1dGHymLV/view)｜[Ch261 › Tube Thoracostomy](https://drive.google.com/file/d/18pMlcq5LFwd27yS6r0VjmRWv_axlalNl/view)｜[Ch86 › Nasogastric Aspiration](https://drive.google.com/file/d/186vaz-qnAlPM26xomJPZqlWcXdvhzpm2/view)｜[Ch95 Complications of Urologic Procedures and Devices](https://drive.google.com/file/d/1YHgmWHIbEfHfT-181naYWusA9FEsIiJO/view)
+
+### Personal Notes & Sources
+
+> Source: 合併自 Notion「Echo-guided CVC」「靜脈導管」「IV+B/C」＋「臨床問題特輯」CVC 位置題；Lumbar puncture 來自 Notion「醫學筆記(其他)」／Lumbar puncture；Heptabase「Chest tube」「放NG」「確認位置」「放入foley」「備物」「消毒」「無菌面x4」「固定：」「Lumbar puncture」＋ CNS infection 2024 highlight。

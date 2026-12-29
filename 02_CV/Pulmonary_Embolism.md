@@ -1,11 +1,20 @@
+---
+aliases: ["PE", "Pulmonary Embolism", "肺栓塞", "肺動脈栓塞"]
+type: "disease"
+system: ["respiratory", "cardiovascular"]
+status: "draft"
+topics: ["thromboembolism", "pulmonary-vascular"]
+presentation: ["[[胸痛]]", "[[呼吸困難]]", "[[Syncope]]"]
+---
+
 # Pulmonary Embolism
 
-> 📖 **Tintinalli**：[Ch56 Venous Thromboembolism Including Pulmonary Embolism](https://drive.google.com/file/d/1Ja1kl8i5ngp1ltqYAJd5qK_9W_L2GGeA/view)｜[Ch56 › Clinical Features of Pulmonary Embolism](https://drive.google.com/file/d/1feACWQcuoPXJ44yTOvgDuAPN5b4u-4il/view)｜[Ch56 › Fibrinolysis for Pulmonary Embolism](https://drive.google.com/file/d/1q2hdtbTkpaSZKKyYNwjoge_4OEP4XwNf/view)
-
-> Source: Notion「Pulmonary Embolism」（醫學小筆記）；Heptabase「Pulmonary Embolism (PE)」「Virchow's triad」「Pleuritic pain」。抗凝藥物見 [DVT與抗凝血藥物](DVT與抗凝血藥物.md)。
+> 抗凝藥物見 [DVT與抗凝血藥物](DVT與抗凝血藥物.md)。
 
 ## Key Points
 > 💡 快速 history taking：**DVT/PE hx、單腳腫/痛、OP hx（<1 m）、咳血、cancer、HR 快**
+
+## Diagnosis
 
 ### Clinical S/S
 - 呼吸急促（54%）：最常見是呼吸困難，通常數秒內出現，靜止或活動後都可能（73%）
@@ -15,7 +24,7 @@
 ### 常見表現（Heptabase）
 - Dyspnea、Pleuritic pain、Cough、**腳痛、swelling**
 - Tachypnea、Tachycardia
-- Pleuritic pain 的鑑別：PE、[pneumonia](../03_Chest/Pneumonia.md)、[pleural effusion](../03_Chest/胸水與膿胸.md)、[pneumothorax](../03_Chest/Pneumothorax.md)
+- Pleuritic pain 的鑑別：PE、[pneumonia](../03_Chest/Diseases/Pneumonia.md)、[pleural effusion](../03_Chest/Diseases/胸水與膿胸.md)、[pneumothorax](../03_Chest/Diseases/Pneumothorax.md)
 
 ### 診斷（Heptabase）
 - **⭐️⭐️ 原則：D-dimer + CT**
@@ -57,3 +66,18 @@
 
 ## Clinical Pearls
 （待補）
+
+> [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
+> ![[Related.base#Related]]
+
+## References
+
+### Textbooks
+
+> 📖 **Tintinalli**：[Ch56 Venous Thromboembolism Including Pulmonary Embolism](https://drive.google.com/file/d/1Ja1kl8i5ngp1ltqYAJd5qK_9W_L2GGeA/view)｜[Ch56 › Clinical Features of Pulmonary Embolism](https://drive.google.com/file/d/1feACWQcuoPXJ44yTOvgDuAPN5b4u-4il/view)｜[Ch56 › Fibrinolysis for Pulmonary Embolism](https://drive.google.com/file/d/1q2hdtbTkpaSZKKyYNwjoge_4OEP4XwNf/view)
+
+### Personal Notes & Sources
+
+> Source: Notion「Pulmonary Embolism」（醫學小筆記）；Heptabase「Pulmonary Embolism (PE)」「Virchow's triad」「Pleuritic pain」。
