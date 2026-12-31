@@ -139,6 +139,15 @@
 | Maintenance | Fluconazole | 200–400 mg/day | 約 1 年 |
 | ICP 控制 | Serial LP → EVD → VP shunt | — | 第一線 serial LP；仍高壓 temporary EVD；嚴重或持續 VP shunt |
 
+### Cerebritis 抗生素（熱病，2026-10-16）
+- 以下三選一：
+  - **Ceftriaxone** `2 g IV q12h`
+  - **Cefotaxime** `2 g IV q4h`（where available）
+  - **Cefepime** `2 g IV q8h`
+- 再加上 **metronidazole** `500 mg IV q6–8h`
+- 療程：通常 **6–8 週**
+- 若感染來自鄰近部位（口腔、牙源性、鼻竇、mastoid），且 abscess 沒有做 culture，或因先前用過抗生素而結果不可靠：繼續經驗性療法，並保留 **anaerobic coverage**
+
 ## Disposition
 （待補）
 
@@ -150,6 +159,10 @@
 ### Textbooks
 
 > 📖 **Tintinalli**：[Ch174 › Central Nervous System Infections Bacterial Meningitis](https://drive.google.com/file/d/1yTU_F1n21IUx3eASvVD9I1tMIenu8l4H/view)｜[Ch174 › Viral Encephalitis](https://drive.google.com/file/d/16Apni4v-D7HhS4bHD8IIh1Ttza-XIBOd/view)｜[Ch175 › Lumbar Puncture](https://drive.google.com/file/d/1oYU6g7eGgtUgIcTGRC0XdUWV1dGHymLV/view)
+
+### Guidelines & Papers
+
+> 熱病：Cerebritis 抗生素（2026-10-16 查閱）
 
 ### Personal Notes & Sources
 

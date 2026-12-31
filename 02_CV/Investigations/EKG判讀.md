@@ -1,6 +1,16 @@
+---
+aliases: ["EKG", "ECG", "心電圖", "心電圖判讀", "OMI"]
+type: investigation
+system: ["cardiovascular"]
+status: draft
+---
+
 # EKG Interpretation
 
-> Related: [ACS急性冠心症](ACS急性冠心症.md)
+> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [[#AMI 定位]] · [[#ACS 進展（EKG）（Heptabase）|ACS 進展]] · [[#最重要、被當作 OMI 的四劍客（Heptabase）|OMI]] · [[#電解質異常]]
+
+> Related: [ACS急性冠心症](../Diseases/ACS急性冠心症.md)
 
 ## Key Points
 ### 判讀順序
@@ -11,7 +21,7 @@
 5. 心軸？— 看 I、II 是不是正的
 
 ### 導極方向
-![導極方向](assets/EKG_導極方向.jpeg)
+![導極方向](../assets/EKG_導極方向.jpeg)
 
 | 肢導極 | 角度 |
 |---|---|
@@ -21,8 +31,8 @@
 
 - EKG Lead（Heptabase 圖片：lead II 的 QRS 形成、mean electrical axis）
 
-  ![EKG Lead 1](assets/EKG_Lead_1.png)
-  ![EKG Lead 2](assets/EKG_Lead_2.png)
+  ![EKG Lead 1](../assets/EKG_Lead_1.png)
+  ![EKG Lead 2](../assets/EKG_Lead_2.png)
 
 ### 導極群組
 | 區域 | 導極 |
@@ -42,21 +52,21 @@
 | — | Proximal LAD | Septal（V1、V2） |
 | — | Distal LAD | Lateral（V5、V6） |
 
-![冠狀動脈分布](assets/EKG_冠狀動脈分布.png)
+![冠狀動脈分布](../assets/EKG_冠狀動脈分布.png)
 
 - Heptabase「STEMI的EKG」：T wave「對稱的」反轉
 - 🖼️ Schematic overview of the coronary arteries and their relation to the ECG leads（Heptabase 圖片）
 
-  ![冠狀動脈與導程](assets/STEMI_冠狀動脈與導程.png)
+  ![冠狀動脈與導程](../assets/STEMI_冠狀動脈與導程.png)
 - EKG family（Heptabase 圖片：同一區域的導程群組）
 
-  ![EKG family](assets/EKG_family.png)
+  ![EKG family](../assets/EKG_family.png)
 
 ### 下壁梗塞 → 貼右側心電圖
 - II、III、aVF ST elevation ⇒ 懷疑 inferior wall infarction ⇒ **貼右側心電圖**（V3–V6 改貼右胸）
 - **V4R–V6R ST elevation** ⇒ 可能是 **RCA occlusion** 合併右心梗塞
 
-![右側導極](assets/EKG_右側導極.png)
+![右側導極](../assets/EKG_右側導極.png)
 
 ### Conduction block
 - 1st degree AV block：PR >0.2 sec（一大格）
@@ -64,7 +74,7 @@
 ### Ischemic change
 - **NSTEMI**（不一定，但可能）：ST depression（J 點低於基準線 0.05 mV = 半小格）或 T wave inversion
 
-  ![NSTEMI V2-6 ST depression](assets/EKG_NSTEMI.png)
+  ![NSTEMI V2-6 ST depression](../assets/EKG_NSTEMI.png)
 - **STEMI 演變**：Peaked T ⇒ ST elevation ⇒ ST 下降＋biphasic T ⇒ Q wave ⇒ T wave inversion
 
 ### ACS 進展（EKG）（Heptabase）
@@ -73,7 +83,7 @@
 - **Reperfusion**：Terminal T-wave inversion（Pattern A）→ Later terminal T-wave inversion（Pattern A）→ Later still → Later: symmetric T-wave inversion（Pattern B）→ Return to baseline EKG（days–weeks）
 - Reperfusion 階段可再 reocclusion
 
-![ACS EKG 進展](assets/ACS_EKG進展.png)
+![ACS EKG 進展](../assets/ACS_EKG進展.png)
 
 ### 最重要、被當作 OMI 的四劍客（Heptabase）
 🖼️ 圖片轉錄
@@ -82,37 +92,10 @@
 3. Posterior STEMI
 4. De Winter sign
 
-**[Sgarbossa criteria](https://www.mdcalc.com/calc/1732/sgarbossas-criteria-mi-left-bundle-branch-block)** — [Smith-modified Sgarbossa criteria](https://www.mdcalc.com/calc/10353/modified-sgarbossas-criteria-mi-left-bundle-branch-block)（任何一項就要懷疑）
-1. **任意**導程出現 **concordant** 的 **ST elevation ≥1 mm**
-2. **V1、V2 或 V3** 出現 **ST depression ≥1 mm**
-3. **任意**導程出現 **discordant** 的 **ST elevation** 上升 **S 波深度 ≥25%**
-
-![Sgarbossa](assets/Sgarbossa.png)
-
-**HATW（Hyperacute T）**
-1. STEMI 早期變化：會有 **reciprocal change**
-
-   ![HATW STEMI 早期](assets/HATW_STEMI早期.png)
-2. [Hyperkalemia](../07_Nephro/高血鉀.md)：通常很多 lead 都會異常！
-
-   ![HATW Hyperkalemia](assets/HATW_Hyperkalemia.png)
-
-**De Winter**
-1. 在胸前導極（V1–V4）
-2. 上坡型（upsloping）ST depression（1–3 mm）
-3. 伴隨 hyperacute T wave
-
-![De Winter](assets/DeWinter.png)
+**獨立圖卡**　[[Sgarbossa Criteria]] · [[Hyperacute T Waves|HATW]] · [[De Winter Sign]]
 
 ### Wellens syndrome（Subacute）（Heptabase）
-- 經常是 **pain free**
-- Type A ⇒ Biphasic T waves
-
-  ![Wellens Type A](assets/Wellens_TypeA.png)
-- Type B ⇒ Deeply inverted T waves
-
-  ![Wellens Type B](assets/Wellens_TypeB.png)
-- Q：為什麼 Wellens 沒有在四劍客裡面？A：Wellens 其實代表的是 **"reperfusion" 的狀態**！（見上方 ACS 進展圖，reperfusion 那邊其實長得很像 Wellens）
+[[Wellens Syndrome|Type A、Type B 圖例與原筆記問答]] · [[#ACS 進展（EKG）（Heptabase）|回看 ACS 進展圖]]
 
 ### aVR STE（Heptabase）
 - **False positive 太高**！
@@ -122,12 +105,12 @@
 - **Pericarditis：Spodick sign** — 最常出現在 lead II
 - **Brugada syndrome** — 治療：不要做心導管、要放 ICD！！
 
-  ![Brugada](assets/Brugada.jpeg)
-- [中風](../06_Neuro/01_中風Stroke.md)時的心電圖特徵包括深且對稱的 T wave inversion，特別是在 V1 到 V4 的導聯中。
+  ![Brugada](../assets/Brugada.jpeg)
+- [中風](../../06_Neuro/01_中風Stroke.md)時的心電圖特徵包括深且對稱的 T wave inversion，特別是在 V1 到 V4 的導聯中。
 
 ### 電解質異常
-![鉀離子 EKG](assets/EKG_鉀離子.png)
-- **[Hypokalemia](../07_Nephro/低血鉀與鉀離子.md)**
+![鉀離子 EKG](../assets/EKG_鉀離子.png)
+- **[Hypokalemia](../../07_Nephro/低血鉀與鉀離子.md)**
   - P wave amplitude 增加
   - PR interval 延長
   - 廣泛 ST depression、T wave 變平或倒置
@@ -153,7 +136,7 @@
 6. 黏貼四肢導極
 7. 黏貼胸前導極 — 順序 **V1 → V2 → V4 → V6 → V3 → V5**
 
-   ![胸前導極位置](assets/EKG_胸前導極.png)
+   ![胸前導極位置](../assets/EKG_胸前導極.png)
 
    - V1：胸骨右緣第 4 肋間
    - V2：胸骨左緣第 4 肋間
@@ -174,6 +157,12 @@
 
 ## Clinical Pearls
 - 下壁 STEMI 要加做右側 EKG（怕合併右心梗塞）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

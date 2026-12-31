@@ -1,3 +1,10 @@
+---
+aliases: ["Complete AV Block", "三度房室傳導阻滯", "完全房室傳導阻滯", "Third degree AV block", "CHB"]
+type: disease
+system: ["cardiovascular"]
+status: draft
+---
+
 # Complete AV block
 
 ## Key Points
@@ -7,7 +14,7 @@
 - Cardiomyopathy（如 amyloidosis、sarcoidosis）
 - Myocarditis（如 Lyme disease、COVID-19）
 - Endocarditis with abscess formation
-- **[Hyperkalemia](../07_Nephro/高血鉀.md)**
+- **[Hyperkalemia](../../07_Nephro/高血鉀.md)**
 - Profound hypothyroidism（罕見 hyperthyroidism）
 - 其他：hypervagotonia、infiltrative malignancies、neuromuscular diseases
 
@@ -29,6 +36,12 @@
 
 ## Clinical Pearls
 - Bradycardia 先想酸中毒與高血鉀
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

@@ -1,6 +1,6 @@
 [NIHSS score](01_中風/NIHSS%20score.md)｜[02_中風Stroke - Management](02_中風Stroke%20-%20Management.md)
 
-> Related: [Atrial Fibrillation](../02_CV/Atrial_Fibrillation.md)（NOAC 選擇、1-3-6-12 法則）、[03_頭暈 Dizziness & Vertigo](03_頭暈%20Dizziness%20&%20Vertigo.md)、[意識改變](02_意識與癲癇/意識改變_AMS.md)、[Seizure](04_癲癇%20Seizure.md)（post-stroke seizure）、[IICP](頭痛與顱內壓/IICP.md)
+> Related: [Atrial Fibrillation](../02_CV/Arrhythmias/Atrial_Fibrillation.md)（NOAC 選擇、1-3-6-12 法則）、[03_頭暈 Dizziness & Vertigo](03_頭暈%20Dizziness%20&%20Vertigo.md)、[意識改變](02_意識與癲癇/意識改變_AMS.md)、[Seizure](04_癲癇%20Seizure.md)（post-stroke seizure）、[IICP](頭痛與顱內壓/IICP.md)
 
 ## Diagnosis
 
@@ -44,6 +44,13 @@
 
 ##### 急診的意義
 - **Forced gaze deviation 是 LVO 的線索**：NIHSS 第 2 項（Best gaze），以及 RACE、FAST-ED 等 LVO 量表，都有把它列進去
+#### Crossed sign 與定位
+- 例：
+  - 左眼：resting position 輕微 exotropia＋ptosis → **left CN3 palsy**
+  - 右側：**central facial palsy**＋肢體無力
+- 定位：至少在**中腦**以上
+  - ⚠️ 待確認：同側 CN3 palsy＋對側臉部與肢體無力，典型是左側中腦（Weber syndrome）；若有 aneurysm，CN3 也可能是被直接壓迫
+
 #### Posterior stroke 的 5D
 - **D**izziness
 - **D**iplopia（double vision）

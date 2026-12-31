@@ -1,6 +1,16 @@
+---
+aliases: ["Pacemaker", "ICD", "LVAD", "心律調節器", "植入式去顫器", "左心室輔助器"]
+type: device
+system: ["cardiovascular"]
+status: draft
+---
+
 # Pacemaker, ICD & LVAD
 
-> Related: [EKG判讀](EKG判讀.md)、[Tachycardia與QT延長](Tachycardia與QT延長.md)、[Shock](../04_Infection/Shock.md)、[GI bleeding](../05_GI%20&%20GU/GI_bleeding.md)
+> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [[#Pacemaker]] · [[#ICD]] · [[#LVAD]]
+
+> Related: [EKG判讀](../Investigations/EKG判讀.md)、[Tachycardia與QT延長](../Arrhythmias/Tachycardia與QT延長.md)、[Shock](../../04_Infection/Shock.md)、[GI bleeding](../../05_GI%20&%20GU/GI_bleeding.md)
 
 ## Pacemaker
 ### 基本概念
@@ -10,9 +20,9 @@
   - 監測 native 心律後 pacemaker 怎麼調整（Trigger／Inhibit／Dual）
   - 剩下兩碼（programmability、antitachycardia function）太難，交給 CV
 
-  ![NBG pacemaker code](assets/OBN_Pacemaker_1.png)
+  ![NBG pacemaker code](../assets/OBN_Pacemaker_1.png)
 
-  ![Quick and dirty of PPM](assets/OBN_Pacemaker_2.png)
+  ![Quick and dirty of PPM](../assets/OBN_Pacemaker_2.png)
 
 - Pacemaker 的 lead 都放在**右心** ⇒ 正常會是 **LBBB pattern**
   - 如果 LBBB 變成 **RBBB pattern** ⇒ 代表 pacing lead 可能跑掉了！
@@ -63,14 +73,14 @@
 
 ## LVAD
 ### 構造與併發症
-![LVAD 構造、CXR、EKG](assets/OBN_Pacemaker_10.png)
+![LVAD 構造、CXR、EKG](../assets/OBN_Pacemaker_10.png)
 
 🖼️ 圖片轉錄
 - LVAD 把血從 LV 送到 aorta；EKG 的 QRS 看得到，baseline 會有幫浦造成的電氣干擾
 - 靠 **RV function** 把血打到肺 ⇒ stable VF 或 VT 可能還能耐受
 - Complication：**Anemia（hemolysis）、Bleeding（吃 warfarin，INR 2–3）、Thromboembolism、Infection**
 
-  ![LVAD complication](assets/OBN_Pacemaker_11.png)
+  ![LVAD complication](../assets/OBN_Pacemaker_11.png)
 
 ### LVAD 病人 shock
 - 第一件事：**檢查機器有沒有在運作** ⇒ 聽診有沒有 **"whirr"** 的聲音
@@ -78,9 +88,9 @@
   - 聽得到 → 灌水、Dopamine，找原因：bleeding（GI bleeding？）、RV strain（EKG、bedside echo）、PE
 - 如果真的不幸 IHCA，還是可以壓胸，但要記得有 **LV rupture、intractable hemorrhage** 的風險（壓胸前要再三考慮）
 
-  ![LVAD unstable](assets/OBN_Pacemaker_12.png)
+  ![LVAD unstable](../assets/OBN_Pacemaker_12.png)
 
-  ![Unstable LVAD algorithm](assets/OBN_Pacemaker_13.png)
+  ![Unstable LVAD algorithm](../assets/OBN_Pacemaker_13.png)
 
 🖼️ 圖片轉錄（Unstable LVAD algorithm）
 - Rapid stabilization：airway、IV access、O2、monitor、MAP；聯絡 LVAD coordinator
@@ -94,6 +104,12 @@
 - Paced rhythm 原本 LBBB 變 RBBB → lead 移位
 - Paced rhythm 跳很快不一定是壞掉，可能是對 sepsis／發燒的正常反應
 - LVAD shock 先聽 whir
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

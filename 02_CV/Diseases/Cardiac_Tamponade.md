@@ -1,9 +1,16 @@
+---
+aliases: ["Cardiac Tamponade", "Tamponade", "心包填塞", "心包膜填塞"]
+type: disease
+system: ["cardiovascular"]
+status: draft
+---
+
 # Cardiac Tamponade
 
 ## Key Points
 > 💡 Pericardial effusion 的 **fluid 量 ≠ 壓力**（tamponade 嚴重程度）！
 
-![Tamponade 示意](assets/Tamponade_示意.png)
+![Tamponade 示意](../assets/Tamponade_示意.png)
 
 ## Diagnosis
 
@@ -18,10 +25,10 @@
 1. **Pulsus paradoxus（奇脈）**：吸氣時 SBP 下降 >10 mmHg
    - 機轉：pericardial 壓力大 → **吸氣時 RV 充血** → 往 LV 推 → SBP 下降
 
-     ![Pulsus paradoxus 機轉](assets/Tamponade_pulsus機轉.png)
+     ![Pulsus paradoxus 機轉](../assets/Tamponade_pulsus機轉.png)
    - Heptabase：Effusion 造成吸氣時 venous return，RV 朝 LV 擠壓，造成 stroke volume 下降
 
-     ![Pulsus paradoxus](assets/Tamponade_pulsus_paradoxus.png)
+     ![Pulsus paradoxus](../assets/Tamponade_pulsus_paradoxus.png)
 2. Distended jugular vein
 3. Muffled heart sound
 
@@ -43,6 +50,12 @@
 ## Clinical Pearls
 - 積液量不等於嚴重度，要看壓力（echo 看 RA/RV collapse）
 - 鑑別：[Constrictive Pericarditis](Constrictive_Pericarditis.md) 是 Kussmaul sign
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

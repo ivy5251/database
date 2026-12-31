@@ -21,11 +21,11 @@ status: "draft"
 - Distal airways
   1. **[Asthma](../03_Chest/Diseases/Asthma.md)**
   2. **[COPD](../03_Chest/Diseases/COPD.md)**
-  3. [Pulmonary edema](../02_CV/Pulmonary_edema.md)
-  4. [Pulmonary embolism](../02_CV/Pulmonary_Embolism.md)
+  3. [Pulmonary edema](../02_CV/Diseases/Pulmonary_edema.md)
+  4. [Pulmonary embolism](../02_CV/Diseases/Pulmonary_Embolism.md)
   5. Bronchiectasis
   6. Bronchiolitis
-  7. [Heart failure](../02_CV/Heart%20Failure.md)
+  7. [Heart failure](../02_CV/Diseases/Heart%20Failure.md)
   8. Sarcoidosis
 
 ### Stridor DDx（依位置）

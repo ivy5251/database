@@ -52,7 +52,7 @@ status: "draft"
 
 **其他**
 - IPF：honeycombing
-- 心因性[肺水腫](../../02_CV/Pulmonary_edema.md)：心臟大、肺門周圍充血、Kerley B lines、pleural effusion
+- 心因性[肺水腫](../../02_CV/Diseases/Pulmonary_edema.md)：心臟大、肺門周圍充血、Kerley B lines、pleural effusion
 - Diffuse bilateral infiltration ⇒ 想 PJP
 
 ### 管路位置

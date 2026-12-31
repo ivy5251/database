@@ -13,6 +13,8 @@
 - 做法
 	- **H**ead **i**mpulse
 		 ![Head impulse](assets/Head_impulse_test.jpg)
+		- 測試時有轉頭，測的比較是內耳不平衡（2026-10-19）
+		- **Positive** 代表 **peripheral** 出問題
 	- **N**ystagmus
 	- **T**est of **S**kew
 - 受過訓練的醫師用 HINTS 可比一般[神經學檢查](../00_%20Neurologic%20Exam%20神經學檢查.md)更早抓出中樞病灶

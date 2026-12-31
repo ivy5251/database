@@ -1,8 +1,16 @@
+---
+aliases: ["Aortic Dissection", "主動脈剝離", "急性主動脈症候群", "AAS"]
+type: disease
+system: ["cardiovascular"]
+presentation: ["[[胸痛]]"]
+status: draft
+---
+
 # Acute Aortic Syndrome
 
 ## Key Points
 ### 分類
-![Aortic dissection 分類](assets/AorticDissection_分類.png)
+![Aortic dissection 分類](../assets/AorticDissection_分類.png)
 
 **DeBakey**
 - I：升主動脈、弓及胸降主動脈，可能進展至腹主動脈
@@ -16,7 +24,7 @@
 
 ## Diagnosis
 ADD-RS評估流程
-![](assets/IMG_7850.png)
+![](../assets/IMG_7850.png)
 
 ### 影像
 - 懷疑 aortic dissection ⇒ 做 **CTA of Aorta**
@@ -24,9 +32,9 @@ ADD-RS評估流程
 - **鈣化點**通常出現在血管壁上 ⇒ 從不打藥的地方看
 
 ### Acute Aortic Syndrome的不同型態
-![](assets/Pasted%20image%2020261225112438.jpg)
+![](../assets/Pasted%20image%2020261225112438.jpg)
 
-![](assets/Aortic-Rupture.png)
+![](../assets/Aortic-Rupture.png)
 
 ## Management
 | Type A | Type B |
@@ -53,7 +61,13 @@ ADD-RS評估流程
 （待補）
 
 ## Clinical Pearls
-- [CXR](../03_Chest/Investigations/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索
+- [CXR](../../03_Chest/Investigations/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

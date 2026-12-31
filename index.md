@@ -35,6 +35,7 @@ title: Ivy's Emergency Medicine Notes
 ## 依系統瀏覽
 
 > [!section] Cardiovascular 心血管
+> - [[Cardiovascular Medicine|心血管總覽]] · [[胸痛]] · [[水腫與單腳腫]]
 > - [[ACS急性冠心症]]
 > - [[EKG判讀]]
 > - [[Aortic_Dissection|Aortic Dissection]]

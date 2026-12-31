@@ -17,8 +17,8 @@ status: "draft"
    1. Atelectasis
    2. 痰水血瘤
       - 痰：[pneumonia](../Diseases/Pneumonia.md)、ARDS
-      - 水：CHF、[pulmonary edema](../../02_CV/Pulmonary_edema.md)、ARDS
-3. 血管：[pulmonary embolism](../../02_CV/Pulmonary_Embolism.md)
+      - 水：CHF、[pulmonary edema](../../02_CV/Diseases/Pulmonary_edema.md)、ARDS
+3. 血管：[pulmonary embolism](../../02_CV/Diseases/Pulmonary_Embolism.md)
 - **Shunt**：有血流、無通氣
   - **Pneumonia**（痰在 airway 氣進不來）
   - Atelectasis

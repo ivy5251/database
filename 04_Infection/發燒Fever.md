@@ -10,7 +10,7 @@
 - **W**ind 通風 — **肺膨脹不全（atelectasis）術後最早開始發燒！！**
 - **W**ater 水路 — UTI
 - **W**ound 傷口 — 傷口感染
-- **W**alking 走動 — [DVT](../02_CV/DVT與抗凝血藥物.md)（深靜脈血栓）／血栓性靜脈炎
+- **W**alking 走動 — [DVT](../02_CV/Concepts/DVT與抗凝血藥物.md)（深靜脈血栓）／血栓性靜脈炎
 - **W**onder drugs 藥物 — **藥物／輸血**
 
 ### Fever of Unknown Origin（FUO）

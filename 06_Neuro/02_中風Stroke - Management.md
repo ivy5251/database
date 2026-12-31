@@ -19,7 +19,7 @@
 
 ### 不同機轉有不同的治療方式
 - **Thrombosis** → 用 anti-platelet
-- **Embolic** → 用 anti-coagulation（NOAC）：因 AF 導致中風什麼時候開始吃 NOAC、NOAC 選擇 → 見 [Atrial Fibrillation](../02_CV/Atrial_Fibrillation.md)
+- **Embolic** → 用 anti-coagulation（NOAC）：因 AF 導致中風什麼時候開始吃 NOAC、NOAC 選擇 → 見 [Atrial Fibrillation](../02_CV/Arrhythmias/Atrial_Fibrillation.md)
 
 ### Spontaneous ICH
 - 血壓控制目標：**<140**（若本身的 SBP：150–220）
@@ -29,6 +29,10 @@
 - Vasospasm 治療方式：**induced HTN、euvolemia**（不要變低也不要變高）
   - Induced HTN：可以用 Levophed ⇒ 因為對腦部血管的收縮比較沒那麼多
   - 真的還不行：放 DSA 直接打 nimodipine
+
+### Aneurysm
+- 有 **thrombus** 的 aneurysm 不一定需要夾掉（2026-10-21）
+  - ⚠️ 原紀錄未註明是否破裂，待確認；SAH 的 aneurysm 治療時間見上方
 
 ### CAA
 - 如果是 CAA 的 seizure 之治療目標：BP control！（跟 ICH 一樣）

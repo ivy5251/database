@@ -35,7 +35,7 @@
 - 披衣菌（Chlamydia trachomatis）
 - 感染、病毒性支氣管炎
 - 慢性吸入
-- 鬱血性[心衰竭](../02_CV/Heart%20Failure.md)
+- 鬱血性[心衰竭](../02_CV/Diseases/Heart%20Failure.md)
 - 囊性纖維化
 - 異物吸入
 - 胃食道逆流（GERD）

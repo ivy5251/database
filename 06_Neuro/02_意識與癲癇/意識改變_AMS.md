@@ -12,7 +12,7 @@
 | **T** | Trauma／Temperature／Tumor |
 | **I** | Infection：[腦膜炎](../../04_Infection/Meningitis.md)、腦炎、敗血症 |
 | **P** | Psychogenic 精神科因素 |
-| **S** | [Seizure](../04_癲癇%20Seizure.md)／[Stroke](../01_中風Stroke.md)／[Syncope](../../02_CV/Syncope.md)／SAH |
+| **S** | [Seizure](../04_癲癇%20Seizure.md)／[Stroke](../01_中風Stroke.md)／[Syncope](../../02_CV/Presentations/Syncope.md)／SAH |
 
 - Heptabase 補充：K 比較會影響心臟；Na 比較容易影響意識；hypothermia 也會影響意識
 

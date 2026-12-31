@@ -1,0 +1,141 @@
+filters:
+  and:
+  - file.ext == "md"
+  - '!file.inFolder("Templates")'
+  - note.system != null
+  - list(note.system).contains(list(this.system)[0])
+  - note.type != "map"
+properties:
+  file.name:
+    displayName: 筆記
+  note.type:
+    displayName: 類型
+  note.status:
+    displayName: 整理狀態
+  file.mtime:
+    displayName: 最後修改
+  note.presentation:
+    displayName: 主訴
+views:
+- type: table
+  name: All
+  order:
+  - file.name
+  - type
+  - status
+  - file.mtime
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Diseases
+  filters:
+    and:
+    - note.type == "disease"
+  order:
+  - file.name
+  - presentation
+  - status
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Presentations
+  filters:
+    and:
+    - note.type == "presentation"
+  order:
+  - file.name
+  - status
+  - file.mtime
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Procedures
+  filters:
+    and:
+    - note.type == "procedure"
+  order:
+  - file.name
+  - status
+  - file.mtime
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Investigations
+  filters:
+    and:
+    - note.type == "investigation"
+  order:
+  - file.name
+  - status
+  - file.mtime
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Concepts
+  filters:
+    and:
+    - note.type == "concept"
+  order:
+  - file.name
+  - status
+  - file.mtime
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Scores
+  filters:
+    and:
+    - note.type == "score"
+  order:
+  - file.name
+  - status
+  - file.mtime
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Devices
+  order:
+  - file.name
+  - status
+  - file.mtime
+  filters:
+    and:
+    - note.type == "device"
+- type: table
+  name: Medications
+  order:
+  - file.name
+  - status
+  - file.mtime
+  filters:
+    and:
+    - note.type == "medication"
+- type: table
+  name: Reviewing
+  filters:
+    and:
+    - note.status == "reviewing"
+  order:
+  - file.name
+  - type
+  - file.mtime
+  sort:
+  - property: file.mtime
+    direction: DESC
+- type: table
+  name: Recently Updated
+  order:
+  - file.name
+  - type
+  - status
+  - file.mtime
+  sort:
+  - property: file.mtime
+    direction: DESC

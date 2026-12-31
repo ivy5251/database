@@ -1,6 +1,6 @@
 # Trauma Overview
 
-> 子題另見：[Fat_Embolism_Syndrome](../12_其他外科/Fat_Embolism_Syndrome.md)、[TIC外傷性凝血病變](TIC外傷性凝血病變.md)、[IAH](../05_GI%20&%20GU/IAH與Abdominal_compartment_syndrome.md)、[Aortic_Dissection](../02_CV/Aortic_Dissection.md)、[頭部外傷 Head Trauma](頭部外傷%20Head%20Trauma.md)、[脫臼](脫臼.md)、[Primary Survey (ABCDE)](../01_流程與處置/初級評估x-ABCDE.md)、[POCUS](../01_流程與處置/POCUS.md)（E-FAST）、[血行動力學](../01_流程與處置/血行動力學與重症.md)
+> 子題另見：[Fat_Embolism_Syndrome](../12_其他外科/Fat_Embolism_Syndrome.md)、[TIC外傷性凝血病變](TIC外傷性凝血病變.md)、[IAH](../05_GI%20&%20GU/IAH與Abdominal_compartment_syndrome.md)、[Aortic_Dissection](../02_CV/Diseases/Aortic_Dissection.md)、[頭部外傷 Head Trauma](頭部外傷%20Head%20Trauma.md)、[脫臼](脫臼.md)、[Primary Survey (ABCDE)](../01_流程與處置/初級評估x-ABCDE.md)、[POCUS](../01_流程與處置/POCUS.md)（E-FAST）、[血行動力學](../01_流程與處置/血行動力學與重症.md)
 
 ## Key Points
 ### Lactate 的意義
@@ -59,7 +59,7 @@
   | E | Normal | Motor and sensory function are normal |  
 
 - Myelopathy 有時候會伴隨 radiculopathy（Heptabase）
-- 內科：vital sign、心律、氧合、neurologic sign；注意低血壓、[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、[DVT](../02_CV/DVT與抗凝血藥物.md)
+- 內科：vital sign、心律、氧合、neurologic sign；注意低血壓、[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、[DVT](../02_CV/Concepts/DVT與抗凝血藥物.md)
   - Glucocorticoids：methylprednisolone（原筆記：實證可改善 neurologic outcome）
 - 外科：decompression & stabilization
   - Closed reduction：cervical spine fracture with subluxation 可以，**胸腰椎不行**

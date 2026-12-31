@@ -17,7 +17,7 @@ status: "draft"
   3. 痰阻塞程度
 - 不要遺漏
   - 呼吸道阻塞（痰、COPD、asthma）
-  - [心衰竭](../../02_CV/Heart%20Failure.md)
+  - [心衰竭](../../02_CV/Diseases/Heart%20Failure.md)
   - 肺炎
   - [氣胸](../Diseases/Pneumothorax.md)
   - 肺栓塞

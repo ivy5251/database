@@ -21,7 +21,7 @@ status: "draft"
 - 心臟肥大
 - 肺間質、肺門周圍血管充血
 - Kerley B lines
-- [Pleural effusion](../03_Chest/Diseases/胸水與膿胸.md)
+- [Pleural effusion](../../03_Chest/Diseases/胸水與膿胸.md)
 
 ## Management
 （待補）
@@ -33,7 +33,10 @@ status: "draft"
 （待補）
 
 ## Clinical Pearls
-- AF RVR 心跳太快也會造成肺水腫（見 [Atrial_Fibrillation](Atrial_Fibrillation.md)）
+- AF RVR 心跳太快也會造成肺水腫（見 [Atrial_Fibrillation](../Arrhythmias/Atrial_Fibrillation.md)）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
 > 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。

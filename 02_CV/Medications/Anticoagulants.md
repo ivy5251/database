@@ -1,17 +1,21 @@
-# DVT & Anticoagulants
+---
+aliases: ["抗凝血藥物", "抗凝劑", "Anticoagulation", "DOAC", "Warfarin", "Heparin", "Fondaparinux"]
+type: medication
+system: [cardiovascular]
+status: reviewing
+---
+
+# Anticoagulants
+
+> [!summary] [[DVT與抗凝血藥物|回原筆記]] · [[DVT]] · [[Pulmonary_Embolism|PE]]
+> 原始學習紀錄，內容待核對。
 
 ## Key Points
 ### 抗血栓藥分類
-1. **Anti-platelet**：**動脈** → [ACS](ACS急性冠心症.md) 的 thrombus（platelet activation）
+1. **Anti-platelet**：**動脈** → [ACS](../Diseases/ACS急性冠心症.md) 的 thrombus（platelet activation）
 2. **Anti-coagulation**：**靜脈** → AF、DVT、PE（抑制 factor X 等）
 
-> 註：原筆記寫「Pulmonary edema」，推測是 [pulmonary embolism](Pulmonary_Embolism.md) 筆誤，已改為 PE。
-
-### 其他
-- DVT 的人打通血管之後很容易 sepsis（細菌可以流到身體其他地方）
-
-## Management
-（待補）
+> 註：原筆記寫「Pulmonary edema」，推測是 [pulmonary embolism](../Diseases/Pulmonary_Embolism.md) 筆誤，已改為 PE。
 
 ## Medications
 ### DVT
@@ -43,18 +47,15 @@
 - Parenteral 抗凝第 1 或 2 天開始，至少併用 5 天且直到 INR 達治療範圍
 - 18–59 歲：10 mg PO QD × 2 天；≥60 歲：5 mg PO QD × 2 天；之後調整至 INR 2–3
 
-#### Thrombolytics
-- DVT 一般不用，除非有高肢體喪失風險，或 **acute PE with cardiopulmonary compromise**
-- Alteplase：0.01 mg/kg/hr（max 1 mg/hr）catheter-directed intrathrombus infusion
-- 其他：Streptokinase、recombinant human urokinase
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
-## Disposition
-（待補）
-
-## Clinical Pearls
-（待補）
+> [!example]- Related Notes
+> ![[Related.base#Related]]
 
 ## References
+
+以下沿用原筆記的整體來源，尚未逐條對照。
 
 ### Textbooks
 

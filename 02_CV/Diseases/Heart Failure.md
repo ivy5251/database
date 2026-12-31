@@ -1,8 +1,8 @@
 ---
 aliases: ["HF", "CHF", "心衰竭", "心臟衰竭"]
 type: "disease"
-presentation: ["[[呼吸困難]]"]
 system: ["respiratory", "cardiovascular"]
+presentation: ["[[呼吸困難]]", "[[水腫與單腳腫]]"]
 status: "draft"
 ---
 
@@ -27,14 +27,14 @@ status: "draft"
 - **JVD、peripheral edema、肝腫大（liver congestion）**
 - 心音：S3 gallop（S2 後面緊接小聲）
 - 呼吸音：pulmonary edema → **crackles**！！
-- 參考：評估 fluid status（見 [脫水](../07_Nephro/脫水.md)）
+- 參考：評估 fluid status（見 [脫水](../../07_Nephro/脫水.md)）
 
 ### 診斷性檢查
 1. Natriuretic peptides：**NT-proBNP >125 pg/mL** 或 **BNP >35 pg/mL** → 至少一項達成需做心臟超音波
 2. 心臟超音波
    - 可以看 lung 有沒有 B lines（Heptabase）
 
-     ![B-lines](assets/HF_B-lines.webp)
+     ![B-lines](../assets/HF_B-lines.webp)
 
 ### Right heart failure 表現（想像 SVC、IVC 不能好好回流）
 1. JVD（一眼就看出來）
@@ -65,6 +65,9 @@ status: "draft"
 ## Clinical Pearls
 - 急性惡化先找 MY HEART FAILS 誘因
 - 相關：[Pulmonary edema](Pulmonary_edema.md)
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
 > 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。

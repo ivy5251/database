@@ -34,6 +34,6 @@ status: "organized"
 
 切換分頁查看疾病、主訴、處置、檢查、概念與評分。Reviewing 列出待核對內容，Recently Updated 按修改時間排列。
 
-![[Respiratory.base]]
+![[Systems.base#All]]
 
 [[Diseases.base|跨科疾病庫]]

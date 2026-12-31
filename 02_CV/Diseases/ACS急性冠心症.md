@@ -1,6 +1,17 @@
+---
+aliases: ["ACS", "急性冠心症", "急性冠心症候群", "Acute Coronary Syndrome", "STEMI", "NSTEMI", "Troponin", "Takotsubo"]
+type: disease
+system: ["cardiovascular"]
+presentation: ["[[胸痛]]"]
+status: draft
+---
+
 # Acute Coronary Syndrome (ACS)
 
-> Related: [EKG判讀](EKG判讀.md)、[胸痛](../15_症狀導向/胸痛.md)、[Pacemaker, ICD & LVAD](Pacemaker_ICD_LVAD.md)
+> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [[#Diagnosis|診斷]] · [[#hs-Troponin I f/u 原則（OBN）|Troponin]] · [[#NSTEMI 什麼時候做 PCI？（OBN）|PCI]] · [[#Medications|用藥]]
+
+> Related: [EKG判讀](../Investigations/EKG判讀.md)、[胸痛](../../15_症狀導向/胸痛.md)、[Pacemaker, ICD & LVAD](../Devices/Pacemaker_ICD_LVAD.md)
 
 ## Key Points
 - ACS 包含：**UA、NSTEMI、STEMI**
@@ -47,14 +58,14 @@
   - 追蹤 3 hr troponin I、EKG 及症狀
   - 暫不發 CV 會診（就算 >5 倍），並在病歷上寫出 troponin I 升高的可能原因
 
-  ![hs-cTn 3 hr 流程](assets/OBN_Troponin_1.png)
+  ![hs-cTn 3 hr 流程](../assets/OBN_Troponin_1.png)
 
   🖼️ 圖片轉錄：Suspect ACS → typical symptoms 和/或 ischemic ECG change（同時留意 high risk conditions）
   - 0 hr hs-cTn **<99th**，3 hr 後 f/u：3 hr 仍 <99th → rule out（low risk）；3 hr >99th 但 delta <50% → close observation、f/u hs-cTn；3 hr >99th 且 delta >50% → **rule in（high risk）**
   - 0 hr hs-cTn **>99th**：0 hr >5× 99th 且有典型症狀和 ischemic ECG change → **rule in**；3 hr delta >20% → **rule in**；3 hr delta <20% → observe、work up 鑑別診斷
   - Delta = (3 hr − 0 hr) / 0 hr
 
-  ![Troponin 升高的其他原因](assets/OBN_Troponin_2.png)
+  ![Troponin 升高的其他原因](../assets/OBN_Troponin_2.png)
 
   🖼️ 圖片轉錄（Troponin 升高的原因，adapted from Jaffe et al）
   - Cardiac：cardiac contusion、cardiac surgery、cardioversion、endomyocardial biopsy、acute & chronic heart failure、aortic dissection、aortic valve disease、HCM、tachyarrhythmia、bradyarrhythmia／heart block、apical ballooning syndrome、post-PCI、rhabdomyolysis with myocyte necrosis、myocarditis／endocarditis／pericarditis
@@ -64,9 +75,9 @@
 - STEMI 的 ST-T 演變：**Peaked T ⇒ ST elevation ⇒ ST 下降＋biphasic T ⇒ Q wave ⇒ T wave inversion**
 - STEMI ST-T change 過程
 
-  ![STEMI ST-T 演變](assets/STEMI_STT演變.png)
+  ![STEMI ST-T 演變](../assets/STEMI_STT演變.png)
 - NSTEMI 可能表現：ST depression（J 點低於基準線 0.05 mV，半小格）或 T wave inversion
-- 導程定位見 [EKG判讀](EKG判讀.md)
+- 導程定位見 [EKG判讀](../Investigations/EKG判讀.md)
 
 ### Angina
 **定義 ×3**
@@ -86,7 +97,7 @@
 ## 併發症與相關疾病
 
 ### ACS 併發症（Heptabase）
-- **Mechanical**：acute [heart failure](Heart%20Failure.md), cardiogenic [shock](../04_Infection/Shock.md), mitral valve dysfunction from papillary muscle rupture or dysfunction, left ventricular aneurysms, free wall rupture, ventricular septal defect, aneurysm, pseudoaneurysm
+- **Mechanical**：acute [heart failure](Heart%20Failure.md), cardiogenic [shock](../../04_Infection/Shock.md), mitral valve dysfunction from papillary muscle rupture or dysfunction, left ventricular aneurysms, free wall rupture, ventricular septal defect, aneurysm, pseudoaneurysm
 - **Arrhythmic**：ventricular or atrial arrhythmias, sinus or atrioventricular node block
   - **嚴重心律不整（eg: VF）多在 acute MI 後的第一個小時**（up to 4.5%）and declines rapidly
 
@@ -133,7 +144,7 @@
   - **有 bleeding risk**（GI bleeding、ICH、CVA/TIA、嚴重肝功能不良、正在用 oral anticoagulant）⇒ 選 **Clopidogrel**（Prasugrel 用在 CVA、TIA 病人會增加出血風險）
   - 不然 Ticagrelor、Prasugrel 效果比較好
 
-  ![P2Y12 選擇（Asia）](assets/OBN_MI用藥_1.png)
+  ![P2Y12 選擇（Asia）](../assets/OBN_MI用藥_1.png)
 
   🖼️ 圖片轉錄（Asia，High ischemia ↔ High bleeding）
   - **Ticagrelor（180/90）**：high potency and low bleeding risk（all cause mortality／CV death）；caution：BMI <25 kg/m² and age ≥65–75 years（major bleeding；療效沒比較好且可能比較多出血風險）；short DAPT：A+T [3 month] → T [12 months]
@@ -142,7 +153,7 @@
 
 - **NSTEMI 跟 STEMI 差別在 Prasugrel！** NSTEMI 不用 Prasugrel（除非 PCI 做完確定有 finding，健保給付問題）
 
-  ![NSTE-ACS 抗血小板與抗凝](assets/OBN_MI用藥_2.png)
+  ![NSTE-ACS 抗血小板與抗凝](../assets/OBN_MI用藥_2.png)
 
   🖼️ 圖片轉錄（Recommendations for NSTE-ACS）
   - Antiplatelet：aspirin 300 mg（non-enteric coated）loading，100 mg QD；加 P2Y12：Ticagrelor 180 mg loading、90 mg bid；Clopidogrel 300–600 mg loading、75 mg QD（不能用 ticagrelor 時）；Prasugrel 在預計 PCI 時可考慮
@@ -152,7 +163,7 @@
 - 低 bleeding risk：DAPT（Aspirin + Clopidogrel）+ DOAC
 - 高 bleeding risk：Clopidogrel + DOAC
 
-  ![ACS + AF](assets/OBN_MI用藥_3.png)
+  ![ACS + AF](../assets/OBN_MI用藥_3.png)
 
   🖼️ 圖片轉錄（NSTE-ACS + AF）
   - CHA₂DS₂-VASc <2 → DAPT 12 個月 → Aspirin
@@ -165,13 +176,13 @@
   - ex. 做完 cath 血壓 borderline 還被開了 ACEI、beta-blocker
 - 所以對 post-cath 用藥還是要有基本認知
 
-![Beta-blocker](assets/OBN_MI用藥_4.png)
+![Beta-blocker](../assets/OBN_MI用藥_4.png)
 
-![硝化劑](assets/OBN_MI用藥_5.png)
+![硝化劑](../assets/OBN_MI用藥_5.png)
 
-![RAA system 阻斷劑](assets/OBN_MI用藥_6.png)
+![RAA system 阻斷劑](../assets/OBN_MI用藥_6.png)
 
-![Statins 強度與劑量](assets/OBN_MI用藥_7.png)
+![Statins 強度與劑量](../assets/OBN_MI用藥_7.png)
 
 🖼️ 圖片轉錄（MI 後常規醫學療法）
 | 藥物 | 適應症 | 劑量／給藥 | 避免／注意 |
@@ -188,7 +199,7 @@
 - 建議 MI 病人**出院前**就開始 statin 或 Vytorin
 
 ### 孕婦 ACS（OBN）
-![孕婦 ACS 用藥](assets/OBN_MI用藥_8.png)
+![孕婦 ACS 用藥](../assets/OBN_MI用藥_8.png)
 
 🖼️ 圖片轉錄
 - **Aspirin**：低劑量（60–100 mg）整個孕程都可以用；高劑量（325 mg）32 週以後要避免（以免 PDA 關閉）
@@ -198,7 +209,7 @@
 - 放射性檢查／心導管
   - STEMI、高風險 NSTEMI 孕婦第一優先還是做心導管 ± 支架
   - Iodinated contrast 沒有 mutagenic／teratogenic effect，但要注意出生後甲狀腺功能
-  - 50 mSv 以下不會造成胎兒輻射傷害；coronary angiography <1 mSv，影響可忽略（見 [急診影像注意事項](../14_其他/急診影像注意事項.md)）
+  - 50 mSv 以下不會造成胎兒輻射傷害；coronary angiography <1 mSv，影響可忽略（見 [急診影像注意事項](../../14_其他/急診影像注意事項.md)）
   - 裝 DES 要吃至少兩個月以上 DAPT，前兩個孕期可以用，第三孕期建議 BMS
   - Fibrinolysis 是相對禁忌，必要時還是可以打
   - 孕婦急救：肚子往左推、IV 打在 diaphragm 以上、CPR 超過 4 分鐘沒 ROSC 就要 resuscitative cesarean delivery
@@ -208,6 +219,12 @@
 
 ## Clinical Pearls
 - CKMB 可偵測 re-infarction（Troponin 要 2 週才降）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 
