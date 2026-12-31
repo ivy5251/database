@@ -26,6 +26,12 @@ status: organized
 
 [[Sgarbossa Criteria]] · [[Hyperacute T Waves|HATW]] · [[De Winter Sign]] · [[Wellens Syndrome]] · [[EKG判讀#ACS 進展（EKG）（Heptabase）|ACS 進展圖]]
 
+## 💭 臨床問題
+
+![[Clinical Questions.base#Questions by System]]
+
+[[Clinical Questions|全部問題與查證進度]]
+
 ## 心血管筆記庫
 
 用 Diseases 查疾病、Investigations 查判讀。Reviewing 顯示待核對的課程紀錄，Recently Updated 依修改時間排序。整理狀態不代表醫學證據已核實。

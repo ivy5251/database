@@ -1,6 +1,20 @@
+---
+aliases: ["腦膜炎", "CNS Infection", "Bacterial Meningitis", "腦炎", "Encephalitis", "HSV Encephalitis", "Cryptococcal Meningitis", "隱球菌腦膜炎", "Cerebritis"]
+type: "disease"
+system: ["infection", "neurology"]
+presentation: ["[[發燒Fever]]", "[[05_頭痛]]", "[[意識改變_AMS]]"]
+topics: ["[[抗生素]]", "[[05_頭痛]]", "[[管路與Procedure]]"]
+status: "reviewing"
+---
+
 # Meningitis & CNS Infection
 
-> Related: [Lines & Procedures](../01_流程與處置/管路與Procedure.md)（LP contraindication）、[05_頭痛](../06_Neuro/05_頭痛.md)
+## ⚡ Quick Reference
+
+[[#Investigations|LP 與檢查]] · [[#CNS infection protocol（OBN）|用藥 protocol]] · [[#依照歲數]] · [[#依照 factor（經驗性）|依危險因子]] · [[#Cerebritis 抗生素（熱病，2026-10-16）|Cerebritis]]
+
+
+> Related: [Lines & Procedures](../01_流程與處置/管路與Procedure.md)（LP contraindication）、[05_頭痛](../06_Neuro/01-Presentations/05_頭痛.md)
 
 ## Key Points
 - 典型症狀：發燒、頭痛（燒退後頭痛不會退）、嘔吐、脖子僵直、意識改變
@@ -17,13 +31,17 @@
 
 ## Diagnosis
 
-### CNS infection 症狀（CNS infection 2024 highlight）
+### Clinical Presentation
+
+#### CNS infection 症狀（CNS infection 2024 highlight）
 1. Headache（84%）
 2. Fever（74%）
 3. Neck stiffness（74%）
 4. Mental status change（71%）
 
-### PE（Heptabase）
+### Physical Examination
+
+#### PE（Heptabase）
 - Kernig's sign + Brudzinski's sign
   - Kernig：把小腿拉直然後問病人「脖子會不會痛」（**K**nee 打直 = **K**ernig）
   - Brudzinski：看腿會不會彎曲
@@ -37,20 +55,22 @@
   - 症狀：頭痛、噁心、嘔吐…
   - 真的懷疑就做 lumbar puncture
 
-### CSF lactate：causes of elevated lactate（Heptabase 2025-12-12）
+### Investigations
+- 什麼時候 LP 前要先做 CT？
+  - 懷疑有其他 brain lesion
+  - 怕 brain edema 太嚴重
+- 驗 EBV（常見且容易造成腦部病變）
+
+#### CSF lactate：causes of elevated lactate（Heptabase 2025-12-12）
 - 代表腦部有能量在被消耗掉
 - Bacterial meningitis
   - Lactate may be especially helpful following neurosurgery or external ventricular drain placement, which may alter the baseline CSF chemistries.
   - Lactate is elevated in Listeria meningitis, which can be helpful because Listeria meningitis may occasionally cause an ambiguous pattern of conventional CSF results.
 - Other CNS infections：tuberculous meningitis、fungal meningitis
-- Seizures（especially [status epilepticus](../06_Neuro/04_癲癇%20Seizure.md) and focal seizures with loss of consciousness）
+- Seizures（especially [status epilepticus](../06_Neuro/02-Diseases/Status%20Epilepticus.md) and focal seizures with loss of consciousness）
 - Malignancy（metastasis）
 
 ## Management
-- 什麼時候 LP 前要先做 CT？
-  - 懷疑有其他 brain lesion
-  - 怕 brain edema 太嚴重
-- 驗 EBV（常見且容易造成腦部病變）
 - **做 LP 取得檢體後馬上給經驗性抗生素**，再等 culture
 
 ## Medications
@@ -148,11 +168,14 @@
 - 療程：通常 **6–8 週**
 - 若感染來自鄰近部位（口腔、牙源性、鼻竇、mastoid），且 abscess 沒有做 culture，或因先前用過抗生素而結果不可靠：繼續經驗性療法，並保留 **anaerobic coverage**
 
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - 不要為了等 LP 或 CT 延遲抗生素（原筆記：LP 後馬上給）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

@@ -1,4 +1,17 @@
+---
+aliases: ["發燒", "Fever", "FUO", "不明熱", "術後發燒", "管路感染", "退燒藥"]
+type: "presentation"
+system: ["infection"]
+topics: ["[[Shock]]", "[[Meningitis]]", "[[Febrile_Neutropenia]]", "[[感染總論與流感]]"]
+status: "draft"
+---
+
 # Fever
+
+## ⚡ Quick Reference
+
+[[#Fever survey|發燒檢驗]] · [[#術後發燒 5W]] · [[#管路感染]] · [[#Fever of Unknown Origin（FUO）|FUO]] · [[#退燒藥]] · [[Febrile_Neutropenia|FN]]
+
 
 > Related: [感染總論與流感](感染總論與流感.md)、[Antibiotics](抗生素.md)、[Meningitis](Meningitis.md)、[Febrile Neutropenia](Febrile_Neutropenia.md)
 
@@ -10,7 +23,7 @@
 - **W**ind 通風 — **肺膨脹不全（atelectasis）術後最早開始發燒！！**
 - **W**ater 水路 — UTI
 - **W**ound 傷口 — 傷口感染
-- **W**alking 走動 — [DVT](../02_CV/Concepts/DVT與抗凝血藥物.md)（深靜脈血栓）／血栓性靜脈炎
+- **W**alking 走動 — [DVT](../02_CV/07-Concepts/DVT與抗凝血藥物.md)（深靜脈血栓）／血栓性靜脈炎
 - **W**onder drugs 藥物 — **藥物／輸血**
 
 ### Fever of Unknown Origin（FUO）
@@ -86,11 +99,15 @@
 - Scanol → Ibuprofen → **Varen（Diclofenic）塞屁股**（原文拼法）
 - 針劑：Propacetamol
 
-## Disposition
-（待補）
+## 相關疾病
 
-## Clinical Pearls
-（待補）
+![[Diseases.base#Presentation]]
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

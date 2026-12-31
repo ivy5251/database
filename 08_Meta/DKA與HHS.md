@@ -91,21 +91,10 @@
 
 ![Potassium：K <3.3](assets/OBN_DKA_6.png)
 
-🖼️ 圖片轉錄（K <3.3 的投影片註解）
-- K <3.3：**hold RI line**，並給 K20 點滴
-- K <2.0：可考慮 KCl 2 pc in N/S 500 cc，run 4 hr（125 cc/hr），from peripheral line
-- ⚠️ 原文如此，待查證：K20 後面標「0.298 mEq」、KCl 2 pc 標「0.596 mEq」，單位或數值看起來不對
 
 ![Potassium：K 3.3–5.3](assets/OBN_DKA_7.png)
 
 ![Potassium：K >5.3](assets/OBN_DKA_8.png)
-
-🖼️ 圖片轉錄（ADA 流程圖的 potassium 分支＋投影片註解）
-- 先確認腎功能足夠（urine output 約 50 mL/hr）
-- K <3.3：hold insulin，每小時給 20–40 mEq K 直到 K >3.3
-- K 3.3–5.3：每公升 IV fluid 加 20–30 mEq K，維持 K 4–5 ⇒ **也要給含鉀點滴！K 3.3–4.0 用 K20 in fluid；K 4.0–5.0 用 K10 in fluid**
-- K >5.3：不給 K（不給含鉀點滴），但兩小時後測 K
-- ⚠️ 原文如此，待查證：文字寫 K <3.3 以「20–30 mEq」補充，流程圖寫每小時 20–40 mEq
 
 ### Sodium bicarbonate（Jusomin）
 - 所有 guideline 都**不建議 DKA 常規用 sodium bicarbonate**，除非嚴重酸血症

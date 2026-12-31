@@ -38,7 +38,10 @@
 
 ## Lung
 - A line 代表正常的肺部狀態
-- B line：則顯示肺間質水腫，這對於診斷[肺水腫](../02_CV/Diseases/Pulmonary_edema.md)、急性呼吸窘迫綜合症（ARDS）和[肺炎](../03_Chest/Diseases/Pneumonia.md)具有重要意義。
+- B line：則顯示肺間質水腫，這對於診斷[肺水腫](../02_CV/02-Diseases/Pulmonary_edema.md)、急性呼吸窘迫綜合症（ARDS）和[肺炎](../03_Chest/Diseases/Pneumonia.md)具有重要意義。
+
+> [!question]+ 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
 ## References
 

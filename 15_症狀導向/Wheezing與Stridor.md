@@ -21,11 +21,11 @@ status: "draft"
 - Distal airways
   1. **[Asthma](../03_Chest/Diseases/Asthma.md)**
   2. **[COPD](../03_Chest/Diseases/COPD.md)**
-  3. [Pulmonary edema](../02_CV/Diseases/Pulmonary_edema.md)
-  4. [Pulmonary embolism](../02_CV/Diseases/Pulmonary_Embolism.md)
+  3. [Pulmonary edema](../02_CV/02-Diseases/Pulmonary_edema.md)
+  4. [Pulmonary embolism](../02_CV/02-Diseases/Pulmonary_Embolism.md)
   5. Bronchiectasis
   6. Bronchiolitis
-  7. [Heart failure](../02_CV/Diseases/Heart%20Failure.md)
+  7. [Heart failure](../02_CV/02-Diseases/Heart%20Failure.md)
   8. Sarcoidosis
 
 ### Stridor DDx（依位置）
@@ -43,7 +43,7 @@ status: "draft"
 ![[Diseases.base#Presentation]]
 
 ## Management
-- 喉頭水腫造成 stridor：Adrenaline（Bosmin）吸入（見 [常用藥物](../01_流程與處置/常用藥物.md#inhalation-選擇)）
+- 喉頭水腫造成 stridor：Adrenaline（Bosmin）吸入（見 [[常用藥物#Inhalation 選擇|常用藥物]]）
 - Anaphylaxis：Epinephrine 0.3–0.5 mg IM 大腿外側（R1 Checklist）
 
 ## Medications

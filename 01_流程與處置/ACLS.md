@@ -18,7 +18,7 @@
   - 肺：Thrombosis, pulmonary
 
 ## Management
-- [Tachycardia](../02_CV/Arrhythmias/Tachycardia與QT延長.md) algorithm
+- [Tachycardia](../02_CV/03-Arrhythmias/Tachycardia與QT延長.md) algorithm
 
   ![ACLS Tachycardia](assets/ACLS_tachycardia.png)
 
@@ -30,7 +30,7 @@
 - Manage airway：early placement of endotracheal tube；waveform capnography or capnometry to confirm and monitor ETT placement
 - Manage respiratory parameters：start 10 breaths/min；titrate FiO2 for SpO2 92–98%；PaCO2 35–45 mmHg
 - Manage hemodynamic parameters：crystalloid and/or vasopressor or inotrope for goal SBP >90 mmHg or MAP >65 mmHg
-- Obtain 12-lead [ECG](../02_CV/Investigations/EKG判讀.md)
+- Obtain 12-lead [ECG](../02_CV/04-Investigations/EKG判讀.md)
 
 **Continued management and additional emergent activities**
 - Consider emergent cardiac intervention if：

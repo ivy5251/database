@@ -542,3 +542,26 @@
   line-height: 1.6;
   color: var(--text-faint);
 }
+
+/* --------------------------------------------------------------------------
+   12. 💭 Questions I've Had：臨床問題區塊加強顯示
+   套用到所有 > [!question]；想換顏色改 --callout-color 就好
+   -------------------------------------------------------------------------- */
+.callout[data-callout="question"] {
+  --callout-color: 194, 98, 26;
+  margin: 1.6em 0;
+}
+
+.theme-light .callout[data-callout="question"] {
+  background: rgba(var(--callout-color), 0.16);
+  border: 2px solid rgba(var(--callout-color), 0.75);
+  box-shadow: 0 2px 8px rgba(var(--callout-color), 0.16);
+}
+
+.callout[data-callout="question"] > .callout-title {
+  font-size: 1.2em;
+}
+
+.theme-light .callout[data-callout="question"] > .callout-title {
+  color: #8F420C;
+}

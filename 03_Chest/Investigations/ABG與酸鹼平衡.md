@@ -22,9 +22,9 @@ status: "draft"
 - 腎臟代謝需要 2–5 天，所以呼吸酸如果是急性，不會馬上被代償（Heptabase 2026-03-03）
 
 ### Respiratory acidosis 原因（Heptabase 2026-03-03，上課翻拍）
-- **Central respiratory depression**：central sleep apnea、medication（opiates, sedatives）、[stroke](../../06_Neuro/01_中風Stroke.md)、[status epilepticus](../../06_Neuro/04_癲癇%20Seizure.md)
+- **Central respiratory depression**：central sleep apnea、medication（opiates, sedatives）、[stroke](../../06_Neuro/02-Diseases/01_中風Stroke.md)、[status epilepticus](../../06_Neuro/02-Diseases/Status%20Epilepticus.md)
 - **Airway obstruction**：obstructive sleep apnea、tumor、vocal cord palsy、foreign body、bronchospasm
-- **Respiratory disorder**：[COPD](../Diseases/COPD.md)、[asthma](../Diseases/Asthma.md)、[pulmonary edema](../../02_CV/Diseases/Pulmonary_edema.md)、lung fibrosis
+- **Respiratory disorder**：[COPD](../Diseases/COPD.md)、[asthma](../Diseases/Asthma.md)、[pulmonary edema](../../02_CV/02-Diseases/Pulmonary_edema.md)、lung fibrosis
 - **Neuromuscular dysfunction**：Guillain-Barré syndrome、myasthenia gravis、brainstem/spinal cord injury
 - **Obesity hypoventilation syndrome**
 - 相關：[Respiratory Failure](../Diseases/呼吸衰竭.md)
@@ -43,7 +43,7 @@ status: "draft"
 - GI：**vomiting**、gastric aspiration、congenital chloridorrhea、gastrocystoplasty、villous adenoma
 - Renal：**diuretics（thiazide、loop）**、posthypercapnic state、hypercalcemia/hypoparathyroidism、lactic acidosis 或 ketoacidosis 恢復期、non-reabsorbable anions（penicillin、carbenicillin）、Mg²⁺ 缺乏、K⁺ depletion、Bartter's syndrome（TALH）、Gitelman's syndrome（DCT NCC）
 
-**3. ECFV expansion、[高血壓](../../02_CV/Diseases/高血壓.md)、K⁺ 缺乏、mineralocorticoid excess**
+**3. ECFV expansion、[高血壓](../../02_CV/02-Diseases/高血壓.md)、K⁺ 缺乏、mineralocorticoid excess**
 - High renin：renal artery stenosis、accelerated HTN、renin-secreting tumor、estrogen therapy
 - Low renin：primary aldosteronism（adenoma、hyperplasia、carcinoma）、adrenal enzyme defects（11β-、17α-hydroxylase deficiency）、Cushing's、licorice、carbenoxolone、chewing tobacco
 

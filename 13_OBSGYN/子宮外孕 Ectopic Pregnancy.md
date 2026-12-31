@@ -216,10 +216,11 @@
   - 經腹部：約 `6000 mIU/mL`
   - 實際數值依操作者與技術而定，模稜兩可時要和影像專科密切合作
 
-| β-hCG | 空子宮的意義 |
-|---|---|
-| 高於 discriminatory zone | 提示 ectopic |
+| β-hCG                  | 空子宮的意義                  |
+| ---------------------- | ----------------------- |
+| 高於 discriminatory zone | 提示 ectopic              |
 | 低於 discriminatory zone | Indeterminate，不能確診也不能排除 |
+|                        |                         |
 
 > [!redflag] β-hCG 低也要做超音波
 > ***懷疑 ectopic 時，β-hCG 很低（<500 mIU/mL）也可能是 ectopic，一樣要做超音波。***

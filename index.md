@@ -12,7 +12,7 @@ title: Ivy's Emergency Medicine Notes
 > - [[01_流程與處置/常用藥物]]
 > - [抗生素](04_Infection/抗生素.md)
 > - [[03_Chest/Investigations/ABG與酸鹼平衡|ABG]]
-> - [[06_Neuro/01_中風/NIHSS score|NIHSS]]
+> - [[06_Neuro/05-Scores/NIHSS score|NIHSS]]
 
 ## 症狀導向
 
@@ -20,8 +20,8 @@ title: Ivy's Emergency Medicine Notes
 > - [[15_症狀導向/胸痛]]
 > - [[15_症狀導向/呼吸困難]]
 > - [[腹痛]]
-> - [[06_Neuro/03_頭暈 Dizziness & Vertigo|頭暈 Dizziness]]
-> - [[06_Neuro/02_意識與癲癇/意識改變_AMS|意識改變 AMS]]
+> - [[06_Neuro/01-Presentations/03_頭暈 Dizziness & Vertigo|頭暈 Dizziness]]
+> - [[06_Neuro/01-Presentations/意識改變_AMS|意識改變 AMS]]
 > - [[15_症狀導向/Wheezing與Stridor]]
 > - [[15_症狀導向/水腫與單腳腫]]
 
@@ -54,7 +54,9 @@ title: Ivy's Emergency Medicine Notes
 > - [[03_Chest/Investigations/Chest_X-Ray判讀|Chest X-Ray 判讀]]
 
 > [!section] Shock & Infection 休克與感染
-> - [[04_Infection/Shock]]
+> - [[Infectious Diseases|感染總覽]] · [[發燒Fever|發燒]]
+> - [[04_Infection/Shock]] · [[Vasopressors|升壓劑]]
+> - [[Influenza|流感 Influenza]]
 > - [[04_Infection/抗生素]]
 > - [[04_Infection/Meningitis]]
 > - [[04_Infection/Febrile_Neutropenia|Febrile Neutropenia]]
@@ -68,17 +70,20 @@ title: Ivy's Emergency Medicine Notes
 > - [[Testicular_Torsion|Testicular Torsion]]
 
 > [!section] Neurology 神經
-> - [[06_Neuro/01_中風Stroke]]
-> - [[06_Neuro/01_中風/NIHSS score]]
-> - [[06_Neuro/04_癲癇 Seizure]]
-> - [[06_Neuro/02_意識與癲癇/意識改變_AMS|意識改變 AMS]]
-> - [[06_Neuro/03_頭暈 Dizziness & Vertigo]]
-> - [[06_Neuro/00_ Neurologic Exam 神經學檢查|Neurologic Exam 神經學檢查]]
+> - [[Neurology|神經科總覽]]
+> - [[06_Neuro/02-Diseases/01_中風Stroke]]
+> - [[06_Neuro/05-Scores/NIHSS score]]
+> - [[06_Neuro/02-Diseases/04_癲癇 Seizure]]
+> - [[06_Neuro/01-Presentations/意識改變_AMS|意識改變 AMS]]
+> - [[06_Neuro/01-Presentations/03_頭暈 Dizziness & Vertigo]]
+> - [[06_Neuro/04-Investigations/00_ Neurologic Exam 神經學檢查|Neurologic Exam 神經學檢查]]
 
 > [!section] Electrolytes & Endocrine 電解質與內分泌
+> - [[Nephrology & Electrolytes|腎臟電解質總覽]]
 > - [[08_Meta/DKA與HHS]]
-> - [[07_Nephro/高血鉀]]
-> - [[07_Nephro/低血鈉與SIADH]]
+> - [[07_Nephro/高血鉀]] · [[07_Nephro/低血鉀與鉀離子|低血鉀]]
+> - [[07_Nephro/低血鈉與SIADH]] · [[07_Nephro/高血鈉|高血鈉]]
+> - [[07_Nephro/高血鈣]]
 > - [[08_Meta/低血糖]]
 > - [[07_Nephro/輸液]]
 

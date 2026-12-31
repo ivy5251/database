@@ -1,6 +1,6 @@
 # Febrile Seizure
 
-> 急診學習目標有列「熱痙攣」。Seizure 定義見 [04_癲癇 Seizure](../06_Neuro/04_癲癇%20Seizure.md)。
+> 急診學習目標有列「熱痙攣」。Seizure 定義見 [04_癲癇 Seizure](../06_Neuro/02-Diseases/04_癲癇%20Seizure.md)。
 
 ## Diagnosis
 ### 鑑別診斷

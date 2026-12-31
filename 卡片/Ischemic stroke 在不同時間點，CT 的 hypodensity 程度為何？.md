@@ -1,5 +1,6 @@
 ---
 type: 臨床問題
+system: ["neurology"]
 topics:
   - "[[Brain Image]]"
   - "[[01_中風Stroke]]"

@@ -142,6 +142,9 @@
 ## Clinical Pearls
 （待補）
 
+> [!question]+ 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
 ## References
 
 ### Textbooks

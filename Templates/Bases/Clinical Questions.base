@@ -6,6 +6,8 @@ filters:
 properties:
   file.name:
     displayName: 臨床問題
+  note.system:
+    displayName: 系統
   note.topics:
     displayName: 相關主題
   note.status:
@@ -126,3 +128,21 @@ views:
   filters:
     and:
     - list(note.topics).contains(this)
+- type: table
+  name: Questions by System
+  filters:
+    and:
+    - this.system != null
+    - or:
+      - list(note.system).contains(list(this.system)[0])
+      - 'list(note.topics).filter(value && value.isType("link") && value.asFile() && list(value.asFile().properties.system).contains(list(this.system)[0])).length > 0'
+  order:
+  - file.name
+  - topics
+  - status
+  - date
+  sort:
+  - property: date
+    direction: DESC
+  columnSize:
+    file.name: 392

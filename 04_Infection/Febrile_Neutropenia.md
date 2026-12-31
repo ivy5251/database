@@ -1,4 +1,18 @@
+---
+aliases: ["FN", "Febrile Neutropenia", "Neutropenic Fever", "嗜中性球低下發燒", "G-CSF", "Filgrastim", "Pegfilgrastim"]
+type: "disease"
+system: ["infection"]
+presentation: ["[[發燒Fever]]"]
+topics: ["[[抗生素]]", "[[Antifungals]]", "[[化療與免疫療法血液副作用]]"]
+status: "draft"
+---
+
 # Febrile Neutropenia
+
+## ⚡ Quick Reference
+
+[[#定義]] · [[#Management|抗生素策略]] · [[#G-CSF（granulocyte colony-stimulating factor）|G-CSF]] · [[Antifungals|抗真菌]]
+
 
 > Related: [化療與免疫療法血液副作用](../09_Hema%20&%20Oncology/化療與免疫療法血液副作用.md)、[Antibiotics](抗生素.md)（Neutropenic fever 經驗性抗生素）、[Fever](發燒Fever.md)
 
@@ -67,11 +81,11 @@
   - **長效型**（pegfilgrastim）：限非骨髓性癌症合併骨髓侵犯的患者，在骨髓抑制性抗癌藥物治療後，且曾發生 WBC <1000 或 ANC <500
 - 停藥時機：**WBC >4000 或 ANC >2000**
 
-## Disposition
-（待補）
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
-## Clinical Pearls
-（待補）
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

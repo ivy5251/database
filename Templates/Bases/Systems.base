@@ -5,6 +5,7 @@ filters:
   - note.system != null
   - list(note.system).contains(list(this.system)[0])
   - note.type != "map"
+  - note.type != "臨床問題"
 properties:
   file.name:
     displayName: 筆記

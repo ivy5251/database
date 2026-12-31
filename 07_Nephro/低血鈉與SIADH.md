@@ -1,34 +1,30 @@
+---
+aliases: ["低血鈉", "Hyponatremia", "SIADH", "Cerebral salt wasting", "CSW", "ODS", "CPM", "Osmotic demyelination syndrome", "Central pontine myelinolysis", "Pseudohyponatremia", "假性低血鈉"]
+type: "disease"
+system: ["nephrology"]
+presentation: ["[[意識改變_AMS]]"]
+topics: ["[[高血鈉]]", "[[脫水]]", "[[輸液]]", "[[內分泌急症]]"]
+status: "reviewing"
+---
+
 # Hyponatremia & SIADH
+
+## ⚡ Quick Reference
+
+[[#Step 2：評估 fluid status|Fluid status]] · [[#Step 3：三條路|三條路]] · [[#UNa 與 volume status（Heptabase 圖片）|UNa 對照]] · [[#SIADH]] · [[#矯正速度]] · [[輸液#常用輸液|3% NaCl 成分]]
+
 
 > Related: [高血鈉](高血鈉.md)、[脫水](脫水.md)
 
-## Key Points
-### 臨床表現
+## Diagnosis
+
+### Clinical Presentation
 - 神經症狀（ICF 增加 → 腦水腫）：頭痛、lethargy、confusion、obtundation
 - 急性低血鈉（2 天內）：nausea、malaise
 - Heptabase「低血鈉症狀」
   - **急性低血鈉（2 天內）**：嚴重！seizures、brain damage、brainstem herniation、respiratory arrest、rhabdomyolysis、death
   - **慢性低血鈉：可以適應！** astrocyte 可以減少細胞內 osmolality；比較不那麼嚴重：N/V、disturbance、headache、confusion
   - ⚠️ 原文如此，待查證：Notion 版把 nausea、malaise 列在急性低血鈉，Heptabase 版把 N/V 列在慢性低血鈉
-
-## Diagnosis
-
-### SIADH
-
-- 定義：**低血鈉＋euvolemia＋低血漿滲透壓**
-- 常見原因
-  - CNS：[腦膜炎](../04_Infection/Meningitis.md)、腦炎、急性精神病、[中風](../06_Neuro/01_中風Stroke.md)、[頭部外傷 Head Trauma](../11_外傷Trauma/頭部外傷%20Head%20Trauma.md)、腦瘤、brain metastasis
-  - 肺：pneumonia、TB、正壓通氣、急性[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、**小細胞肺癌**
-- 症狀：體重增加但**無水腫**（低鈉 → ECF 的水跑進細胞 → 細胞水腫，所以會腦水腫）
-- 診斷
-  - Hypo-osmotic hyponatremia
-  - **尿液滲透壓 >100 mOsm/L**
-  - Euvolemic
-- 治療（限水 → 矯正低血鈉 → 排出多餘水分 → 治療 underlying cause）
-  1. 治療可逆的 underlying cause
-  2. **限水**
-  3. **Hypertonic saline（3% NaCl，513 mEq/L）± furosemide**
-  4. V2 antagonists
 
 ### Step 1：看血液 osmolality 是否真的低（**Posm <280**）
 1. **低滲透性**低血鈉 ⇒ 真的低血鈉，才進下一步
@@ -43,6 +39,9 @@
 
 
 ### Step 2：評估 fluid status
+
+（另見 [[脫水#評估 fluid status（Heptabase）|脫水的 fluid status 評估]]）
+
 - History：HF／liver／renal、volume loss、GI loss（吐、拉）
 - PE：vital sign、orthostatic BP & pulse、edema、JVD、S3 gallop、crackles、ascites
   - **Hypovolemia**：低血壓、tachycardia、orthostatic change
@@ -87,6 +86,23 @@
 
 ![UNa volume status](assets/低血鈉_volume_status_UNa.png)
 
+### SIADH
+
+- 定義：**低血鈉＋euvolemia＋低血漿滲透壓**
+- 常見原因
+  - CNS：[腦膜炎](../04_Infection/Meningitis.md)、腦炎、急性精神病、[中風](../06_Neuro/02-Diseases/01_中風Stroke.md)、[頭部外傷 Head Trauma](../11_外傷Trauma/頭部外傷%20Head%20Trauma.md)、腦瘤、brain metastasis
+  - 肺：pneumonia、TB、正壓通氣、急性[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、**小細胞肺癌**
+- 症狀：體重增加但**無水腫**（低鈉 → ECF 的水跑進細胞 → 細胞水腫，所以會腦水腫）
+- 診斷
+  - Hypo-osmotic hyponatremia
+  - **尿液滲透壓 >100 mOsm/L**
+  - Euvolemic
+- 治療（限水 → 矯正低血鈉 → 排出多餘水分 → 治療 underlying cause）
+  1. 治療可逆的 underlying cause
+  2. **限水**
+  3. **Hypertonic saline（3% NaCl，513 mEq/L）± furosemide**
+  4. V2 antagonists
+
 ## Management
 ### 矯正速度
 - 急性 vs 慢性界線：**48 hr**（腦部水腫代償需要 48 小時）
@@ -96,18 +112,16 @@
   - (b) 無症狀，或慢性低血鈉輕微症狀：[Na⁺] 上升 ≤0.5 mEq/L/hr
   - (c) 每日 [Na⁺] 上升不宜超過 6 mEq/L（慢性）或 8 mEq/L（急性），以避免發生橋腦中央髓鞘溶解症（central pontine myelinolysis，CPM）／滲透性去髓鞘症候群（osmotic demyelination syndrome，ODS）
 
----
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - **低血鈉不要用 thiazide！Thiazide 會讓鈉變低**
 - 肺炎＋低血鈉 → 想 Legionella（見 [Pneumonia](../03_Chest/Diseases/Pneumonia.md)）
 - 腦下垂體中風也有 40% 會低血鈉（見 [內分泌急症](../08_Meta/內分泌急症.md)）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

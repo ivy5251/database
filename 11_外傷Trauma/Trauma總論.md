@@ -1,6 +1,6 @@
 # Trauma Overview
 
-> 子題另見：[Fat_Embolism_Syndrome](../12_其他外科/Fat_Embolism_Syndrome.md)、[TIC外傷性凝血病變](TIC外傷性凝血病變.md)、[IAH](../05_GI%20&%20GU/IAH與Abdominal_compartment_syndrome.md)、[Aortic_Dissection](../02_CV/Diseases/Aortic_Dissection.md)、[頭部外傷 Head Trauma](頭部外傷%20Head%20Trauma.md)、[脫臼](脫臼.md)、[Primary Survey (ABCDE)](../01_流程與處置/初級評估x-ABCDE.md)、[POCUS](../01_流程與處置/POCUS.md)（E-FAST）、[血行動力學](../01_流程與處置/血行動力學與重症.md)
+> 子題另見：[Fat_Embolism_Syndrome](../12_其他外科/Fat_Embolism_Syndrome.md)、[TIC外傷性凝血病變](TIC外傷性凝血病變.md)、[IAH](../05_GI%20&%20GU/IAH與Abdominal_compartment_syndrome.md)、[Aortic_Dissection](../02_CV/02-Diseases/Aortic_Dissection.md)、[頭部外傷 Head Trauma](頭部外傷%20Head%20Trauma.md)、[脫臼](脫臼.md)、[Primary Survey (ABCDE)](../01_流程與處置/初級評估x-ABCDE.md)、[POCUS](../01_流程與處置/POCUS.md)（E-FAST）、[血行動力學](../01_流程與處置/血行動力學與重症.md)
 
 ## Key Points
 ### Lactate 的意義
@@ -59,7 +59,7 @@
   | E | Normal | Motor and sensory function are normal |  
 
 - Myelopathy 有時候會伴隨 radiculopathy（Heptabase）
-- 內科：vital sign、心律、氧合、neurologic sign；注意低血壓、[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、[DVT](../02_CV/Concepts/DVT與抗凝血藥物.md)
+- 內科：vital sign、心律、氧合、neurologic sign；注意低血壓、[呼吸衰竭](../03_Chest/Diseases/呼吸衰竭.md)、[DVT](../02_CV/07-Concepts/DVT與抗凝血藥物.md)
   - Glucocorticoids：methylprednisolone（原筆記：實證可改善 neurologic outcome）
 - 外科：decompression & stabilization
   - Closed reduction：cervical spine fracture with subluxation 可以，**胸腰椎不行**
@@ -81,7 +81,7 @@
 
 - **TTM（目標體溫管理）**
   - 最早用在 cardiac arrest：32–34°C 維持 24 hr，降低腦部電活動與自由基傷害
-  - TBI：可降低 ICP、減少組織腫脹（[IICP](../06_Neuro/頭痛與顱內壓/IICP.md) → 壓迫腦血管 → 灌流不足 → brain necrosis）
+  - TBI：可降低 ICP、減少組織腫脹（[IICP](../06_Neuro/02-Diseases/IICP.md) → 壓迫腦血管 → 灌流不足 → brain necrosis）
   - 方法：體內循環降溫、體外貼片
   - 併發症：**最主要心律不整**；利尿 → 電解質失衡；胰島素敏感度下降 → 血糖上升
 - **CRASH-3（TXA in TBI）**：瞳孔有反應及／或 mild–moderate GCS 的病人較能從 TXA 受益（基礎顱內出血較少）；**延遲給藥效果下降**
@@ -98,7 +98,7 @@
 
 
 ### 血管
-- **TEVAR complication**：spinal cord ischemia、[stroke](../06_Neuro/01_中風Stroke.md)、**endoleak**（用 coil embolization 預防 type 2）、endograft collapse（少）、cardiopulmonary、AKI
+- **TEVAR complication**：spinal cord ischemia、[stroke](../06_Neuro/02-Diseases/01_中風Stroke.md)、**endoleak**（用 coil embolization 預防 type 2）、endograft collapse（少）、cardiopulmonary、AKI
 
   ![TEVAR endoleak](assets/TEVAR_endoleak.png)
 
@@ -121,7 +121,7 @@
 
 - **AST/ALT 上升**：shock liver（灌流不足）或 congestion（HF 造成 IVC 回流不良）；**ALT 較 liver specific**，AST 骨頭也有
 - **Drug [fever](../04_Infection/發燒Fever.md)**：不會 chillness，出現在給藥後，lab data 很漂亮
-- 會 AKI 和會 [seizure](../06_Neuro/04_癲癇%20Seizure.md) 的[抗生素](../04_Infection/抗生素.md)不要一起用（腎功能變差後就開始 seizure）
+- 會 AKI 和會 [seizure](../06_Neuro/02-Diseases/04_癲癇%20Seizure.md) 的[抗生素](../04_Infection/抗生素.md)不要一起用（腎功能變差後就開始 seizure）
 - Albumin：讓血管內 volume 上升
 - NPO 太久 → **cholestasis**，bilirubin 上升（沒油脂 → CCK 不分泌 → 膽囊不收縮）
 - 拔管前盡量脫水到「淨體重」；太多水易失敗，太乾不一定比較好

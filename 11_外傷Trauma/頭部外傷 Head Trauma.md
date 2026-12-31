@@ -1,4 +1,4 @@
-> Related: [Trauma總論](Trauma總論.md)（頭部外傷：ICP monitoring、CRASH-3、TTM）、[IICP](../06_Neuro/頭痛與顱內壓/IICP.md)、[01_中風Stroke](../06_Neuro/01_中風Stroke.md)（Hemorrhagic stroke CT、ICH 原因表）
+> Related: [Trauma總論](Trauma總論.md)（頭部外傷：ICP monitoring、CRASH-3、TTM）、[IICP](../06_Neuro/02-Diseases/IICP.md)、[[Brain Image#Hemorrhagic stroke 的 CT 影像|Hemorrhagic stroke CT]]、[[Intracerebral Hemorrhage#出血部位與病因（含其他顱內出血）|ICH 原因表]]
 
 ## Diagnosis
 
@@ -8,7 +8,7 @@
 - **Skull or skull base fracture**
 - Multiple trauma：很多地方受傷
 - Memory loss
-- [Seizure](../06_Neuro/04_癲癇%20Seizure.md)
+- [Seizure](../06_Neuro/02-Diseases/04_癲癇%20Seizure.md)
 - Headache
 - Vomiting
 - Alcohol
@@ -81,7 +81,7 @@ Racoon eye, Battle sign, discharge from ears and noses
 ## Clinical Pearls
 （待補）
 
-> [!question]- 💭 Questions I've Had
+> [!question]+ 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
 ## References

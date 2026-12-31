@@ -30,6 +30,12 @@ status: "organized"
 優先核對 [[ROX Index|ROX 兩份課程紀錄]]、[[HFNC|HFNC 流程疑義]] 與 [[ARDS|ARDS 手寫轉錄]]。之後可整理 NIV、Mechanical Ventilation。
 下表依系統屬性更新。draft 表示尚未逐篇審閱，reviewing 表示有特定待核對項目。修改日期僅供追蹤筆記更新。
 
+## 💭 臨床問題
+
+![[Clinical Questions.base#Questions by System]]
+
+[[Clinical Questions|全部問題與查證進度]]
+
 ## 呼吸系統筆記庫
 
 切換分頁查看疾病、主訴、處置、檢查、概念與評分。Reviewing 列出待核對內容，Recently Updated 按修改時間排列。
