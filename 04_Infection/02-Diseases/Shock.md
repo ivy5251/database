@@ -67,7 +67,7 @@ Afterload（SVRI）：septic、neurogenic、anaphylactic 低；cardiogenic 高
 | Fluid replacement | Crystalloid | Crystalloid | Crystalloid and blood | Crystalloid and blood |
 
 - **血漿流失**：中暑、中毒休克症候群
-- **體液、電解質流失**：acute pancreatitis、嘔吐[腹瀉](../../05_GI%20&%20GU/01-Presentations/腹瀉.md)、HHS/[DKA](../../08_Meta/02-Diseases/DKA與HHS.md)
+- **體液、電解質流失**：[acute pancreatitis](../../05_GI%20&%20GU/02-Diseases/Acute%20Pancreatitis%20急性胰臟炎.md)、嘔吐[腹瀉](../../05_GI%20&%20GU/01-Presentations/腹瀉.md)、HHS/[DKA](../../08_Meta/02-Diseases/DKA與HHS.md)
 
 ### Septic shock 機轉
 - GNB → 內毒素 → capillary leak ⇒ volume 不足

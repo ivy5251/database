@@ -649,7 +649,7 @@
     - [Obstruction](https://drive.google.com/file/d/12Vz8N5pof0w6Ca7GP6L0Rc_xnvDrUe2n/view) · p553–553
 - **[79 Pancreatitis and Cholecystitis](https://drive.google.com/file/d/1FuXvcZk82cSViwPvWp714L25ul9BHtgQ/view)** · p553–561
     - [Pancreatitis](https://drive.google.com/file/d/1gApL6KetXK7Ab8Kl1anpvz1BZFjBxO3s/view) · p553–555
-    - [Complications of Acute Pancreatitis](https://drive.google.com/file/d/1oO5-4__FIJSIW5NcjXJCSSywZt2c42iX/view) · p555–557
+    - [Complications of [Acute Pancreatitis](../05_GI%20&%20GU/02-Diseases/Acute%20Pancreatitis%20急性胰臟炎.md)](https://drive.google.com/file/d/1oO5-4__FIJSIW5NcjXJCSSywZt2c42iX/view) · p555–557
     - [Cholecystitis](https://drive.google.com/file/d/1yEUxF4PtPOQ_O5mU9TLNTUv_1ckUJoQX/view) · p557–561
 - **[80 Hepatic Disorders](https://drive.google.com/file/d/12mH1kGlzF06VjS3PPtjdDjKkWXQvyVcg/view)** · p561–568
     - [Overview](https://drive.google.com/file/d/1xZ7EeUU-ep7e3GvihlHZamIrbfS0_q0Y/view) · p561–562
