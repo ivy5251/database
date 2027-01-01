@@ -131,17 +131,27 @@ article hr {
    Burgundy & Parchment — Homepage
    ====================================== */
 
+/* Quartz 5 的標題與清單可能各自包在 .el-h2 和 .el-ul 中。 */
+@mixin home-list($ids...) {
+  @each $id in $ids {
+    > h2[id="#{$id}"] + ul,
+    > .el-h2:has(> h2[id="#{$id}"]) + .el-ul > ul {
+      @content;
+    }
+  }
+}
+
 body[data-slug="index"] {
   .content-meta { display: none; }
   .article-title { font-size: 1.65rem; margin: 0; }
   .center > article > .markdown-preview-view {
-    > p:first-child {
+    > p:first-child, > .el-p:first-child > p {
       margin: .5rem 0;
       color: var(--darkgray);
       font-size: .88rem;
       line-height: 1.6;
     }
-    > h2 {
+    > h2, > .el-h2 > h2 {
       margin: 1.55rem 0 .65rem;
       padding: 0;
       border: none;
@@ -155,7 +165,7 @@ body[data-slug="index"] {
       letter-spacing: .07em;
       text-transform: uppercase;
     }
-    > ul {
+    > ul, > .el-ul > ul {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: .5rem;
@@ -163,6 +173,8 @@ body[data-slug="index"] {
       padding: 0;
       margin: 0;
       > li {
+        list-style: none;
+        > .list-bullet { display: none; }
         position: relative;
         margin: 0;
         padding: 0;
@@ -195,16 +207,18 @@ body[data-slug="index"] {
         }
       }
     }
-    > h2[id*="quick-access"] + ul > li {
-      background: var(--highlight);
-      border-color: var(--mc-soft-border);
-      &:hover, &:focus-within { background: var(--dark); color: var(--light); }
+    @include home-list("quick-access") {
+      > li {
+        background: var(--highlight);
+        border-color: var(--mc-soft-border);
+        &:hover, &:focus-within { background: var(--dark); color: var(--light); }
+      }
     }
-    > h2[id*="procedures"] + ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    > h2:is([id*="systems"], [id*="other-topics"], [id*="resources"]) + ul {
+    @include home-list("procedures") { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @include home-list("systems", "other-topics", "resources") {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    > h2[id*="systems"] + ul {
+    @include home-list("systems") {
       counter-reset: system;
       > li {
         counter-increment: system;
@@ -222,18 +236,20 @@ body[data-slug="index"] {
         em { display: block; font-size: .82rem; font-style: normal; line-height: 1.35; margin-top: .2rem; color: var(--darkgray); }
       }
     }
-    > h2[id*="questions"] + ul {
+    @include home-list("questions-ive-had") {
       grid-template-columns: minmax(0, 1fr);
       > li > a.internal { text-align: left; justify-content: flex-start; padding: .7rem .9rem; }
     }
     @media (max-width: 600px) {
-      > h2 { margin: 1.15rem 0 .5rem; font-size: 1.08rem; }
-      > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
-      > ul > li > a.internal { font-size: .9rem; }
-      > h2[id*="systems"] + ul > li {
-        padding: .65rem;
-        &::before { position: static; float: left; margin-right: .4rem; font-size: .78rem; }
-        em { font-size: .75rem; clear: both; }
+      > h2, > .el-h2 > h2 { margin: 1.15rem 0 .5rem; font-size: 1.08rem; }
+      > ul, > .el-ul > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+      > ul > li > a.internal, > .el-ul > ul > li > a.internal { font-size: .9rem; }
+      @include home-list("systems") {
+        > li {
+          padding: .65rem;
+          &::before { position: static; float: left; margin-right: .4rem; font-size: .78rem; }
+          em { font-size: .75rem; clear: both; }
+        }
       }
     }
   }
