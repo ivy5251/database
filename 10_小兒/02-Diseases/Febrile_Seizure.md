@@ -19,8 +19,8 @@ status: "reviewing"
 ## Diagnosis
 ### 鑑別診斷
 - **Hemorrhagic shock and encephalopathy syndrome（HSES）**
-	  - 表現很像 febrile seizure，但 **mortality 很高**，一定要抓出來！
-	  - Lab：**AST/ALT 高、TnI 高**
+  - 表現很像 febrile seizure，但 **mortality 很高**，一定要抓出來！
+  - Lab：**AST/ALT 高、TnI 高**
 
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]

@@ -36,13 +36,6 @@ status: "reviewing"
 
 ![Treatment for severe thyrotoxicosis（JTA）](../assets/OBN_ThyroidStorm_2.png)
 
-🖼️ 圖片轉錄（JTA：severe thyrotoxicosis secondary to Graves' disease）
-- Cooling blanket + acetaminophen
-- + MMI 30 mg/day IV 或 MMI 60 mg/day PO
-- + Inorganic iodine（KI 200 mg/day 或等量的 Lugol's solution）
-- + Hydrocortisone 300 mg/day IV 或 dexamethasone 8 mg/day IV
-- 24–48 hr 沒有臨床改善 → 考慮 plasmapheresis + CHDF
-
 **Tintinalli 的給藥順序**
 1. **Supportive care**：記得驗血糖，太低要補
 2. **抑制 adrenergic effect**（禁忌：decompensated heart failure）

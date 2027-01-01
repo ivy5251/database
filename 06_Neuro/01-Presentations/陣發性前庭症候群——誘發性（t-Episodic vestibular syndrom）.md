@@ -24,9 +24,9 @@ status: "draft"
 - 中樞結構性病灶引起的中樞性姿勢性眩暈（CPPV），例如後顱窩腫塊或[中風](../02-Diseases/01_中風Stroke.md)
 
 ## 其他重要但較少見的病因
-• 椎動脈壓迫症候群引起的後循環 TIA
-• 頸動脈竇症候群（Carotid sinus syndrome）
-• 姿勢性直立心搏過速症候群（POTS）
+- 椎動脈壓迫症候群引起的後循環 TIA
+- 頸動脈竇症候群（Carotid sinus syndrome）
+- 姿勢性直立心搏過速症候群（POTS）
 
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]

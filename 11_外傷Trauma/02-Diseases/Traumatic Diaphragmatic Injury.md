@@ -30,7 +30,7 @@ status: "reviewing"
 ### 不修補的後果
 - 腹腔臟器慢慢 herniate 進胸腔 → ==incarceration、strangulation==
 - Delayed herniation 與 strangulation 的 mortality：
-	  - **up to 50%**（Tintinalli Ch263）, **可達 66%**（Jensen 2026 Introduction 引用）
+  - **up to 50%**（Tintinalli Ch263）, **可達 66%**（Jensen 2026 Introduction 引用）
 - 可能**數年後**才以 traumatic diaphragmatic hernia 表現；intrathoracic bowel 可能 obstruction、ischemia，或壓迫肺部造成 tension enterothorax（Tintinalli Ch261）
 ### 左側 vs 右側
 | | 左側 | 右側 |

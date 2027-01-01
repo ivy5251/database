@@ -19,10 +19,10 @@ status: "reviewing"
 ### C-spine 評估
 
 - **評估 C-spine（when 可以拿掉頸圈？）**（Heptabase）
-	  - 只要有任何懷疑 **spine injury** ⇒ 就去**切 CT！！**
-	  - 外傷區的通常都是整個某一截 spine 以下都不能動
-	  - 會有"半邊"的通常都不是外傷的問題
-	  - 有 SDH 可能就會 coma 了
+  - 只要有任何懷疑 **spine injury** ⇒ 就去**切 CT！！**
+  - 外傷區的通常都是整個某一截 spine 以下都不能動
+  - 會有"半邊"的通常都不是外傷的問題
+  - 有 SDH 可能就會 coma 了
 
 ### ASIA impairment scale
 

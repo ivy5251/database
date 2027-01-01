@@ -18,12 +18,12 @@ status: "draft"
   2. **CT perfusion**：intravenous contrast
   3. **CT angiography（CTA）**：arterial phase，最重要！
 ### Early ischemic stroke sign（Non-contrast CT）
-  - **Hypodense 的越多**表示 infarction 越久![](../assets/Stroke_early_CT_sign.png)
-  - **Dense artery sign**：最常中風的血管是 MCA，如果塞住了，在影像上可見它跟另一側比起來特別亮；是 MCA infarction 影像上最早可見的特徵，約在中風後 90 分鐘可見
-  - **Loss of insular ribbon sign**：一般來說 insula 的邊緣會像絲帶（ribbon）一樣彎彎曲曲的，而在中風的病人，此特徵會不見而顯得比較平！
-  - **Lentiform blurring**：lentiform nucleus（basal ganglion 的一部分）是由 MCA 供血，因此若 MCA 塞住，lentiform nucleus 在影像上會比較黑且邊界不清（指 putamen 與 globus pallidus 的邊界）
-  - **Loss of 灰質／白質 differentiation**：一般來說，大腦的灰質白質邊界是清楚的，白質較白、灰質較黑，而中風時此邊界會變（原文缺字），且整體上較黑！
-  - **Sulcal effacement**：只要大腦出現會佔空間的東西（腫瘤、出血、abscess、腦水腫＝細胞水腫等），則相鄰的腦迴會擠在一起，導致兩者之間的 sulcus 消失不見；缺血性中風會導致腦水腫（亦即腦細胞水腫），導致 sulcus 們被擠到消失不見！
+- **Hypodense 的越多**表示 infarction 越久![](../assets/Stroke_early_CT_sign.png)
+- **Dense artery sign**：最常中風的血管是 MCA，如果塞住了，在影像上可見它跟另一側比起來特別亮；是 MCA infarction 影像上最早可見的特徵，約在中風後 90 分鐘可見
+- **Loss of insular ribbon sign**：一般來說 insula 的邊緣會像絲帶（ribbon）一樣彎彎曲曲的，而在中風的病人，此特徵會不見而顯得比較平！
+- **Lentiform blurring**：lentiform nucleus（basal ganglion 的一部分）是由 MCA 供血，因此若 MCA 塞住，lentiform nucleus 在影像上會比較黑且邊界不清（指 putamen 與 globus pallidus 的邊界）
+- **Loss of 灰質／白質 differentiation**：一般來說，大腦的灰質白質邊界是清楚的，白質較白、灰質較黑，而中風時此邊界會變（原文缺字），且整體上較黑！
+- **Sulcal effacement**：只要大腦出現會佔空間的東西（腫瘤、出血、abscess、腦水腫＝細胞水腫等），則相鄰的腦迴會擠在一起，導致兩者之間的 sulcus 消失不見；缺血性中風會導致腦水腫（亦即腦細胞水腫），導致 sulcus 們被擠到消失不見！
 - **[ASPECTS](https://www.mdcalc.com/calc/3164/alberta-stroke-program-early-ct-score-aspects)**（Alberta stroke programme **early CT score**）：<https://radiopaedia.org/articles/alberta-stroke-programme-early-ct-score-aspects>
 ### Brain MRI
 
@@ -41,8 +41,8 @@ status: "draft"
 
 ## 出血
 ### Hemorrhagic stroke 的 CT 影像
-  - Acute vs chronic SDH：acute → hyperdense；chronic → hypodense（比腦袋還黑）
-  - Brain 很腫的話會看不到 suture line 和 basal ganglia 區域
+- Acute vs chronic SDH：acute → hyperdense；chronic → hypodense（比腦袋還黑）
+- Brain 很腫的話會看不到 suture line 和 basal ganglia 區域
 
   ![ICH CT 1](../assets/ICH_CT_1.png)
   ![ICH CT 2](../assets/ICH_CT_2.png)
