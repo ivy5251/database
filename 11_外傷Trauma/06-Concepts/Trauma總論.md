@@ -13,7 +13,7 @@ status: "reviewing"
 [[#Trauma triad of death|Trauma triad]] · [[#ISS（Injury Severity Score）|ISS]] · [[#Damage-control surgery（DCS）|Damage control]] · [[#腹部外傷]] · [[#骨盆與泌尿|骨盆與膀胱]] · [[Spinal Cord Injury]] · [[頭部外傷 Head Trauma|頭部外傷]]
 
 
-> 子題另見：[Fat_Embolism_Syndrome](../../12_其他外科/Fat_Embolism_Syndrome.md)、[TIC外傷性凝血病變](../02-Diseases/TIC外傷性凝血病變.md)、[IAH](../../05_GI%20&%20GU/02-Diseases/IAH與Abdominal_compartment_syndrome.md)、[Aortic_Dissection](../../02_CV/02-Diseases/Aortic_Dissection.md)、[頭部外傷 Head Trauma](../02-Diseases/頭部外傷%20Head%20Trauma.md)、[脫臼](../02-Diseases/脫臼.md)、[Primary Survey (ABCDE)](../../01_流程與處置/初級評估x-ABCDE.md)、[POCUS](../../01_流程與處置/POCUS.md)（E-FAST）、[血行動力學](../../01_流程與處置/血行動力學與重症.md)
+> 子題另見：[Fat_Embolism_Syndrome](../../12_其他外科/Fat_Embolism_Syndrome.md)、[TIC外傷性凝血病變](../02-Diseases/TIC外傷性凝血病變.md)、[IAH](../../05_GI%20&%20GU/02-Diseases/IAH與Abdominal_compartment_syndrome.md)、[Aortic_Dissection](../../02_CV/02-Diseases/Aortic_Dissection.md)、[頭部外傷 Head Trauma](../02-Diseases/頭部外傷%20Head%20Trauma.md)、[脫臼](../02-Diseases/脫臼.md)、[Primary Survey (ABCDE)](../../01_流程與處置/01-Resuscitation/初級評估x-ABCDE.md)、[POCUS](../../01_流程與處置/04-Investigations/POCUS.md)（E-FAST）、[血行動力學](../../01_流程與處置/07-Concepts/血行動力學與重症.md)
 
 ## Key Points
 ### Lactate 的意義

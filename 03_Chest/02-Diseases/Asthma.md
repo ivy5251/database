@@ -38,7 +38,7 @@ status: "draft"
 7. **PEF <33%**（預測值或 personal best），或完全呼不出氣、無法測
 
 ## Management
-- [插管](../../01_流程與處置/插管與氣道.md) induction 可考慮 ketamine（支氣管擴張，見 R1 Checklist）
+- [插管](../../01_流程與處置/02-Airway%20&%20Breathing/插管與氣道.md) induction 可考慮 ketamine（支氣管擴張，見 R1 Checklist）
 
 ## Clinical Pearls
 - **Silent chest 是危險徵象，不是好轉**

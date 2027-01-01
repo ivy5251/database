@@ -14,7 +14,7 @@ status: "reviewing"
 [[#Shock 的鑑別診斷（Heptabase）|分類鑑別]] · [[#Sepsis 辨識 — qSOFA|qSOFA]] · [[#Septic shock|Septic shock 處置]] · [[Vasopressors|升壓劑泡法]] · [[抗生素]]
 
 
-> 血行動力學參數見 [血行動力學與重症](../../01_流程與處置/血行動力學與重症.md)。
+> 血行動力學參數見 [血行動力學與重症](../../01_流程與處置/07-Concepts/血行動力學與重症.md)。
 
 ## Key Points
 ![Shock 分類表](../assets/Shock_分類表.png)

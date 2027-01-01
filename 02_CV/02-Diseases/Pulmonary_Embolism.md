@@ -24,39 +24,35 @@ topics: ["thromboembolism", "pulmonary-vascular"]
 - 心搏過速（24%）
 - 胸膜炎性疼痛（44%）、小腿或大腿疼痛（44%）、小腿或大腿腫脹（41%）、咳嗽（34%）
 
-### 常見表現（Heptabase）
+### 常見表現
 - Dyspnea、Pleuritic pain、Cough、**腳痛、swelling**
 - Tachypnea、Tachycardia
 - Pleuritic pain 的鑑別：PE、[pneumonia](../../03_Chest/02-Diseases/Pneumonia.md)、[pleural effusion](../../03_Chest/02-Diseases/胸水與膿胸.md)、[pneumothorax](../../03_Chest/02-Diseases/Pneumothorax.md)
 
-### 診斷（Heptabase）
+### 診斷
 - **⭐️⭐️ 原則：D-dimer + CT**
   - 補充：D-dimer 高代表**血栓症**（不只是 pulmonary embolism！）
-  - CT：要做 **angiography**！一般打 contrast 是不夠的！！
-- [EKG](../04-Investigations/EKG判讀.md)：sinus **tachycardia**、**S1Q3T3**
+  - CT：要做 **angiography(CTA)**！一般打 contrast 是不夠的！！
+#### [EKG](../04-Investigations/EKG判讀.md)：sinus **tachycardia**、**S1Q3T3**
+- S₁Q₃T₃（McGinn–White sign）是 ***acute RV strain*** 的表現，而非 PE 專屬的 ECG finding。![428](assets/Pasted%20image%2020270101140830.png)
 
-  ![S1Q3T3](../assets/PE_S1Q3T3.jpeg)
+- 其他值得注意的 PE ECG findings：
+	- **Sinus tachycardia**
+	- T-wave inversion in V1–V4
+	- New-onset RBBB
+	- Right axis deviation
+	
+> [!case] **案例 EKG**
+> (list no. 27)
+> 搭機後喘，疑似 PE。Sinus tachycardia 102、**S1Q3T3**，V1、V3、V4 T 波倒置
+![案例 EKG：疑似 PE，S1Q3T3](../assets/PE_S1Q3T3_case.png)
 
-  **案例 EKG**：搭機後喘，疑似 PE。Sinus tachycardia 102、**S1Q3T3**，V1、V3、V4 T 波倒置。⚠️ 機器判讀為 inferior infarct，需和 ACS 鑑別。
-
-  ![案例 EKG：疑似 PE，S1Q3T3](../assets/PE_S1Q3T3_case.png)
-
-  **為什麼會有 S1Q3T3？** 反映**急性右心負荷**，不是血栓本身。
-  - 肺動脈阻塞 → PVR 上升 → RV afterload 上升 → RV 擴大、缺血
-  - **S1、Q3**：RV 擴大使心臟位置和電軸改變。QRS 後段向量背離 lead I（S1），初始向量背離 lead III（Q3）。（依導程方向推論）
-  - **T3**：RV 缺血和 strain 造成再極化異常
-
-  **臨床價值**
-  - 特異度約 0.95、LR+ 3、LR− 0.92：**沒出現不能排除 PE**，有出現也不能單獨確診（Miñano Maguiña 2026）
-  - III 和 V1 同時 T 波倒置：較支持 PE，而不是 ACS（Kosuge 2007，引自 LITFL）
-  - 氣胸、急性氣喘、肺炎也可能出現
 
 - Heart echo 可以用來看嚴不嚴重
 
 ### 評估工具
 最適合用在**急診、病情穩定**的病人決定是否進一步檢查；住院與危重病人可靠性較低。
 1. **[Modified Wells Criteria](https://www.mdcalc.com/calc/115/wells-criteria-pulmonary-embolism)**
-
    ![Wells](../assets/PE_Wells.png)
 2. **[Revised Geneva Score](https://www.mdcalc.com/calc/1750/geneva-score-revised-pulmonary-embolism)**
 
@@ -66,14 +62,13 @@ topics: ["thromboembolism", "pulmonary-vascular"]
    ![PERC](../assets/PE_PERC.png)
 
 ## Management
-- 治療（Heptabase）：
+- 治療：
   1. **Anti-coagulation**：Heparin、Warfarin、NOAC
   2. Thrombolytic therapy
   - 比較嚴重的就用血栓溶解，沒那麼嚴重就用 anti-coagulation
-- Virchow's triad
+- Virchow's triad![](../assets/CV_Virchow_triad.png)
 
-  ![Virchow triad](../assets/CV_Virchow_triad.png)
-  - 🖼️ 圖片轉錄：內皮傷害（深部靜脈栓塞／肺栓塞病史、手術／外傷／化療）、血液滯留／亂流（年紀大、肥胖、懷孕、長期臥床、右[心衰竭](Heart%20Failure.md)）、高凝血性（血栓形成傾向：遺傳性、後天性）→ 血栓栓塞症
+  
   - 年輕女性：要問有沒有吃**避孕藥**（賀爾蒙藥物）！（Heptabase）
 
 > [!question]- 💭 Questions I've Had

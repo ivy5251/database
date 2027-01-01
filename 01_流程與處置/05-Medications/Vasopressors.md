@@ -1,7 +1,7 @@
 ---
 aliases: ["升壓劑", "升壓藥", "強心劑", "Inotropes", "Levophed", "Norepinephrine", "Pitressin", "Vasopressin", "Bosmin", "Epinephrine", "Dopamine", "Dobutamine", "Push-dose epinephrine", "Dirty epi drip"]
 type: "medication"
-system: ["critical-care"]
+system: ["procedures", "critical-care"]
 topics: ["[[Shock]]", "[[血行動力學與重症]]"]
 status: "reviewing"
 ---
@@ -83,9 +83,9 @@ status: "reviewing"
 
 **複習作用機轉**
 
-![升壓劑對 SVR 與 CO 的影響](../04_Infection/assets/OBN_升壓劑_1.png)
+![升壓劑對 SVR 與 CO 的影響](../../04_Infection/assets/OBN_升壓劑_1.png)
 
-![升壓劑受體作用表](../04_Infection/assets/OBN_升壓劑_2.png)
+![升壓劑受體作用表](../../04_Infection/assets/OBN_升壓劑_2.png)
 
 🖼️ 圖片轉錄（受體與血行動力學效應）
 | Drug | α1 | β1 | β2 | Dopamine | SVR | HR | CO | BP |
@@ -104,7 +104,7 @@ status: "reviewing"
 
 **Mixed cardiogenic-vasodilatory shock**（Jentzer J, et al. JACC Adv. 2025;4(1). doi:10.1016/j.jacadv.2024.101432）
 
-![Shock management：contractility vs afterload](../04_Infection/assets/OBN_升壓劑_3.jpg)
+![Shock management：contractility vs afterload](../../04_Infection/assets/OBN_升壓劑_3.jpg)
 
 - 🖼️ 圖片轉錄：shock assessment 看 central hemodynamics（PAC、CVP、ScvO2/SvO2、echo）和 peripheral perfusion（lactate、LFTs、urine output、ABG）；縱軸 ventricular contractility、橫軸 afterload：降 afterload 側有 levosimendan、milrinone、dobutamine、IABP；增 afterload 側有 epinephrine、dopamine、norepinephrine、phenylephrine、vasopressin、angiotensin II、VA-ECMO；Impella 在中間偏上
 

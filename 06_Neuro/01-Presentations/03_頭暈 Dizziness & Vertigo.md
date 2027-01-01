@@ -13,7 +13,7 @@ status: "draft"
 [[頭暈 Red Flag]] · [[急性前庭症候群（Acute vestibular syndrome）|AVS]] · [[發作性前庭症候群——自發性（s-Episodic vestibular syndrom）|s-EVS]] · [[陣發性前庭症候群——誘發性（t-Episodic vestibular syndrom）|t-EVS]] · [[06_Neuro/Dizziness and Vertigo.canvas|頭暈白板]]
 
 > Related: [01_中風Stroke](../02-Diseases/01_中風Stroke.md)（Posterior stroke 5D）、[Syncope](../../02_CV/01-Presentations/Syncope.md)
-> 止暈藥：Diphenidol、Benamine、Vena（見 [常用藥物](../../01_流程與處置/常用藥物.md)）
+> 止暈藥：Diphenidol、Benamine、Vena（見 [常用藥物](../../01_流程與處置/05-Medications/常用藥物.md)）
 
 ![[頭暈 Red Flag]]
 ![](../assets/Pasted%20image%2020261025172307.png)

@@ -8,8 +8,8 @@ title: Ivy's Emergency Medicine Notes
 > 此為個人學習筆記，內容可能有錯誤或已過時，不能取代臨床判斷、院內 routine 與最新指引。
 
 > [!quick] 常用速查
-> - [[01_流程與處置/ACLS]]
-> - [[01_流程與處置/常用藥物]]
+> - [[01_流程與處置/01-Resuscitation/ACLS]]
+> - [[01_流程與處置/05-Medications/常用藥物]]
 > - [抗生素](04_Infection/05-Medications/抗生素.md)
 > - [[03_Chest/04-Investigations/ABG與酸鹼平衡|ABG]]
 > - [[06_Neuro/05-Scores/NIHSS score|NIHSS]]
@@ -26,11 +26,12 @@ title: Ivy's Emergency Medicine Notes
 > - [[15_症狀導向/水腫與單腳腫]]
 
 > [!section] Resuscitation & Procedures
-> - [[01_流程與處置/初級評估x-ABCDE]]
-> - [[01_流程與處置/ACLS]]
-> - [[01_流程與處置/插管與氣道]]
+> - [[00-Resuscitation & Procedures|急救與處置總覽]]
+> - [[01_流程與處置/01-Resuscitation/初級評估x-ABCDE]]
+> - [[01_流程與處置/01-Resuscitation/ACLS]]
+> - [[01_流程與處置/02-Airway & Breathing/插管與氣道]]
 > - [[04_Infection/02-Diseases/Shock]]
-> - [[01_流程與處置/POCUS]]
+> - [[01_流程與處置/04-Investigations/POCUS]]
 
 ## 依系統瀏覽
 

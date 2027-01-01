@@ -60,8 +60,8 @@ status: "draft"
 
 ### 管路位置
 - **Endo**：carina 上方 5 cm（landmark：aortic arch 上緣、兩側 clavicle 中間）
-- **[CVC](../../01_流程與處置/管路與Procedure.md)**：RA/SVC 交界上方 1–2 cm（landmark：與 right main bronchus 平行、第 6 肋間）
-- One-lung [intubation](../../01_流程與處置/插管與氣道.md)：一側白、心臟被推向白的那側、黑的那側小心氣胸
+- **[CVC](../../01_流程與處置/03-Procedures/Central%20Venous%20Catheter.md)**：RA/SVC 交界上方 1–2 cm（landmark：與 right main bronchus 平行、第 6 肋間）
+- One-lung [intubation](../../01_流程與處置/02-Airway%20&%20Breathing/插管與氣道.md)：一側白、心臟被推向白的那側、黑的那側小心氣胸
 
 ### PA view 十項檢查清單
 ![十項檢查清單](../assets/CXR_十項檢查清單.jpeg)
@@ -78,7 +78,7 @@ status: "draft"
 9. **檢查容易漏看的區域**：肺尖、心臟後方、兩側肺門周圍、橫膈下方
 10. **最後回到臨床問題**：我回答病人的問題了嗎？
 
-> [!question]- 💭 Questions I've Had
+> [!question]+ 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用

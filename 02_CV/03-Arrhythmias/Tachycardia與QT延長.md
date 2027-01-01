@@ -10,7 +10,7 @@ status: draft
 > [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Wide QRS]] · [[QT Prolongation]] · [[Torsades de Pointes|TdP]]
 
-> AF 另見 [Atrial_Fibrillation](Atrial_Fibrillation.md)；ACLS algorithm 見 [ACLS](../../01_流程與處置/ACLS.md)。
+> AF 另見 [Atrial_Fibrillation](Atrial_Fibrillation.md)；ACLS algorithm 見 [ACLS](../../01_流程與處置/01-Resuscitation/ACLS.md)。
 
 [[QT Prolongation|QT 延長原因與考題]] · [[Torsades de Pointes|TdP 機轉與案例]]
 
@@ -19,7 +19,7 @@ status: draft
 - 寬 QRS 心搏過速一律先當 VT 處理（見 R1 Checklist）
 
 ## Medications
-- Amiodarone for AF RVR 的 run 法見 [常用藥物](../../01_流程與處置/常用藥物.md)
+- Amiodarone for AF RVR 的 run 法見 [常用藥物](../../01_流程與處置/05-Medications/常用藥物.md)
 
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]

@@ -3,7 +3,7 @@ aliases: ["腦膜炎", "CNS Infection", "Bacterial Meningitis", "腦炎", "Encep
 type: "disease"
 system: ["infection", "neurology"]
 presentation: ["[[發燒Fever]]", "[[05_頭痛]]", "[[意識改變_AMS]]"]
-topics: ["[[抗生素]]", "[[05_頭痛]]", "[[管路與Procedure]]"]
+topics: ["[[抗生素]]", "[[05_頭痛]]", "[[Lumbar Puncture]]"]
 status: "reviewing"
 ---
 
@@ -14,7 +14,7 @@ status: "reviewing"
 [[#Investigations|LP 與檢查]] · [[#CNS infection protocol（OBN）|用藥 protocol]] · [[#依照歲數]] · [[#依照 factor（經驗性）|依危險因子]] · [[#Cerebritis 抗生素（熱病，2026-10-16）|Cerebritis]]
 
 
-> Related: [Lines & Procedures](../../01_流程與處置/管路與Procedure.md)（LP contraindication）、[05_頭痛](../../06_Neuro/01-Presentations/05_頭痛.md)
+> Related: [Lumbar Puncture](../../01_流程與處置/03-Procedures/Lumbar%20Puncture.md)（LP contraindication）、[05_頭痛](../../06_Neuro/01-Presentations/05_頭痛.md)
 
 ## Key Points
 - 典型症狀：發燒、頭痛（燒退後頭痛不會退）、嘔吐、脖子僵直、意識改變

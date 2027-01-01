@@ -1,4 +1,15 @@
+---
+aliases: ["高級心臟救命術", "心跳停止", "ROSC", "5H5T"]
+type: "procedure"
+system: ["procedures", "critical-care", "cardiovascular"]
+status: "draft"
+topics: ["[[Shock]]", "[[插管與氣道]]"]
+---
+
 # ACLS
+
+> [!summary] 速查
+> [[#5H5T（心跳停止口訣）|5H5T]] · [[#Post-cardiac arrest 的處理|ROSC 後處置]]
 
 ## Key Points
 
@@ -8,7 +19,7 @@
   - 冰：Hypothermia
   - 酸：Hydrogen（Acidosis）
   - 容：Hypovolemic
-  - 鉀：Hyper/[Hypokalemia](../07_Nephro/02-Diseases/低血鉀與鉀離子.md)
+  - 鉀：Hyper/[Hypokalemia](../../07_Nephro/02-Diseases/低血鉀與鉀離子.md)
   - 氧：Hypoxia
 - **5T**
   - 毒：Toxin
@@ -18,9 +29,9 @@
   - 肺：Thrombosis, pulmonary
 
 ## Management
-- [Tachycardia](../02_CV/03-Arrhythmias/Tachycardia與QT延長.md) algorithm
+- [Tachycardia](../../02_CV/03-Arrhythmias/Tachycardia與QT延長.md) algorithm
 
-  ![ACLS Tachycardia](assets/ACLS_tachycardia.png)
+  ![ACLS Tachycardia](../assets/ACLS_tachycardia.png)
 
 ### Post-cardiac arrest 的處理
 🖼️ 圖片轉錄（流程圖，原圖未標示年份／版本）
@@ -30,12 +41,12 @@
 - Manage airway：early placement of endotracheal tube；waveform capnography or capnometry to confirm and monitor ETT placement
 - Manage respiratory parameters：start 10 breaths/min；titrate FiO2 for SpO2 92–98%；PaCO2 35–45 mmHg
 - Manage hemodynamic parameters：crystalloid and/or vasopressor or inotrope for goal SBP >90 mmHg or MAP >65 mmHg
-- Obtain 12-lead [ECG](../02_CV/04-Investigations/EKG判讀.md)
+- Obtain 12-lead [ECG](../../02_CV/04-Investigations/EKG判讀.md)
 
 **Continued management and additional emergent activities**
 - Consider emergent cardiac intervention if：
   - STEMI present
-  - Unstable cardiogenic [shock](../04_Infection/02-Diseases/Shock.md)
+  - Unstable cardiogenic [shock](../../04_Infection/02-Diseases/Shock.md)
   - Mechanical circulatory support required
 - Follows commands?
   - No（Comatose）：TTM、obtain brain CT、EEG monitoring、other critical care management
@@ -47,16 +58,13 @@
   - Provide continuous or intermittent EEG monitoring
   - Provide lung-protective ventilation
 - Evaluate and treat rapidly reversible etiologies；involve expert consultation for continued management
-- H's and T's：hypovolemia、hypoxia、hydrogen ion（acidosis）、hypokalemia/[hyperkalemia](../07_Nephro/02-Diseases/高血鉀.md)、hypothermia、tension [pneumothorax](../03_Chest/02-Diseases/Pneumothorax.md)、tamponade（cardiac）、toxins、thrombosis（pulmonary）、thrombosis（coronary）
+- H's and T's：hypovolemia、hypoxia、hydrogen ion（acidosis）、hypokalemia/[hyperkalemia](../../07_Nephro/02-Diseases/高血鉀.md)、hypothermia、tension [pneumothorax](../../03_Chest/02-Diseases/Pneumothorax.md)、tamponade（cardiac）、toxins、thrombosis（pulmonary）、thrombosis（coronary）
 
-## Medications
-（待補）
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
-## Disposition
-（待補）
-
-## Clinical Pearls
-（待補）
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

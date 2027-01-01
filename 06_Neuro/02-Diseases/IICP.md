@@ -37,7 +37,7 @@ status: "draft"
 - 頭高 30 度、並且在正中
 - **CCP >60 mmHg**（升壓劑、灌水）⚠️ 原文如此，待查證（可能指 CPP）
 - Avoid hypoxia（PaO2 <60 or SaO2 <90%）
-- [插管](../../01_流程與處置/插管與氣道.md)
+- [插管](../../01_流程與處置/02-Airway%20&%20Breathing/插管與氣道.md)
   - **GCS <8**
   - Protect airway
   - Prevent pulmonary aspiration
