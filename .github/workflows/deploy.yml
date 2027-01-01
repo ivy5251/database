@@ -23,12 +23,13 @@ jobs:
         uses: actions/checkout@v6
         with:
           path: vault
+          fetch-depth: 0
 
       - name: Checkout Quartz 5
         uses: actions/checkout@v6
         with:
           repository: jackyzha0/quartz
-          ref: v5
+          ref: v5.6.0
           path: quartz
 
       - name: Setup Node
@@ -58,7 +59,7 @@ jobs:
           # 安裝其他 Quartz plugins
           npx quartz plugin install --from-config
 
-          # 套用 Oxford Blue & Ice 自訂 CSS
+          # 套用 Burgundy & Parchment 自訂 CSS
           cp ../vault/.github/quartz/custom.scss quartz/styles/custom.scss
 
 
@@ -69,11 +70,168 @@ jobs:
             --exclude='.trash/' \
             --exclude='Private/' \
             --exclude='00_個人專案/' \
+            --exclude='AGENTS.md' \
+            --exclude='CLAUDE.md' \
             --exclude='Templates/' \
             --exclude='Obsidian 語法速查表.md' \
             ../vault/ content/
 
-          npx quartz build
+          mkdir -p content/Bases
+          cp ../vault/Templates/Bases/{"Clinical Questions",Diseases,Related,Systems}.base content/Bases/
+
+      - name: Prepare view embeds, cross-system topics and Git dates
+        working-directory: quartz
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from "node:fs"
+          import path from "node:path"
+          import { execFileSync } from "node:child_process"
+          import { parse, stringify } from "yaml"
+
+          const list = (x) => (x == null ? [] : [x].flat())
+          const notes = new Map()
+          for (const file of fs.globSync("**/*.md", { cwd: "content" })) {
+            const dest = path.join("content", file)
+            const source = fs.readFileSync(dest, "utf8")
+            const props = parse(source.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1] ?? "") ?? {}
+            const name = path.basename(file, ".md")
+            notes.set(file.slice(0, -3), { name, props })
+            const text = source.replace(
+              /!\[\[(Systems\.base#All|Related\.base#Related|Clinical Questions\.base#All Questions)\]\]/g,
+              (_, view) => "![[" + view.split("#")[0] + "]]",
+            )
+            if (text !== source) fs.writeFileSync(dest, text)
+            const ts = Number(
+              execFileSync("git", ["-C", "../vault", "log", "-1", "--format=%ct", "HEAD", "--", file], {
+                encoding: "utf8",
+              }),
+            )
+            if (!ts) throw Error("Missing Git timestamp for " + file)
+            fs.utimesSync(dest, ts, ts)
+          }
+
+          // Expand topic-derived systems only in the build copy. Quartz misses nested asFile() filters.
+          const baseFile = "content/Bases/Clinical Questions.base"
+          const base = parse(fs.readFileSync(baseFile, "utf8"))
+          const filters = base.views.find((v) => v.name === "Questions by System").filters.and.find((f) => f.or).or
+          for (const { name, props } of notes.values()) {
+            if (props.type !== "臨床問題") continue
+            const extra = new Set()
+            for (const topic of list(props.topics)) {
+              const target = String(topic)
+                .match(/^\[\[([^|\]#]+)/)?.[1]
+                ?.replace(/\.md$/, "")
+              if (!target) continue
+              const ref = notes.get(target) ?? [...notes.values()].find((n) => n.name === target)
+              for (const sys of list(ref?.props.system)) if (!list(props.system).includes(sys)) extra.add(sys)
+            }
+            for (const sys of extra)
+              filters.push(
+                "list(this.system)[0] == " + JSON.stringify(sys) + " && file.name == " + JSON.stringify(name),
+              )
+          }
+          fs.writeFileSync(baseFile, stringify(base, { lineWidth: 0 }))
+          NODE
+
+      - name: Build Quartz
+        working-directory: quartz
+        env:
+          TZ: Asia/Taipei
+        run: npx quartz build
+
+      - name: Format Bases tables, counts and shared links
+        working-directory: quartz
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from "node:fs"
+          import path from "node:path"
+          import { parse, serialize } from "parse5"
+          const index = JSON.parse(fs.readFileSync("public/static/contentIndex.json", "utf8"))
+          const attr = (el, key) => el.attrs?.find((a) => a.name === key)?.value
+          const set = (el, name, value) => el.attrs.push({ name, value })
+          const text = (el) => el.value ?? el.childNodes.map(text).join("")
+          const label = (el, value) => {
+            el.childNodes = [{ nodeName: "#text", value, parentNode: el }]
+          }
+          function* walk(el) {
+            if (el.tagName) yield el
+            for (const child of el.childNodes ?? []) yield* walk(child)
+          }
+          const has = (el, cls) => attr(el, "class")?.split(" ").includes(cls)
+          const hints = new Map([
+            ["Related Questions", "請在疾病或操作筆記的 Questions I’ve Had 查看該篇相關問題。"],
+            ["Questions by System", "請在各科總覽的「臨床問題」查看跨科問題。"],
+            ["Presentation", "請在主訴筆記內查看對應疾病。"],
+          ])
+          let tables = 0
+          for (const file of fs.globSync("public/**/*.html")) {
+            const source = fs.readFileSync(file, "utf8")
+            if (!source.includes('class="bases-page')) continue
+            const doc = parse(source)
+            const tabs = new Map()
+            for (const el of walk(doc)) {
+              if (attr(el, "role") === "tab") tabs.set(attr(el, "aria-controls"), el)
+              if (has(el, "bases-view")) {
+                const tab = tabs.get(attr(el, "id"))
+                const meta = [...walk(el)].find((n) => has(n, "bases-view-meta"))
+                const counts = meta && text(meta).match(/Showing (\d+) of (\d+) entries/)
+                if (counts) {
+                  const [, shown, total] = counts
+                  label(
+                    meta,
+                    shown === total ? "共 " + total + " 筆" : "顯示前 " + shown + " 筆，共 " + total + " 筆",
+                  )
+                }
+                if (tab) set(tab, "data-total", counts?.[2] ?? "0")
+                const empty = el.childNodes.find((n) => has(n, "bases-empty"))
+                if (empty) label(empty, (tab && hints.get(text(tab))) || "目前沒有符合條件的筆記")
+              }
+              if (!has(el, "bases-table")) continue
+              tables++
+              const columns = []
+              let i = 0
+              for (const cell of walk(el)) {
+                if (cell.tagName === "th") {
+                  const key = attr(cell, "data-column")
+                  const header = cell.childNodes.find((x) => has(x, "bases-table-header"))
+                  if (key === "file.mtime") label(header, "Git 更新")
+                  columns.push([key, text(header)])
+                }
+                if (cell.tagName === "tr") i = 0
+                if (cell.tagName !== "td" || attr(cell, "colspan")) continue
+                const [key, title] = columns[i++]
+                set(cell, "data-key", key)
+                set(cell, "data-label", title)
+                for (const item of walk(cell)) {
+                  if (item.tagName === "time" && key === "date") label(item, attr(cell, "data-value"))
+                  if (item.tagName === "time" && key === "file.mtime") {
+                    const local = new Date(Date.parse(attr(item, "datetime")) + 8 * 3600_000)
+                    label(item, local.toISOString().slice(0, 16).replace("T", " "))
+                  }
+                  if (key !== "formula.Shared" || !has(item, "bases-text") || item.childNodes[0]?.tagName) continue
+                  const slug = text(item)
+                  const entry = index[slug]
+                  if (!entry?.filePath) continue
+                  const a = {
+                    nodeName: "a",
+                    tagName: "a",
+                    attrs: [],
+                    namespaceURI: item.namespaceURI,
+                    parentNode: item,
+                  }
+                  set(a, "href", path.relative(path.dirname(file), path.join("public", slug)))
+                  set(a, "data-slug", slug)
+                  set(a, "class", "internal internal-link")
+                  label(a, path.basename(entry.filePath, ".md"))
+                  item.childNodes = [a]
+                }
+              }
+            }
+            fs.writeFileSync(file, serialize(doc))
+          }
+          if (!tables) throw Error("No Bases tables were generated")
+          console.log("Published Bases tables:", tables)
+          NODE
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
