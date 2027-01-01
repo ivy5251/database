@@ -118,10 +118,11 @@ title: Ivy's Emergency Medicine Notes
 > - [[兒童抗生素使用]]
 
 > [!section] OB/GYN 婦產科
-> - [[13_OBSGYN/子宮外孕 Ectopic Pregnancy]]
-> - [[13_OBSGYN/流產與妊娠滋養層疾病]]
-> - [[13_OBSGYN/妊娠劇吐]]
-> - [[13_OBSGYN/胎盤早期剝離]]
+> - [[00-Obstetrics & Gynecology|婦產科總覽]]
+> - [[13_OBSGYN/01-Diseases/子宮外孕 Ectopic Pregnancy]]
+> - [[13_OBSGYN/01-Diseases/流產與妊娠滋養層疾病]]
+> - [[13_OBSGYN/01-Diseases/妊娠劇吐]]
+> - [[13_OBSGYN/01-Diseases/胎盤早期剝離]]
 
 > [!section] Others 其他
 > - [[14_其他/精神科急診]]

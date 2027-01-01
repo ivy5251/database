@@ -1,5 +1,5 @@
 ---
-aliases: ["Pediatric vomiting", "小兒嘔吐", "AGE", "Acute gastroenteritis", "急性腸胃炎", "GER"]
+aliases: ["小兒脫水", "Pediatric dehydration", "Pediatric vomiting", "小兒嘔吐", "AGE", "Acute gastroenteritis", "急性腸胃炎", "GER"]
 type: "presentation"
 system: ["pediatrics"]
 topics: ["[[IHPS]]", "[[Intussusception]]", "[[腹瀉]]", "[[脫水]]", "[[常用藥物]]"]
@@ -10,7 +10,7 @@ status: "reviewing"
 
 ## ⚡ Quick Reference
 
-[[#PE|腸阻塞或單純腸胃炎]] · [[#Lab|檢查]] · [[#鑑別診斷]] · [[IHPS]] · [[Intussusception]] · [[#AGE 飲食衛教|飲食衛教]] · [[#相關疾病]]
+[[#小兒脫水評估|小兒脫水評估]] · [[#PE|腸阻塞或單純腸胃炎]] · [[#Lab|檢查]] · [[#鑑別診斷]] · [[IHPS]] · [[Intussusception]] · [[#AGE 飲食衛教|飲食衛教]] · [[#相關疾病]]
 
 
 ## Diagnosis
@@ -22,6 +22,16 @@ status: "reviewing"
 **神經學**
 - 意識改變、[seizure](../../06_Neuro/02-Diseases/04_癲癇%20Seizure.md)、focal neurologic deficit → 考慮中毒、[DKA](../../08_Meta/DKA與HHS.md)、CNS mass、先天代謝異常
 - **Bulging fontanelle → hydrocephalus／[meningitis](../../04_Infection/Meningitis.md)**
+
+### 小兒脫水評估
+
+**適用範圍**　未滿 5 歲、疑似急性腸胃炎的兒童。依 NICE CG84 表 1，先對照平常的精神和尿量，再合併檢查灌流與生命徵象。不要用單一徵象判定嚴重度。
+
+- **問照顧者**　尿量有沒有變少？孩子是否比平常躁動、嗜睡或看起來持續變差？
+- **看脫水徵象**　眼窩凹陷、口腔黏膜乾燥、皮膚彈性下降。依年齡評估心跳與呼吸是否過快，參照 [[小兒生理正常數值]]。
+
+> [!warning] 優先辨識休克
+> 意識下降、皮膚蒼白或斑駁、四肢冰冷、周邊脈搏微弱或微血管回填時間延長，都應立即評估是否休克。低血壓是失代償徵象，不能等血壓下降才處理。
 
 ### Lab
 1. CBC
@@ -67,6 +77,8 @@ status: "reviewing"
 > 📖 **Tintinalli**：[Ch131 Vomiting, Diarrhea, and Dehydration in Infants and Children](https://drive.google.com/file/d/1fi-azQhnYWnLUJZLQzpVLw7eorkxIL9J/view)
 
 ### Guidelines & Papers
+
+[NICE CG84 §1.2，Table 1｜未滿 5 歲腸胃炎的脫水與休克評估，pp. 14–15](https://www.nice.org.uk/guidance/cg84/resources/diarrhoea-and-vomiting-caused-by-gastroenteritis-in-under-5s-diagnosis-and-management-pdf-975688889029#page=14)
 
 > 參考：UpToDate — Approach to the infant or child with nausea and vomiting
 

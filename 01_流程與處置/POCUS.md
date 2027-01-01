@@ -7,7 +7,7 @@
 - **Indications**
   - Trauma（blunt and penetrating）
   - Unexplained hypotension（traumatic and nontraumatic）
-  - Ectopic pregnancy（to evaluate for rupture）→ [子宮外孕 Ectopic Pregnancy](../13_OBSGYN/子宮外孕%20Ectopic%20Pregnancy.md)
+  - Ectopic pregnancy（to evaluate for rupture）→ [子宮外孕 Ectopic Pregnancy](../13_OBSGYN/01-Diseases/子宮外孕%20Ectopic%20Pregnancy.md)
 - **要照的 view**
   1. **Pericardial**（usually a subcostal/subxiphoid view — alternatively, one may obtain a parasternal long view of the heart if a subxiphoid view is unobtainable）
   2. Right upper quadrant（RUQ；**pouch of Morison**）

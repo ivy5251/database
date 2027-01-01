@@ -1,6 +1,23 @@
+---
+aliases: ["子宮外孕", "異位妊娠", "Ectopic pregnancy", "Ectopic", "子宮外孕 MTX", "Discriminatory zone"]
+type: "disease"
+system: ["obgyn"]
+topics: ["[[流產與妊娠滋養層疾病]]", "[[妊娠劇吐]]", "[[胎盤早期剝離]]", "[[Ovarian Torsion]]"]
+presentation: ["[[腹痛]]"]
+status: "draft"
+---
+
+# Ectopic Pregnancy 子宮外孕
+
+## ⚡ Quick Reference
+
+[[#Serum β-hCG|β-hCG]] · [[#Ultrasound|超音波]] · [[#Discriminatory Zone]] · [[#Diagnostic Algorithm（Figure 98-4）|診斷流程]] · [[#Methotrexate|MTX]] · [[#Disposition|去留]]
+
 > Related: [[流產與妊娠滋養層疾病]]、[[妊娠劇吐]]、[[腹痛]]、[[POCUS]]、[[胎盤早期剝離]]
 
-## Overview
+## Key Points
+
+### Overview
 - Ch98 涵蓋懷孕前 20 週的急症：**ectopic pregnancy**、spontaneous abortion、septic abortion、gestational trophoblastic disease、nausea and vomiting of pregnancy
 - ***Ectopic pregnancy 在確認或排除之前，永遠是最重要的考量***
 - 育齡女性有以下任一情況就要想到 ectopic：
@@ -9,53 +26,10 @@
 	- 一次月經沒來
 	- **無法解釋的 hypovolemia**
 
-### Differential Diagnosis（Table 98-1）
-| 所有病人 | 懷孕病人 |
-|---|---|
-| Appendicitis | Normal IUP |
-| Inflammatory bowel disease | Threatened abortion |
-| Ovarian cyst | Inevitable abortion |
-| Ovarian torsion | Molar pregnancy |
-| PID | Heterotopic pregnancy（IUP ＋ ectopic 同時存在） |
-| Endometriosis | Implantation bleeding |
-| Sexual assault／trauma | Corpus luteum cyst |
-| UTI | |
-| Ureteral colic | |
-
-## Pregnancy Testing
-- 驗的是 **β-hCG**（由 trophoblast 分泌）。測完整分子或 α subunit 的試劑會和非懷孕時的荷爾蒙交叉反應，特異度較差
-- 本章 hCG 數值皆以 *Third International Reference Preparation* 為準（約等於 Second International Standard 的 1.7 倍；讀舊文獻要注意單位標準）
-- 定性驗孕判陽性的門檻：尿 `≥20 mIU/mL`、血 `≥10 mIU/mL`
-  - 在這個門檻下，偽陰性率尿 ≤1%、血 ≤0.5%
-  - 尿液定性與血液比較，敏感度與特異度 95–100%
-- Point-of-care 全血 hCG 可縮短急診停留時間，與尿液檢驗一致率 99.6%
-
-### 偽陰性
-- **尿液太稀**：尤其懷孕早期 β-hCG 還低（<50 mIU/mL）時
-- **Hook effect**：hCG 極高（約 1,000,000 mIU/mL）時，過多的 hCG 同時佔滿固相抗體與標記抗體，反而沒有訊號
-
-> [!pearl] Hook effect
-> 懷疑 hook effect 造成的偽陰性時，把檢體**稀釋**再驗即可。
-
-> [!clinical] 尿液陰性但仍懷疑 ectopic
-> 驗**血清定量 β-hCG**。使用能測到 `≥5 mIU/mL` 的試劑，診斷懷孕的敏感度幾乎 100%。
-
-### 受孕後 β-hCG 估計值（Table 98-2）
-| 受孕後週數 | β-hCG（mIU/mL） |
-|---|---|
-| <1 週 | 5–50 |
-| 1–2 週 | 50–500 |
-| 2–3 週 | 100–5000 |
-| 3–4 週 | 500–10,000 |
-| 4–5 週 | 1000–50,000 |
-| 5–6 週 | 10,000–100,000 |
-| 6–8 週 | 15,000–200,000 |
-| 8–12 週 | 10,000–100,000 |
-
-## Epidemiology & Risk Factors
+### Epidemiology & Risk Factors
 - 胚胎著床在子宮腔以外；**破裂的 ectopic 是第一孕期孕產婦死亡的主要原因之一**
 
-### Major Risk Factors（Table 98-3）
+#### Major Risk Factors（Table 98-3）
 - PID、STI 病史
 - 輸卵管手術或結紮
 - 放著 IUD 時懷孕
@@ -70,25 +44,29 @@
 > ***在證明不是之前，一律當作 ectopic。***
 > 風險最高：**<28 歲**時做 laparoscopic partial salpingectomy 或 electrodestruction tubal ligation，尤其是術後 **5–15 年**。
 
-### 子宮切除後
+#### 子宮切除後
 - 子宮＋卵巢都切除 → 可排除 ectopic
 - 只切子宮、保留卵巢 → 極罕見（1918 年以來僅 27 例報告，推測是術後瘻管讓胚胎著床在輸卵管或附屬器）
 
-## Pathophysiology
+### Pathophysiology
 - 受精通常發生在輸卵管 **ampulla**；ectopic 絕大多數也著床在 ampulla
 - 最常見原因：先前感染造成**輸卵管黏膜受損**，卵無法運送到子宮
 - 其他原因：輸卵管手術、卵本身缺陷導致提早著床、estradiol 或 progesterone 過高抑制輸卵管運送
 - 死亡原因：**輸卵管破裂造成大出血**
 - 著床後滋養層侵入輸卵管肌層，母血滲入；輸卵管可間歇性被血撐大，血從 fimbria 端漏進腹腔，或從破裂處擠出
 
-### 特殊部位
+#### 特殊部位
 - **Abdominal pregnancy**（約 1%）：多半是輸卵管妊娠早期破裂或流產後，再著床於腹腔
 - **Cervical pregnancy**（<1%）
   - 危險因子：D&C、剖腹產、IVF、子宮內膜沾黏或纖維化、器械操作、不孕、曾經 ectopic
   - 表現：**大量陰道出血**；雙合診摸到比子宮還大、軟的子宮頸，或沙漏狀子宮；用超音波確診
 - **Cesarean scar pregnancy**：罕見但可能**大量出血**；超音波看到子宮腔與子宮頸管都空，gestational sac 位於 uterine isthmus
 
-## History
+## Diagnosis
+- 確診靠**超音波**、laparoscopy 直接看到，或手術中發現
+- ***沒有任何單一或組合的實驗室檢查，能完全排除或確診 ectopic***
+
+### History
 - 問最近幾次月經的時間與性質；月經史常常（但不一定）異常
   - 最後一次正常月經後 4–12 週無月經：70%
   - **沒有月經延遲：15%**
@@ -96,14 +74,14 @@
 - 早期懷孕症狀可能和以前正常懷孕一樣
 - 要問：過去懷孕與流產、內外科病史、物質使用與抽菸、性行為與避孕、ectopic 與流產的危險因子、目前用藥（含成藥）
 
-### 疼痛
+#### 疼痛
 - **腹痛是最常見症狀（90%）**，來自輸卵管撐大或破裂
 - 典型破裂痛：**單側、突然、尖銳、劇烈**
 - 破裂後可因橫膈刺激出現**肩膀痛**
 - 育齡女性任何單側或雙側腹部不適或壓痛，都要考慮 ectopic
 - ***有陰道出血但沒有疼痛，也不能排除 ectopic***
 
-## Physical Exam
+### Physical Exam
 - 量生命徵象，重點在腹部與骨盆檢查
 - 理學檢查變異大，**很難靠理學檢查確診或排除**
 - 破裂時可能：休克但骨盆檢查沒發現；或有腹膜徵象、附屬器腫塊與壓痛；部分有 cervical motion tenderness
@@ -112,16 +90,42 @@
 - 發燒少見
 - 較常見的未破裂 ectopic：生命徵象多半正常
 
-### 骨盆檢查
+#### 骨盆檢查
 - 摸到附屬器腫塊或飽滿伴壓痛：可能是 ectopic，也可能是 **corpus luteum cyst**
   - Corpus luteum cyst：排卵後出現、3–11 cm、薄壁單房囊腫；會痛、有壓痛、月經不規則，很像 ectopic
 - 可能有 cervical motion tenderness、陰道內有血；但骨盆檢查也可能完全正常
 - 子宮頸可能呈藍色（同正常懷孕）；子宮大小多半符合週數
 - 生命徵象穩定的第一孕期出血，內診對診斷幫助有限；有些醫師只要會做經陰道超音波，就不再常規內診
 
-## Diagnosis
-- 確診靠**超音波**、laparoscopy 直接看到，或手術中發現
-- ***沒有任何單一或組合的實驗室檢查，能完全排除或確診 ectopic***
+### Pregnancy Testing
+- 驗的是 **β-hCG**（由 trophoblast 分泌）。測完整分子或 α subunit 的試劑會和非懷孕時的荷爾蒙交叉反應，特異度較差
+- 本章 hCG 數值皆以 *Third International Reference Preparation* 為準（約等於 Second International Standard 的 1.7 倍；讀舊文獻要注意單位標準）
+- 定性驗孕判陽性的門檻：尿 `≥20 mIU/mL`、血 `≥10 mIU/mL`
+  - 在這個門檻下，偽陰性率尿 ≤1%、血 ≤0.5%
+  - 尿液定性與血液比較，敏感度與特異度 95–100%
+- Point-of-care 全血 hCG 可縮短急診停留時間，與尿液檢驗一致率 99.6%
+
+#### 偽陰性
+- **尿液太稀**：尤其懷孕早期 β-hCG 還低（<50 mIU/mL）時
+- **Hook effect**：hCG 極高（約 1,000,000 mIU/mL）時，過多的 hCG 同時佔滿固相抗體與標記抗體，反而沒有訊號
+
+> [!pearl] Hook effect
+> 懷疑 hook effect 造成的偽陰性時，把檢體**稀釋**再驗即可。
+
+> [!clinical] 尿液陰性但仍懷疑 ectopic
+> 驗**血清定量 β-hCG**。使用能測到 `≥5 mIU/mL` 的試劑，診斷懷孕的敏感度幾乎 100%。
+
+#### 受孕後 β-hCG 估計值（Table 98-2）
+| 受孕後週數 | β-hCG（mIU/mL） |
+|---|---|
+| <1 週 | 5–50 |
+| 1–2 週 | 50–500 |
+| 2–3 週 | 100–5000 |
+| 3–4 週 | 500–10,000 |
+| 4–5 週 | 1000–50,000 |
+| 5–6 週 | 10,000–100,000 |
+| 6–8 週 | 15,000–200,000 |
+| 8–12 週 | 10,000–100,000 |
 
 ### Serum β-hCG
 - 正常懷孕早期 β-hCG 快速上升，到 9–10 週後持平；未存活的懷孕與治療成功的 ectopic 會下降
@@ -233,6 +237,19 @@
 - **Culdocentesis**：已被 β-hCG＋超音波取代；敏感度差，偽陽性來自扎到血管或 corpus luteum cyst 破裂
 - **Laparoscopy**：可同時診斷與治療；主要用在懷疑 ectopic 但超音波無法確診時，可能比追蹤 β-hCG＋超音波更早診斷
 
+### Differential Diagnosis（Table 98-1）
+| 所有病人 | 懷孕病人 |
+|---|---|
+| Appendicitis | Normal IUP |
+| Inflammatory bowel disease | Threatened abortion |
+| Ovarian cyst | Inevitable abortion |
+| Ovarian torsion | Molar pregnancy |
+| PID | Heterotopic pregnancy（IUP ＋ ectopic 同時存在） |
+| Endometriosis | Implantation bleeding |
+| Sexual assault／trauma | Corpus luteum cyst |
+| UTI | |
+| Ureteral colic | |
+
 ### Diagnostic Algorithm（Figure 98-4）
 🖼️ 圖片轉錄
 
@@ -263,11 +280,14 @@ flowchart TD
 - † 極少數 β-hCG <5 mIU/mL 仍懷孕的報告
 - ‡ 門診追蹤 β-hCG 只適用於生命徵象穩定、破裂風險低的病人
 
-## Treatment
+## Management
+
 - 分手術與藥物兩種
   - 需要 laparoscopy 診斷 → 直接手術
   - 未破裂 ectopic：手術最常用 **laparoscopic salpingostomy**；藥物最常用 **systemic methotrexate**
 - 適當選擇的未破裂病人，藥物治療成功率與手術相當，且可避免手術併發症
+
+## Medications
 
 ### Methotrexate
 - 目前**唯一**建議用來取代手術的藥物
@@ -331,6 +351,12 @@ flowchart TD
 | 不穩定、懷疑 ectopic                                         | 急救、緊急會診、手術                     |
 | 穩定、β-hCG 高於 discriminatory zone、空子宮（不論有無其他 ectopic 發現） | 視為 ectopic → **急診會診婦產科**       |
 | 穩定、β-hCG 低於 discriminatory zone、超音波 indeterminate      | 急診會診，或出院後 **2 天**回診複查並重驗 β-hCG |
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 
