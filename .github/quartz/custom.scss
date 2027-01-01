@@ -131,132 +131,118 @@ article hr {
    Burgundy & Parchment — Homepage
    ====================================== */
 
-/* 首頁不顯示日期與閱讀時間 */
-body[data-slug="index"] .content-meta {
-  display: none;
-}
-
-/* 首頁內容改成卡片格線 */
-body[data-slug="index"] article > .markdown-preview-view {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.9rem;
-}
-
-body[data-slug="index"] article > .markdown-preview-view > * {
-  grid-column: 1 / -1;
-  margin-block: 0;
-}
-
-body[data-slug="index"] article > .markdown-preview-view > h2 {
-  margin-top: 1.4rem;
-}
-
-@media (max-width: 800px) {
-  body[data-slug="index"] article > .markdown-preview-view {
-    grid-template-columns: minmax(0, 1fr);
+body[data-slug="index"] {
+  .content-meta { display: none; }
+  .article-title { font-size: 1.65rem; margin: 0; }
+  .center > article > .markdown-preview-view {
+    > p:first-child {
+      margin: .5rem 0;
+      color: var(--darkgray);
+      font-size: .88rem;
+      line-height: 1.6;
+    }
+    > h2 {
+      margin: 1.55rem 0 .65rem;
+      padding: 0;
+      border: none;
+      font-size: 1.2rem;
+      line-height: 1.4;
+      color: var(--dark);
+      scroll-margin-top: 6rem;
+      font-family: var(--bodyFont);
+      font-weight: 600;
+      font-style: normal;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    > ul {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: .5rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      > li {
+        position: relative;
+        margin: 0;
+        padding: 0;
+        background: var(--mc-surface);
+        border: 1px solid var(--lightgray);
+        border-radius: .6rem;
+        color: var(--dark);
+        transition: border-color .15s, background-color .15s;
+        &:hover, &:focus-within {
+          border-color: var(--secondary);
+          background: var(--highlight);
+        }
+        &:focus-within { outline: 2px solid var(--secondary); outline-offset: 2px; }
+        > a.internal {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 44px;
+          height: 100%;
+          box-sizing: border-box;
+          background: none;
+          padding: .4rem .2rem;
+          font-size: .95rem;
+          font-weight: 650;
+          line-height: 1.4;
+          color: inherit;
+          text-decoration: none;
+          text-align: center;
+          &::after { content: ""; position: absolute; inset: 0; }
+        }
+      }
+    }
+    > h2[id*="quick-access"] + ul > li {
+      background: var(--highlight);
+      border-color: var(--mc-soft-border);
+      &:hover, &:focus-within { background: var(--dark); color: var(--light); }
+    }
+    > h2[id*="procedures"] + ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    > h2:is([id*="systems"], [id*="other-topics"], [id*="resources"]) + ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    > h2[id*="systems"] + ul {
+      counter-reset: system;
+      > li {
+        counter-increment: system;
+        padding: .75rem .6rem .75rem 2.65rem;
+        &:nth-child(12) { counter-increment: system 2; }
+        &::before {
+          content: counter(system, decimal-leading-zero);
+          position: absolute;
+          left: .75rem;
+          top: .82rem;
+          font: 600 .84rem/1.4 var(--codeFont);
+          color: var(--secondary);
+        }
+        > a.internal { display: block; min-height: 0; height: auto; text-align: left; padding: 0; }
+        em { display: block; font-size: .82rem; font-style: normal; line-height: 1.35; margin-top: .2rem; color: var(--darkgray); }
+      }
+    }
+    > h2[id*="questions"] + ul {
+      grid-template-columns: minmax(0, 1fr);
+      > li > a.internal { text-align: left; justify-content: flex-start; padding: .7rem .9rem; }
+    }
+    @media (max-width: 600px) {
+      > h2 { margin: 1.15rem 0 .5rem; font-size: 1.08rem; }
+      > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+      > ul > li > a.internal { font-size: .9rem; }
+      > h2[id*="systems"] + ul > li {
+        padding: .65rem;
+        &::before { position: static; float: left; margin-right: .4rem; font-size: .78rem; }
+        em { font-size: .75rem; clear: both; }
+      }
+    }
+  }
+  @media (max-width: 800px) {
+    .article-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .left.sidebar { min-width: 0; }
+    .page-title { min-width: 0; max-width: calc(100vw - 220px); overflow-wrap: anywhere; font-size: 1rem; }
   }
 }
-
-/* 首頁卡片的共同樣式 */
-body[data-slug="index"] .callout:is(.section, .quick, .disclaimer) {
-  --color: var(--dark);
-  --border: var(--lightgray);
-  --bg: var(--mc-surface);
-  margin: 0;
-  padding: 0.9rem 1.1rem;
-  border: 1px solid var(--lightgray);
-  border-radius: 10px;
-  background-color: var(--mc-surface);
-  box-shadow: none;
-}
-
-body[data-slug="index"] .callout:is(.section, .quick, .disclaimer) .callout-icon {
-  display: none;
-}
-
-body[data-slug="index"] .callout:is(.section, .quick, .disclaimer) .callout-title {
-  padding: 0;
-  color: var(--dark);
-  font-weight: 650;
-}
-
-body[data-slug="index"] .callout:is(.section, .quick, .disclaimer) .callout-content {
-  padding: 0;
-}
-
-/* 系統卡片 */
-body[data-slug="index"] .callout.section {
-  grid-column: auto;
-  border-top: 3px solid var(--secondary);
-  transition: border-color 0.2s ease;
-}
-
-body[data-slug="index"] .callout.section:hover {
-  border-color: var(--tertiary);
-}
-
-body[data-slug="index"] .callout.section ul {
-  margin: 0.45rem 0 0;
-  padding-left: 1.1rem;
-}
-
-body[data-slug="index"] .callout.section li {
-  margin: 0.15rem 0;
-}
-
-body[data-slug="index"] .callout.section a.internal {
-  padding: 0;
-  background: none;
-}
-
-body[data-slug="index"] .callout.section a.internal:hover {
-  background: var(--highlight);
-}
-
-/* 常用速查：膠囊按鈕 */
-body[data-slug="index"] .callout.quick {
-  background-color: var(--highlight);
-}
-
-body[data-slug="index"] .callout.quick ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0.6rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-body[data-slug="index"] .callout.quick li {
-  margin: 0;
-}
-
-body[data-slug="index"] .callout.quick a.internal {
-  display: inline-block;
-  padding: 0.25rem 0.8rem;
-  border: 1px solid var(--lightgray);
-  border-radius: 999px;
-  background: var(--mc-surface);
-}
-
-body[data-slug="index"] .callout.quick a.internal:hover {
-  border-color: var(--secondary);
-}
-
-/* 免責聲明：低調的灰色小字 */
-body[data-slug="index"] .callout.disclaimer {
-  border-left: 3px solid var(--gray);
-  border-radius: 0 8px 8px 0;
-  color: var(--gray);
-  font-size: 0.9rem;
-}
-
-body[data-slug="index"] .callout.disclaimer .callout-title {
-  color: var(--darkgray);
-}
-
-
 
 /* ======================================
    Medical Clean — 從 Obsidian snippet 移植
@@ -678,12 +664,6 @@ article section.footnotes :is(p, li) {
   line-height: 1.6;
 }
 
-/* 首頁卡片不套用上面的 callout 留白 */
-body[data-slug="index"] .callout:is(.section, .quick, .disclaimer) > .callout-content > :last-child {
-  margin-bottom: 0;
-}
-
-/* 手機版：行距與留白收緊，標題略縮 */
 @media all and ($mobile) {
   article p { line-height: 1.7; margin-block: 0.8em; }
   article li { line-height: 1.55; }
