@@ -65,12 +65,64 @@ title: Ivy's EM Notes
 - [[急診影像注意事項]]
 - [[麻醉重點]]
 
+## RECENTLY UPDATED
+
+```base
+filters:
+  and:
+    - file.ext == "md"
+    - file.name != "index"
+    - note.type != "map"
+    - note.type != "臨床問題"
+    - '!file.inFolder("inbox")'
+    - '!file.inFolder("Templates")'
+properties:
+  file.name:
+    displayName: 筆記
+  note.status:
+    displayName: 整理狀態
+  file.mtime:
+    displayName: 更新日期
+views:
+  - type: table
+    name: Recently Updated
+    limit: 5
+    order: [file.name, status, file.mtime]
+    sort:
+      - property: file.mtime
+        direction: DESC
+      - property: file.name
+        direction: ASC
+```
+
 ## QUESTIONS I'VE HAD
 
-- [[NG Tube 放完後，如何確認位置正確？]]
-- [[抽胸水時，如何用超音波確認進針位置與角度？]]
-- [[流感藥怎麼選？]]
-- [[所有 TBI 病人都需要預防性使用抗癲癇藥物嗎？]]
+```base
+filters:
+  and:
+    - file.ext == "md"
+    - note.type == "臨床問題"
+    - note.date != null
+    - '!file.inFolder("inbox")'
+    - '!file.inFolder("Templates")'
+properties:
+  file.name:
+    displayName: 臨床問題
+  note.status:
+    displayName: 查證狀態
+  note.date:
+    displayName: 記錄日期
+views:
+  - type: table
+    name: Latest Questions
+    limit: 5
+    order: [file.name, status, date]
+    sort:
+      - property: date
+        direction: DESC
+      - property: file.name
+        direction: ASC
+```
 
 ## RESOURCES
 
