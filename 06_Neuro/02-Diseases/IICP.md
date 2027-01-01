@@ -13,7 +13,7 @@ status: "draft"
 
 [[#Diagnosis|診斷]] · [[#Management|處置]]
 
-> Related: [05_頭痛](../01-Presentations/05_頭痛.md)（Monro-Kellie）、[頭部外傷 Head Trauma](../../11_外傷Trauma/頭部外傷%20Head%20Trauma.md)、[意識改變](../01-Presentations/意識改變_AMS.md)
+> Related: [05_頭痛](../01-Presentations/05_頭痛.md)（Monro-Kellie）、[頭部外傷 Head Trauma](../../11_外傷Trauma/02-Diseases/頭部外傷%20Head%20Trauma.md)、[意識改變](../01-Presentations/意識改變_AMS.md)
 
 ## Key Points
 - 神經科三大急症：Coma、IICP、SE

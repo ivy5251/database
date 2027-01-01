@@ -4,7 +4,7 @@
 > 💡 **Long bone fracture！**
 
 ### 病因
-- **Trauma-related**：**長骨骨折（femur、tibia、pelvis）**、骨科手術（下肢，THR/TKR 無症狀 fat embolism 約 46–65%）；soft tissue injury、[燒燙傷](../11_外傷Trauma/燒燙傷.md)、crush injury
+- **Trauma-related**：**長骨骨折（femur、tibia、pelvis）**、骨科手術（下肢，THR/TKR 無症狀 fat embolism 約 46–65%）；soft tissue injury、[燒燙傷](../11_外傷Trauma/02-Diseases/燒燙傷.md)、crush injury
 - **Non-trauma**：pancreatitis、DM
 - 流行病學：10–40 歲，男性較多；外傷病人 1–3.5%，雙側股骨骨折 4.8–7.5%，髓內釘固定可達 11%
 
@@ -33,7 +33,7 @@
 |---|---|
 | 腋下或結膜下 petechiae | Tachycardia >110 |
 | Hypoxemia（PaO2 <60，FiO2 0.4） | Fever >38.5°C |
-| 與缺氧不成比例的 CNS depression（非[頭部外傷 Head Trauma](../11_外傷Trauma/頭部外傷%20Head%20Trauma.md)） | 眼底視網膜栓子 |
+| 與缺氧不成比例的 CNS depression（非[頭部外傷 Head Trauma](../11_外傷Trauma/02-Diseases/頭部外傷%20Head%20Trauma.md)） | 眼底視網膜栓子 |
 | [Pulmonary edema](../02_CV/02-Diseases/Pulmonary_edema.md) | 尿中脂肪、Hct 或血小板突降、ESR 上升、痰中脂肪球 |
 
 > 註：原筆記另一段 minor 還列了 jaundice、renal signs、anemia、thrombocytopenia、fat macroglobulinemia。原表格寫「Tachycardia <110」「Pyrexia <38.5」，方向應為 >，已更正。

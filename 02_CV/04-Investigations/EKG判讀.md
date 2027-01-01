@@ -7,7 +7,7 @@ status: draft
 
 # EKG Interpretation
 
-> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
 > [[#AMI 定位]] · [[#ACS 進展（EKG）（Heptabase）|ACS 進展]] · [[#最重要、被當作 OMI 的四劍客（Heptabase）|OMI]] · [[#電解質異常]]
 
 > Related: [ACS急性冠心症](../02-Diseases/ACS急性冠心症.md)

@@ -17,7 +17,7 @@ status: "draft"
 
 ## Key Points
 - 先看 vital sign 和 conscious！有沒有 septic [shock](Shock.md)！！
-- **過敏**也會發燒：[輸血](../09_Hema%20&%20Oncology/輸血.md)、顯影劑、藥物
+- **過敏**也會發燒：[輸血](../09_Hema%20&%20Oncology/03-Transfusion/輸血.md)、顯影劑、藥物
 
 ### 術後發燒 5W
 - **W**ind 通風 — **肺膨脹不全（atelectasis）術後最早開始發燒！！**

@@ -17,7 +17,7 @@
 - Flail chest
 
 ### Circulation & shock
-- MTP（Massive [transfusion](../09_Hema%20&%20Oncology/輸血.md) protocol）
+- MTP（Massive [transfusion](../09_Hema%20&%20Oncology/03-Transfusion/輸血.md) protocol）
 - ATLS 11st 新版Shock Classification ^[]
 ![](assets/Pasted%20image%2020261104155051.png)
 - 如果 BP、HR 不好的話，可以掃一下 [FAST](POCUS.md)

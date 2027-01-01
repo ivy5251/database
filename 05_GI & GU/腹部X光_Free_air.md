@@ -1,4 +1,17 @@
+---
+aliases: ["Free air", "Pneumoperitoneum", "腹部X光", "Falciform ligament sign", "Double wall sign"]
+type: "investigation"
+system: ["gi-gu"]
+topics: ["[[腹痛]]", "[[Chest_X-Ray判讀]]"]
+status: "reviewing"
+---
+
 # Abdominal X-Ray: Free Air
+
+## ⚡ Quick Reference
+
+[[#Key Points|Free air 徵象]] · [[Chest_X-Ray判讀|CXR 判讀]] · [[腹痛#腹部急症 BIOPI|BIOPI]]
+
 
 > CXR 看 free air under diaphragm 見 [Chest_X-Ray判讀](../03_Chest/Investigations/Chest_X-Ray判讀.md)。
 
@@ -9,20 +22,14 @@
 - **Falciform ligament sign**（有 free air 才看得到韌帶）
 - **Double wall sign**
 
-## Management
-（待補）
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
-## Clinical Pearls
-（待補）
-
 ## Related
 - Perforation 是 BIOPI 的 P（見 [腹痛](腹痛.md)）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

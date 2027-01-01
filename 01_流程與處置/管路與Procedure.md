@@ -46,7 +46,7 @@
 - 什麼時候可以拔 chest tube？Chest tube 的量**若 <100** → 可以拔管
 
 ### 手術傷口分級
-- 見 [傷口處理](../11_外傷Trauma/傷口處理.md)
+- 見 [傷口處理](../11_外傷Trauma/03-Procedures/傷口處理.md)
 
 ## Management
 

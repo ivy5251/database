@@ -8,7 +8,7 @@ status: "draft"
 
 # Cardiogenic Pulmonary Edema
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[ARDS|ARDS 比較]] · [[Hypoxemia]]
 
 ## Diagnosis

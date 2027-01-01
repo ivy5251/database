@@ -7,10 +7,10 @@ status: "draft"
 
 # Wheezing & Stridor
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[../03_Chest/Concepts/呼吸音與吸入裝置|呼吸音]] · [[呼吸困難]] · [[插管與氣道]]
 
-> 小兒版本見 [小兒Wheezing鑑別](../10_小兒/小兒Wheezing鑑別.md)。
+> 小兒版本見 [小兒Wheezing鑑別](../10_小兒/01-Presentations/小兒Wheezing鑑別.md)。
 
 ## Key Points
 > 💡 發生原因：**氣道變窄**

@@ -8,7 +8,7 @@ topics: ["oxygen-therapy"]
 
 # HFNC
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#OBN 課程|使用流程]] · [[ROX Index|ROX 評估]] · [[#Workshop|健保與操作紀錄]] · [[供氧裝置]]
 
 > [!warning] 待核對

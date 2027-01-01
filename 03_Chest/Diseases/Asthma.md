@@ -8,7 +8,7 @@ status: "draft"
 
 # Asthma
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#急性發作嚴重度（以下需住院）|急性發作評估]] · [[Wheezing與Stridor]] · [[呼吸衰竭]]
 
 ## Key Points

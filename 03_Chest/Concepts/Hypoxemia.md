@@ -7,7 +7,7 @@ status: "draft"
 
 # Hypoxemia
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#SpO2 低|血氧低]] · [[Hypoventilation]] · [[V-Q Mismatch]] · [[供氧裝置]]
 
 ### SpO2 低

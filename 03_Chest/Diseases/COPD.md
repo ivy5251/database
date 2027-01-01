@@ -8,7 +8,7 @@ status: "draft"
 
 # COPD
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#Acute exacerbation 治療（Heptabase）|急性惡化]] · [[#Medications|長期治療與 GOLD 圖表]]
 
 ## Key Points

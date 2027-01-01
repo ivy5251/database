@@ -8,7 +8,7 @@ status: "draft"
 
 # Pneumonia
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#抗生素|CAP / HAP 圖片]] · [[#Disposition|住院評估]] · [[抗生素]] · [[呼吸衰竭]]
 
 ## Diagnosis

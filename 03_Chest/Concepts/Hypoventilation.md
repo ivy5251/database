@@ -7,7 +7,7 @@ status: "draft"
 
 # Hypoventilation
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#Respiratory drive|呼吸驅動]] · [[ABG與酸鹼平衡|ABG]] · [[呼吸衰竭]]
 
 ### Hypoventilation = 不能呼吸

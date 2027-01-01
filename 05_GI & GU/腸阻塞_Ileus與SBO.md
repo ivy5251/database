@@ -1,4 +1,18 @@
+---
+aliases: ["腸阻塞", "Ileus", "SBO", "Small bowel obstruction", "Bowel obstruction", "Paralytic ileus"]
+type: "disease"
+system: ["gi-gu"]
+presentation: ["[[腹痛]]"]
+topics: ["[[腹痛]]", "[[腹部X光_Free_air]]", "[[小兒腹痛]]"]
+status: "reviewing"
+---
+
 # Bowel Obstruction (Ileus & SBO)
+
+## ⚡ Quick Reference
+
+[[#急性 SBO 臨床表現|臨床表現]] · [[#Investigations|CT：mechanical 或 paralytic]] · [[#常見原因]] · [[#各部位最常發生（Heptabase）|各部位原因]]
+
 
 ## Key Points
 - 定義：食物過不去！
@@ -26,13 +40,7 @@
 - High-pitched bowel sound → early obstruction
 - Decreased bowel sound → paralytic ileus、peritonitis
 
-### 各部位最常發生（Heptabase）
-- 胃 ⇒ **Cancer** > Ulcer
-- 十二指腸 ⇒ **Ulcer** > cancer
-- 小腸 ⇒ 通常是**術後沾黏**
-- 大腸 ⇒ 通常是 **Colon cancer**！（大腸管徑很大，不容易沾黏），接下來可做 lower GI series
-
-## Management
+### Investigations
 - 影像：Abd CT 看 transition point（見 R1 Checklist）
 - **Ileus 的 CT**（Heptabase）：CT 如果看到**腸子很脹**
   1. Mechanical
@@ -40,15 +48,21 @@
      2. 再來看有沒有 obstruction 的 complication：ascites；爛掉（necrosis）、破掉
   2. Medical（Paralytic）：整段腸子都是脹脹的！！
 
-## Medications
-（待補）
-
-## Disposition
-（待補）
+### 各部位最常發生（Heptabase）
+- 胃 ⇒ **Cancer** > Ulcer
+- 十二指腸 ⇒ **Ulcer** > cancer
+- 小腸 ⇒ 通常是**術後沾黏**
+- 大腸 ⇒ 通常是 **Colon cancer**！（大腸管徑很大，不容易沾黏），接下來可做 lower GI series
 
 ## Clinical Pearls
 - **不要忘記 incarcerated hernia**（檢查腹股溝）
 - 有腹部手術史 → 想沾黏
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

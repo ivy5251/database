@@ -8,7 +8,7 @@ status: "reviewing"
 
 # ARDS
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[#ARDS 和 Pulmonary edema 差在哪？|機轉比較]] · [[#ARDS 治療|手寫筆記]] · [[Pulmonary_edema|肺水腫]]
 > 課程轉錄，治療內容待核對。
 

@@ -1,7 +1,22 @@
+---
+aliases: ["IAH", "IAP", "Abdominal compartment syndrome", "Intra-abdominal hypertension", "腹腔腔室症候群", "腹內高壓"]
+type: "disease"
+system: ["gi-gu", "critical-care"]
+presentation: ["[[腹痛]]", "[[呼吸困難]]"]
+topics: ["[[Trauma總論]]", "[[肝硬化腹水]]", "[[Shock]]"]
+status: "reviewing"
+---
+
 # IAH & Abdominal Compartment Syndrome
+
+## ⚡ Quick Reference
+
+[[#臨床表現]] · [[#如何量 IAP？|量 IAP]] · [[#Management|WSACS 處置流程]]
+
 
 ## Key Points
 - **IAP >20 mmHg** 可定義為 abdominal compartment syndrome
+  - ⚠️ 待核對：下方 WSACS 流程圖的 ACS 條件是 IAP >20 mmHg **合併新的器官衰竭**；IAH 為 IAP ≥12 mmHg。
 
 ![IAH → ACS](assets/IAH機轉.png)
 
@@ -38,14 +53,11 @@ Abdominal hemorrhage、distension、massive ascites、腹部手術後、肝移�
 - Percutaneous fluid drainage（腹水病人尤其適用）
 - ICU 監測 IAP
 
-## Medications
-（待補）
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
 
-## Disposition
-（待補）
-
-## Clinical Pearls
-（待補）
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

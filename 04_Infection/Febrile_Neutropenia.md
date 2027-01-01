@@ -1,7 +1,7 @@
 ---
 aliases: ["FN", "Febrile Neutropenia", "Neutropenic Fever", "嗜中性球低下發燒", "G-CSF", "Filgrastim", "Pegfilgrastim"]
 type: "disease"
-system: ["infection"]
+system: ["infection", "hema-onc"]
 presentation: ["[[發燒Fever]]"]
 topics: ["[[抗生素]]", "[[Antifungals]]", "[[化療與免疫療法血液副作用]]"]
 status: "draft"
@@ -14,7 +14,7 @@ status: "draft"
 [[#定義]] · [[#Management|抗生素策略]] · [[#G-CSF（granulocyte colony-stimulating factor）|G-CSF]] · [[Antifungals|抗真菌]]
 
 
-> Related: [化療與免疫療法血液副作用](../09_Hema%20&%20Oncology/化療與免疫療法血液副作用.md)、[Antibiotics](抗生素.md)（Neutropenic fever 經驗性抗生素）、[Fever](發燒Fever.md)
+> Related: [化療與免疫療法血液副作用](../09_Hema%20&%20Oncology/06-Concepts/化療與免疫療法血液副作用.md)、[Antibiotics](抗生素.md)（Neutropenic fever 經驗性抗生素）、[Fever](發燒Fever.md)
 
 ## Key Points
 

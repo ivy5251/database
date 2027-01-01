@@ -22,12 +22,11 @@ status: reviewing
 
   ![EAD](../assets/TdP_EAD.png)
 
-- Case [EKG](../04-Investigations/EKG判讀.md)
-
-  ![TdP case](../assets/TdP_case.jpeg)
-
+- Case [EKG](../04-Investigations/EKG判讀.md) (實際在長庚遇到的)
+	![](assets/Pasted%20image%2020270101120450.png)
+  
 ## Management
-- Torsades：MgSO4（見 R1 Checklist）
+- Torsades：MgSO4
 
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]

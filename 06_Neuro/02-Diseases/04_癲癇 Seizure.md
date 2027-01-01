@@ -13,7 +13,7 @@ status: "draft"
 
 [[#Survey|找原因]] · [[Status Epilepticus|癲癇重積與用藥]] · [[#Seizure 的預防（ASM）|預防]]
 
-> 熱痙攣見 [Febrile_Seizure](../../10_小兒/Febrile_Seizure.md)。
+> 熱痙攣見 [Febrile_Seizure](../../10_小兒/02-Diseases/Febrile_Seizure.md)。
 
 ## Key Points
 ### 名詞

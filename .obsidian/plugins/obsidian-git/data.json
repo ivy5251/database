@@ -1,0 +1,12 @@
+{
+  "commitMessage": "{{date}}",
+  "autoCommitMessage": "{{date}}",
+  "commitDateFormat": "YYYY-MM-DD HH:mm",
+  "differentIntervalCommitAndPush": true,
+  "autoSaveInterval": 15,
+  "autoBackupAfterFileChange": true,
+  "autoPushInterval": 0,
+  "disablePush": true,
+  "autoPullInterval": 0,
+  "autoPullOnBoot": true
+}

@@ -1,4 +1,18 @@
+---
+aliases: ["睪丸扭轉", "Testicular torsion", "睪丸附件扭轉", "Torsion of testicular appendage", "Blue dot sign"]
+type: "disease"
+system: ["gi-gu"]
+presentation: ["[[腹痛]]"]
+topics: ["[[腹痛]]", "[[小兒腹痛]]"]
+status: "reviewing"
+---
+
 # Testicular Torsion
+
+## ⚡ Quick Reference
+
+[[#症狀]] · [[#診斷：扭轉 vs 發炎|扭轉或發炎]] · [[#鑑別診斷：睪丸附件扭轉（torsion of testicular appendage）|附件扭轉]] · [[#Management|Orchiopexy]]
+
 
 ## Key Points
 - **精索扭轉** → 靜脈回流阻塞 → 血瘀積 → hemorrhagic infarction 的外科急症
@@ -29,14 +43,14 @@
 ## Management
 - **Orchiopexy**：解開精索、將睪丸固定在陰囊；**就算只有單側扭轉，對側也要固定**
 
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - 青春期男孩腹痛要檢查睪丸
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

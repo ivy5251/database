@@ -35,7 +35,7 @@ title: Ivy's Emergency Medicine Notes
 ## 依系統瀏覽
 
 > [!section] Cardiovascular 心血管
-> - [[Cardiovascular Medicine|心血管總覽]] · [[胸痛]] · [[水腫與單腳腫]]
+> - [[00-Cardiovascular Medicine|心血管總覽]] · [[胸痛]] · [[水腫與單腳腫]]
 > - [[ACS急性冠心症]]
 > - [[EKG判讀]]
 > - [[Aortic_Dissection|Aortic Dissection]]
@@ -44,7 +44,7 @@ title: Ivy's Emergency Medicine Notes
 > - [[Syncope]]
 
 > [!section] Respiratory & Acid–Base 呼吸與酸鹼
-> - [[03_Chest/Respiratory Medicine|呼吸系統總覽]] · [[呼吸困難|Dyspnea]]
+> - [[03_Chest/00-Respiratory Medicine|呼吸系統總覽]] · [[呼吸困難|Dyspnea]]
 > - [[呼吸衰竭]] · [[HFNC]] · [[ROX Index]]
 > - [[03_Chest/Investigations/ABG與酸鹼平衡|ABG與酸鹼平衡]]
 > - [[03_Chest/Diseases/Asthma|Asthma]]
@@ -54,7 +54,7 @@ title: Ivy's Emergency Medicine Notes
 > - [[03_Chest/Investigations/Chest_X-Ray判讀|Chest X-Ray 判讀]]
 
 > [!section] Shock & Infection 休克與感染
-> - [[Infectious Diseases|感染總覽]] · [[發燒Fever|發燒]]
+> - [[00-Infectious Diseases|感染總覽]] · [[發燒Fever|發燒]]
 > - [[04_Infection/Shock]] · [[Vasopressors|升壓劑]]
 > - [[Influenza|流感 Influenza]]
 > - [[04_Infection/抗生素]]
@@ -63,14 +63,17 @@ title: Ivy's Emergency Medicine Notes
 > - [[04_Infection/軟組織感染]]
 
 > [!section] GI & GU
-> - [[腹痛]]
-> - [[GI_bleeding|GI Bleeding]]
+> - [[05_GI & GU/00-GI & GU|腸胃泌尿總覽]] · [[腹痛]] · [[腹瀉]]
+> - [[GI_bleeding|GI Bleeding]] · [[Variceal Bleeding]]
+> - [[肝硬化腹水]]
+> - [[Acute Pancreatitis 急性胰臟炎|急性胰臟炎 Acute Pancreatitis]]
+> - [[Acute Cholecystitis 急性膽囊炎|膽囊炎]] · [[Acute Cholangitis 急性膽管炎|膽管炎]] · [[Acute Appendicitis 急性闌尾炎|闌尾炎]]
 > - [[腸阻塞_Ileus與SBO|腸阻塞 Ileus 與 SBO]]
-> - [[泌尿結石]]
+> - [[泌尿結石]] · [[Urinary Tract Infection 泌尿道感染|UTI]] · [[Acute Pyelonephritis 急性腎盂腎炎|APN]]
 > - [[Testicular_Torsion|Testicular Torsion]]
 
 > [!section] Neurology 神經
-> - [[Neurology|神經科總覽]]
+> - [[00-Neurology|神經科總覽]]
 > - [[06_Neuro/02-Diseases/01_中風Stroke]]
 > - [[06_Neuro/05-Scores/NIHSS score]]
 > - [[06_Neuro/02-Diseases/04_癲癇 Seizure]]
@@ -79,7 +82,7 @@ title: Ivy's Emergency Medicine Notes
 > - [[06_Neuro/04-Investigations/00_ Neurologic Exam 神經學檢查|Neurologic Exam 神經學檢查]]
 
 > [!section] Electrolytes & Endocrine 電解質與內分泌
-> - [[Nephrology & Electrolytes|腎臟電解質總覽]] · [[Endocrinology & Metabolism|內分泌代謝總覽]]
+> - [[00-Nephrology & Electrolytes|腎臟電解質總覽]] · [[00-Endocrinology & Metabolism|內分泌代謝總覽]]
 > - [[08_Meta/DKA與HHS]]
 > - [[07_Nephro/高血鉀]] · [[07_Nephro/低血鉀與鉀離子|低血鉀]]
 > - [[07_Nephro/低血鈉與SIADH]] · [[07_Nephro/高血鈉|高血鈉]]
@@ -89,24 +92,30 @@ title: Ivy's Emergency Medicine Notes
 > - [[07_Nephro/輸液]]
 
 > [!section] Trauma & Surgery 外傷與外科
-> - [[11_外傷Trauma/Trauma總論]]
-> - [[11_外傷Trauma/頭部外傷 Head Trauma]]
-> - [[11_外傷Trauma/燒燙傷]]
-> - [[11_外傷Trauma/傷口處理]]
-> - [[11_外傷Trauma/TIC外傷性凝血病變]]
+> - [[00-Trauma|外傷總覽]] · [[Trauma總論]]
+> - [[頭部外傷 Head Trauma]] · [[顏面骨骨折]]
+> - [[Spinal Cord Injury]]
+> - [[胸部外傷]] · [[Traumatic Diaphragmatic Injury]]
+> - [[脫臼]]
+> - [[燒燙傷]] · [[傷口處理]]
+> - [[TIC外傷性凝血病變]]
 
 > [!section] Hematology & Oncology 血液腫瘤
+> - [[00-Hematology & Oncology|血液腫瘤總覽]]
 > - [[輸血]]
 > - [[Tumor_Lysis_Syndrome|Tumor Lysis Syndrome]]
-> - [[Anemia與TTP]]
+> - [[Anemia與TTP]] · [[TTP]]
 > - [[化療與免疫療法血液副作用]]
 
 > [!section] Pediatrics 小兒急診
-> - [[10_小兒/小兒生理正常數值]]
-> - [[10_小兒/Febrile_Seizure|Febrile Seizure]]
-> - [[10_小兒/Kawasaki]]
-> - [[10_小兒/小兒Wheezing鑑別]]
-> - [[10_小兒/兒童抗生素使用]]
+> - [[00-Pediatrics|小兒總覽]]
+> - [[小兒生理正常數值]]
+> - [[小兒腹痛]] · [[小兒嘔吐與AGE]]
+> - [[Febrile_Seizure|Febrile Seizure]]
+> - [[Kawasaki]]
+> - [[IHPS]] · [[Intussusception|腸套疊 Intussusception]]
+> - [[小兒Wheezing鑑別]]
+> - [[兒童抗生素使用]]
 
 > [!section] OB/GYN 婦產科
 > - [[13_OBSGYN/子宮外孕 Ectopic Pregnancy]]

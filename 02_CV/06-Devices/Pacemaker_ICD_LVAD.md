@@ -7,7 +7,7 @@ status: draft
 
 # Pacemaker, ICD & LVAD
 
-> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Pacemaker]] · [[#ICD]] · [[#LVAD]]
 
 > Related: [EKG判讀](../04-Investigations/EKG判讀.md)、[Tachycardia與QT延長](../03-Arrhythmias/Tachycardia與QT延長.md)、[Shock](../../04_Infection/Shock.md)、[GI bleeding](../../05_GI%20&%20GU/GI_bleeding.md)

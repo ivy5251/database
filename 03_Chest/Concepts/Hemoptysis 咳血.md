@@ -7,7 +7,7 @@ status: "draft"
 
 # Massive Hemoptysis
 
-> Related: [Chest X-Ray判讀](../Investigations/Chest_X-Ray判讀.md)、[Intubation & Airway](../../01_流程與處置/插管與氣道.md)、[輸血](../../09_Hema%20&%20Oncology/輸血.md)
+> Related: [Chest X-Ray判讀](../Investigations/Chest_X-Ray判讀.md)、[Intubation & Airway](../../01_流程與處置/插管與氣道.md)、[輸血](../../09_Hema%20&%20Oncology/03-Transfusion/輸血.md)
 
 ## 定義
 - 大量咳血（massive hemoptysis）傳統上以出血量定義，但文獻門檻差異很大：

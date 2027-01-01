@@ -2,7 +2,7 @@
 aliases: ["DKA", "HHS", "糖尿病酮酸中毒", "高血糖高滲透壓狀態", "Diabetic ketoacidosis", "Hyperosmolar hyperglycemic state", "Euglycemic DKA", "EDKA", "RI line"]
 type: "disease"
 system: ["endocrine"]
-presentation: ["[[意識改變_AMS]]"]
+presentation: ["[[意識改變_AMS]]", "[[腹痛]]"]
 topics: ["[[低血鉀與鉀離子]]", "[[輸液]]", "[[ABG與酸鹼平衡]]", "[[住院血糖控制]]"]
 status: "reviewing"
 ---

@@ -8,7 +8,7 @@ status: draft
 
 # Acute Coronary Syndrome (ACS)
 
-> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Diagnosis|診斷]] · [[#hs-Troponin I f/u 原則（OBN）|Troponin]] · [[#NSTEMI 什麼時候做 PCI？（OBN）|PCI]] · [[#Medications|用藥]]
 
 > Related: [EKG判讀](../04-Investigations/EKG判讀.md)、[胸痛](../../15_症狀導向/胸痛.md)、[Pacemaker, ICD & LVAD](../06-Devices/Pacemaker_ICD_LVAD.md)

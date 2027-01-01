@@ -7,7 +7,7 @@ status: "draft"
 
 # V/Q Mismatch
 
-> [!summary] 速查｜[[Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
 > [[Hypoxemia]] · [[呼吸衰竭]] · [[Pulmonary_Embolism|PE]]
 
 ### V-Q mismatch

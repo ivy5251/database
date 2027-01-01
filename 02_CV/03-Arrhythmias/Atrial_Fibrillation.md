@@ -7,7 +7,7 @@ status: draft
 
 # Atrial Fibrillation
 
-> [!summary] [[Cardiovascular Medicine|心血管總覽]]
+> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Diagnosis|診斷]] · [[#Management|處置]] · [[Anticoagulants|抗凝藥物]]
 
 ## Key Points
