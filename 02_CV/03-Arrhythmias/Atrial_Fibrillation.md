@@ -7,7 +7,7 @@ status: draft
 
 # Atrial Fibrillation
 
-> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Diagnosis|診斷]] · [[#Management|處置]] · [[Anticoagulants|抗凝藥物]]
 
 ## Key Points
@@ -53,7 +53,7 @@ status: draft
 1. **腎功能不良：apixaban**，因為 apixaban 主要經膽道排除，其他的 NOACs 則主要經尿液排除
 2. 肝功能不良：[Child-Pugh](https://www.mdcalc.com/calc/340/child-pugh-score-cirrhosis-mortality) B 以上的病人不可以吃 Rivaroxaban！
 3. NG 灌食者：絕對不可以吃 Dabigatran！因為 Dabigatran 不可打開膠囊泡水服用 → 仿單有明確說**可以給 NG 病人吃的只有 Rivaroxaban**
-4. 高度出血風險者（[HAS-BLED score](https://www.mdcalc.com/calc/807/has-bled-score-major-bleeding-risk) >2 分）→ 盡量不要用 Rivaroxaban（因為此藥的 [GI bleeding](../../05_GI%20&%20GU/GI_bleeding.md) 風險較高）→ 可優先考慮 Dabigatran，因為只有它有解藥（idarucizumab）
+4. 高度出血風險者（[HAS-BLED score](https://www.mdcalc.com/calc/807/has-bled-score-major-bleeding-risk) >2 分）→ 盡量不要用 Rivaroxaban（因為此藥的 [GI bleeding](../../05_GI%20&%20GU/02-Diseases/GI_bleeding.md) 風險較高）→ 可優先考慮 Dabigatran，因為只有它有解藥（idarucizumab）
 
 ### 因為 AF 導致中風的病人，什麼時候可以開始吃 NOAC？（Heptabase）
 **1 3 6 12 法則！！**
@@ -80,9 +80,6 @@ status: draft
   - AFFIRM 次分析：心血管住院率較高，死亡率有增加趨勢但未達統計顯著
   - EAST-AFNET 4 後續分析：適當監測下，amiodarone／dronedarone 用於早期節律控制的安全性與其他策略相近
 
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - WPW + AF 禁用 AV node blockers（見 R1 Checklist）
 
@@ -90,6 +87,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

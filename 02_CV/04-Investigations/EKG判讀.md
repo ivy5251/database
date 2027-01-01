@@ -7,7 +7,7 @@ status: draft
 
 # EKG Interpretation
 
-> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
 > [[#AMI 定位]] · [[#ACS 進展（EKG）（Heptabase）|ACS 進展]] · [[#最重要、被當作 OMI 的四劍客（Heptabase）|OMI]] · [[#電解質異常]]
 
 > Related: [ACS急性冠心症](../02-Diseases/ACS急性冠心症.md)
@@ -110,7 +110,7 @@ status: draft
 
 ### 電解質異常
 ![鉀離子 EKG](../assets/EKG_鉀離子.png)
-- **[Hypokalemia](../../07_Nephro/低血鉀與鉀離子.md)**
+- **[Hypokalemia](../../07_Nephro/02-Diseases/低血鉀與鉀離子.md)**
   - P wave amplitude 增加
   - PR interval 延長
   - 廣泛 ST depression、T wave 變平或倒置
@@ -149,12 +149,6 @@ status: draft
 10. 移除貼片，用酒精棉片擦乾淨殘膠
 11. 協助穿衣，洗手
 
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - 下壁 STEMI 要加做右側 EKG（怕合併右心梗塞）
 
@@ -162,6 +156,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

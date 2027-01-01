@@ -8,7 +8,7 @@ status: "draft"
 
 # Cardiogenic Pulmonary Edema
 
-> [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]] · [[00-Respiratory Medicine|呼吸總覽]]
 > [[ARDS|ARDS 比較]] · [[Hypoxemia]]
 
 ## Diagnosis
@@ -21,16 +21,7 @@ status: "draft"
 - 心臟肥大
 - 肺間質、肺門周圍血管充血
 - Kerley B lines
-- [Pleural effusion](../../03_Chest/Diseases/胸水與膿胸.md)
-
-## Management
-（待補）
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
+- [Pleural effusion](../../03_Chest/02-Diseases/胸水與膿胸.md)
 
 ## Clinical Pearls
 - AF RVR 心跳太快也會造成肺水腫（見 [Atrial_Fibrillation](../03-Arrhythmias/Atrial_Fibrillation.md)）

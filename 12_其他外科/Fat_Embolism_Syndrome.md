@@ -26,7 +26,7 @@
 
      ![FES petechial rash](../11_外傷Trauma/assets/FES_rash.png)
 
-- 嚴重時：DIC、RV dysfunction、biventricular failure、ARDS、[shock](../04_Infection/Shock.md)、死亡
+- 嚴重時：DIC、RV dysfunction、biventricular failure、ARDS、[shock](../04_Infection/02-Diseases/Shock.md)、死亡
 
 ### 診斷（Gurd's criteria：2 大，或 1 大＋4 小）
 | Major | Minor |

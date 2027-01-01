@@ -12,7 +12,7 @@
 
 ### Breathing
 要排除的重症：
-- **Tension [Pneumothorax](../03_Chest/Diseases/Pneumothorax.md)**
+- **Tension [Pneumothorax](../03_Chest/02-Diseases/Pneumothorax.md)**
 - Hemothorax
 - Flail chest
 

@@ -14,7 +14,7 @@ status: "reviewing"
 
 
 > 聽聲音：[YouTube](https://www.youtube.com/watch?v=T4qNgi4Vrvo)
-> 成人／POMD 喘鳴見 [哮喘與Stridor](../../15_症狀導向/Wheezing與Stridor.md)；Asthma 見 [Asthma](../../03_Chest/Diseases/Asthma.md)
+> 成人／POMD 喘鳴見 [哮喘與Stridor](../../15_症狀導向/Wheezing與Stridor.md)；Asthma 見 [Asthma](../../03_Chest/02-Diseases/Asthma.md)
 
 ## Key Points
 ### 依上中下呼吸道分類

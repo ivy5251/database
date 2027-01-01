@@ -7,10 +7,10 @@ status: draft
 
 # Pacemaker, ICD & LVAD
 
-> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Pacemaker]] · [[#ICD]] · [[#LVAD]]
 
-> Related: [EKG判讀](../04-Investigations/EKG判讀.md)、[Tachycardia與QT延長](../03-Arrhythmias/Tachycardia與QT延長.md)、[Shock](../../04_Infection/Shock.md)、[GI bleeding](../../05_GI%20&%20GU/GI_bleeding.md)
+> Related: [EKG判讀](../04-Investigations/EKG判讀.md)、[Tachycardia與QT延長](../03-Arrhythmias/Tachycardia與QT延長.md)、[Shock](../../04_Infection/02-Diseases/Shock.md)、[GI bleeding](../../05_GI%20&%20GU/02-Diseases/GI_bleeding.md)
 
 ## Pacemaker
 ### 基本概念
@@ -109,6 +109,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

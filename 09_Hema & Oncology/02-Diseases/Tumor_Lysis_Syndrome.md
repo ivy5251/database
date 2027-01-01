@@ -13,7 +13,7 @@ status: "reviewing"
 [[#Diagnosis|什麼時候要想到]] · [[#Hyperleukocytosis（WBC >10 萬）可考慮給 Hydroxyurea|Hyperleukocytosis]] · [[#降尿酸藥物比較]] · [[#Rasburicase 健保給付規定|Rasburicase 健保]] · [[#Hydroxyurea|Hydroxyurea 劑量]]
 
 
-> Related: [高血鉀](../../07_Nephro/高血鉀.md)、[化療與免疫療法血液副作用](../06-Concepts/化療與免疫療法血液副作用.md)、[Anemia與TTP](Anemia與TTP.md)
+> Related: [高血鉀](../../07_Nephro/02-Diseases/高血鉀.md)、[化療與免疫療法血液副作用](../06-Concepts/化療與免疫療法血液副作用.md)、[Anemia與TTP](Anemia與TTP.md)
 
 ## Key Points
 ![Tumor lysis syndrome](../assets/OBN_TLS_1.png)

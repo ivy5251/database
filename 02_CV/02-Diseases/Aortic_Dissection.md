@@ -8,6 +8,9 @@ status: draft
 
 # Acute Aortic Syndrome
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#分類]] · [[#影像]] · [[#手術 indication|手術適應症]]
+
 ## Key Points
 ### 分類
 ![Aortic dissection 分類](../assets/AorticDissection_分類.png)
@@ -54,19 +57,15 @@ ADD-RS評估流程
    - Rupture
 - Uncomplicated type B 不需手術（RCT 顯示手術與藥物控制結果差不多）
 
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
-- [CXR](../../03_Chest/Investigations/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索
+- [CXR](../../03_Chest/04-Investigations/Chest_X-Ray判讀.md) 縱膈腔變寬是 dissection 線索
 
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

@@ -8,7 +8,7 @@ status: draft
 
 # Acute Coronary Syndrome (ACS)
 
-> [!summary] [[00-Cardiovascular Medicine|心血管總覽]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
 > [[#Diagnosis|診斷]] · [[#hs-Troponin I f/u 原則（OBN）|Troponin]] · [[#NSTEMI 什麼時候做 PCI？（OBN）|PCI]] · [[#Medications|用藥]]
 
 > Related: [EKG判讀](../04-Investigations/EKG判讀.md)、[胸痛](../../15_症狀導向/胸痛.md)、[Pacemaker, ICD & LVAD](../06-Devices/Pacemaker_ICD_LVAD.md)
@@ -97,7 +97,7 @@ status: draft
 ## 併發症與相關疾病
 
 ### ACS 併發症（Heptabase）
-- **Mechanical**：acute [heart failure](Heart%20Failure.md), cardiogenic [shock](../../04_Infection/Shock.md), mitral valve dysfunction from papillary muscle rupture or dysfunction, left ventricular aneurysms, free wall rupture, ventricular septal defect, aneurysm, pseudoaneurysm
+- **Mechanical**：acute [heart failure](Heart%20Failure.md), cardiogenic [shock](../../04_Infection/02-Diseases/Shock.md), mitral valve dysfunction from papillary muscle rupture or dysfunction, left ventricular aneurysms, free wall rupture, ventricular septal defect, aneurysm, pseudoaneurysm
 - **Arrhythmic**：ventricular or atrial arrhythmias, sinus or atrioventricular node block
   - **嚴重心律不整（eg: VF）多在 acute MI 後的第一個小時**（up to 4.5%）and declines rapidly
 
@@ -214,9 +214,6 @@ status: draft
   - Fibrinolysis 是相對禁忌，必要時還是可以打
   - 孕婦急救：肚子往左推、IV 打在 diaphragm 以上、CPR 超過 4 分鐘沒 ROSC 就要 resuscitative cesarean delivery
 
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - CKMB 可偵測 re-infarction（Troponin 要 2 週才降）
 
@@ -224,6 +221,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

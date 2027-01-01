@@ -8,7 +8,7 @@ status: "draft"
 # Wheezing & Stridor
 
 > [!summary] 速查｜[[00-Respiratory Medicine|呼吸總覽]]
-> [[../03_Chest/Concepts/呼吸音與吸入裝置|呼吸音]] · [[呼吸困難]] · [[插管與氣道]]
+> [[../03_Chest/07-Concepts/呼吸音與吸入裝置|呼吸音]] · [[呼吸困難]] · [[插管與氣道]]
 
 > 小兒版本見 [小兒Wheezing鑑別](../10_小兒/01-Presentations/小兒Wheezing鑑別.md)。
 
@@ -19,8 +19,8 @@ status: "draft"
 ### Wheezing DDx
 - Proximal airways：**Bronchitis**
 - Distal airways
-  1. **[Asthma](../03_Chest/Diseases/Asthma.md)**
-  2. **[COPD](../03_Chest/Diseases/COPD.md)**
+  1. **[Asthma](../03_Chest/02-Diseases/Asthma.md)**
+  2. **[COPD](../03_Chest/02-Diseases/COPD.md)**
   3. [Pulmonary edema](../02_CV/02-Diseases/Pulmonary_edema.md)
   4. [Pulmonary embolism](../02_CV/02-Diseases/Pulmonary_Embolism.md)
   5. Bronchiectasis

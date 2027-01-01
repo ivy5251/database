@@ -7,6 +7,9 @@ status: draft
 
 # Complete AV block
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#病因]] · [[#定義補充]] · [[#Clinical Pearls|臨床重點]]
+
 ## Key Points
 ### 病因
 **Pathologic**
@@ -14,7 +17,7 @@ status: draft
 - Cardiomyopathy（如 amyloidosis、sarcoidosis）
 - Myocarditis（如 Lyme disease、COVID-19）
 - Endocarditis with abscess formation
-- **[Hyperkalemia](../../07_Nephro/高血鉀.md)**
+- **[Hyperkalemia](../../07_Nephro/02-Diseases/高血鉀.md)**
 - Profound hypothyroidism（罕見 hyperthyroidism）
 - 其他：hypervagotonia、infiltrative malignancies、neuromuscular diseases
 
@@ -25,15 +28,6 @@ status: draft
 ### 定義補充
 - 1st degree AV block：PR interval >0.2 sec（一大格）
 
-## Management
-（待補）
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - Bradycardia 先想酸中毒與高血鉀
 
@@ -41,6 +35,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

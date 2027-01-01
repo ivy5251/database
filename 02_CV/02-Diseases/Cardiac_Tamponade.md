@@ -7,6 +7,9 @@ status: draft
 
 # Cardiac Tamponade
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#Diagnosis|診斷]] · [[#重要 PE|理學檢查]] · [[#Echo sign（POCUS）|POCUS]]
+
 ## Key Points
 > 💡 Pericardial effusion 的 **fluid 量 ≠ 壓力**（tamponade 嚴重程度）！
 
@@ -38,15 +41,6 @@ status: draft
 - **RA、RV collapse** 是 tamponade 的**早期**徵象
 - **LA/LV collapse** 與 **swinging heart** 通常較晚出現，或見於局部（regional）積液
 
-## Management
-（待補）
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - 積液量不等於嚴重度，要看壓力（echo 看 RA/RV collapse）
 - 鑑別：[Constrictive Pericarditis](Constrictive_Pericarditis.md) 是 Kussmaul sign
@@ -55,6 +49,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

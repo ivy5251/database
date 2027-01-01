@@ -8,7 +8,7 @@ filters:
     - file.name != "AGENTS"
     - file.name != "CLAUDE"
 formulas:
-  Shared: list(this.file.links).filter(list(file.links).contains(value)).unique().filter(value.asFile() && value.asFile().ext == "md" && value.asFile().name != "index" && value.asFile().name != "00-Respiratory Medicine" && !value.asFile().inFolder("Templates"))
+  Shared: list(this.file.links).filter(list(file.links).contains(value)).unique().filter(value.asFile() && value.asFile().ext == "md" && value.asFile().name != "index" && value.asFile().name != "00-Respiratory Medicine" && value.asFile().name != "00-Cardiovascular Medicine" && !value.asFile().inFolder("Templates"))
   Count: formula.Shared.length
 properties:
   file.name:

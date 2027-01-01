@@ -18,11 +18,11 @@ status: "draft"
 |---|---|
 | **A** | Alcohol 酒精 |
 | **E** | **Electrolyte／Endocrine** 電解質、內分泌 |
-| **I** | Insulin：高血糖、[低血糖](../../08_Meta/低血糖.md) |
+| **I** | Insulin：高血糖、[低血糖](../../08_Meta/02-Diseases/低血糖.md) |
 | **O** | Overdose／Oxygen：藥物過量、低血氧 |
 | **U** | Uremia 尿毒症 |
 | **T** | Trauma／Temperature／Tumor |
-| **I** | Infection：[腦膜炎](../../04_Infection/Meningitis.md)、腦炎、敗血症 |
+| **I** | Infection：[腦膜炎](../../04_Infection/02-Diseases/Meningitis.md)、腦炎、敗血症 |
 | **P** | Psychogenic 精神科因素 |
 | **S** | [Seizure](../02-Diseases/04_癲癇%20Seizure.md)／[Stroke](../02-Diseases/01_中風Stroke.md)／[Syncope](../../02_CV/01-Presentations/Syncope.md)／SAH |
 
@@ -89,7 +89,7 @@ status: "draft"
 - Alcohol withdrawal 見 [精神科急診](../../14_其他/精神科急診.md)
 
 ## Clinical Pearls
-- 意識改變是休克灌流不足最早的表現（見 [Shock](../../04_Infection/Shock.md)）
+- 意識改變是休克灌流不足最早的表現（見 [Shock](../../04_Infection/02-Diseases/Shock.md)）
 
 ## 相關疾病
 

@@ -7,6 +7,9 @@ status: draft
 
 # Tachycardia & QT Prolongation / Torsades de Pointes
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#Wide QRS]] · [[QT Prolongation]] · [[Torsades de Pointes|TdP]]
+
 > AF 另見 [Atrial_Fibrillation](Atrial_Fibrillation.md)；ACLS algorithm 見 [ACLS](../../01_流程與處置/ACLS.md)。
 
 [[QT Prolongation|QT 延長原因與考題]] · [[Torsades de Pointes|TdP 機轉與案例]]
@@ -22,6 +25,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

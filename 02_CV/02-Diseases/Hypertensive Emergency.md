@@ -7,7 +7,8 @@ status: reviewing
 
 # Hypertensive Emergency
 
-> [!summary] [[高血壓|回原筆記]] · [[高血壓#評估是否合併器官損傷（HMOD）（Heptabase）|HMOD 評估表]] · [[常用藥物#血壓藥|降壓藥]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[高血壓|回原筆記]] · [[高血壓#評估是否合併器官損傷（HMOD）（Heptabase）|HMOD 評估表]] · [[常用藥物#血壓藥|降壓藥]]
 > 原始學習紀錄，內容待核對。
 
 ## Diagnosis
@@ -35,7 +36,9 @@ status: reviewing
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
-> [!example]- Related Notes
+> [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

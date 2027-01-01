@@ -7,7 +7,8 @@ status: reviewing
 
 # Sgarbossa Criteria
 
-> [!summary] [[EKG判讀|回原筆記]] · [[ACS急性冠心症|ACS]] · [[EKG判讀#ACS 進展（EKG）（Heptabase）|ACS 進展圖]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[EKG判讀|回原筆記]] · [[ACS急性冠心症|ACS]] · [[EKG判讀#ACS 進展（EKG）（Heptabase）|ACS 進展圖]]
 > 原始學習紀錄，內容待核對。
 
 ## 心電圖筆記
@@ -22,7 +23,9 @@ status: reviewing
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
-> [!example]- Related Notes
+> [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

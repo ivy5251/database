@@ -7,6 +7,9 @@ status: draft
 
 # Syncope
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#鑑別診斷 ×4|鑑別診斷]] · [[#診斷性檢查|檢查]] · [[#依主訴查找疾病|相關疾病]]
+
 ## Key Points
 - 定義：sudden transient loss of consciousness due to **global cerebral hypoperfusion**
 - Collapse 的鑑別診斷
@@ -41,22 +44,12 @@ status: draft
 
 ![[Diseases.base#Presentation]]
 
-## Management
-（待補）
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
-## Clinical Pearls
-（待補）
-
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

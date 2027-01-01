@@ -8,7 +8,8 @@ status: reviewing
 
 # DVT
 
-> [!summary] [[DVT與抗凝血藥物|回原筆記]] · [[Anticoagulants|抗凝血藥物]] · [[Pulmonary_Embolism|PE]]
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[DVT與抗凝血藥物|回原筆記]] · [[Anticoagulants|抗凝血藥物]] · [[Pulmonary_Embolism|PE]]
 > 原始學習紀錄，內容待核對。
 
 ## Medications
@@ -26,7 +27,9 @@ status: reviewing
 > [!question]- 💭 Questions I've Had
 > ![[Clinical Questions.base#Related Questions]]
 
-> [!example]- Related Notes
+> [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References

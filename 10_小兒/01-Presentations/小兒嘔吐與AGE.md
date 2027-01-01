@@ -20,8 +20,8 @@ status: "reviewing"
 - **Simple gastroenteritis**：active bowel sounds，音調正常
 
 **神經學**
-- 意識改變、[seizure](../../06_Neuro/02-Diseases/04_癲癇%20Seizure.md)、focal neurologic deficit → 考慮中毒、[DKA](../../08_Meta/DKA與HHS.md)、CNS mass、先天代謝異常
-- **Bulging fontanelle → hydrocephalus／[meningitis](../../04_Infection/Meningitis.md)**
+- 意識改變、[seizure](../../06_Neuro/02-Diseases/04_癲癇%20Seizure.md)、focal neurologic deficit → 考慮中毒、[DKA](../../08_Meta/02-Diseases/DKA與HHS.md)、CNS mass、先天代謝異常
+- **Bulging fontanelle → hydrocephalus／[meningitis](../../04_Infection/02-Diseases/Meningitis.md)**
 
 ### 小兒脫水評估
 

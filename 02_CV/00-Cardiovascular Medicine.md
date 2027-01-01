@@ -38,4 +38,4 @@ status: organized
 
 ![[Systems.base#All]]
 
-[[心血管雜記]] · [[Clinical Questions|臨床問題庫]] · [[Diseases.base|跨科疾病庫]]
+[[心血管雜記]] · [[Diseases.base|跨科疾病庫]] · [[index|回首頁]]

@@ -8,6 +8,9 @@ status: "draft"
 
 # Heart Failure
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#CHF 的 PE|理學檢查]] · [[#診斷性檢查|檢查]] · [[#Management|處置]] · [[Pulmonary_edema|肺水腫]]
+
 ## Key Points
 - Outcome 很差，五年存活率 50%
 
@@ -27,7 +30,7 @@ status: "draft"
 - **JVD、peripheral edema、肝腫大（liver congestion）**
 - 心音：S3 gallop（S2 後面緊接小聲）
 - 呼吸音：pulmonary edema → **crackles**！！
-- 參考：評估 fluid status（見 [脫水](../../07_Nephro/脫水.md)）
+- 參考：評估 fluid status（見 [脫水](../../07_Nephro/02-Diseases/脫水.md)）
 
 ### 診斷性檢查
 1. Natriuretic peptides：**NT-proBNP >125 pg/mL** 或 **BNP >35 pg/mL** → 至少一項達成需做心臟超音波
@@ -58,9 +61,6 @@ status: "draft"
   5. SGLT-2i
      - ⚠️ 原文如此，待查證：Heptabase 版在 SGLT-2i 底下寫「選擇：Enalapril」
   6. **Ivabradine**：抑制 funny current，針對 sinus rhythm，不會有 AV block
-
-## Disposition
-（待補）
 
 ## Clinical Pearls
 - 急性惡化先找 MY HEART FAILS 誘因

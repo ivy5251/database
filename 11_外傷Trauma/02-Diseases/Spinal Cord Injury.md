@@ -38,7 +38,7 @@ status: "reviewing"
 
 ## Management
 
-- 內科：vital sign、心律、氧合、neurologic sign；注意低血壓、[呼吸衰竭](../../03_Chest/Diseases/呼吸衰竭.md)、[DVT](../../02_CV/07-Concepts/DVT與抗凝血藥物.md)
+- 內科：vital sign、心律、氧合、neurologic sign；注意低血壓、[呼吸衰竭](../../03_Chest/02-Diseases/呼吸衰竭.md)、[DVT](../../02_CV/07-Concepts/DVT與抗凝血藥物.md)
   - Glucocorticoids：methylprednisolone（原筆記：實證可改善 neurologic outcome）
     - ⚠️ 待核對：這裡寫「實證可改善」，但 methylprednisolone 用在脊髓損傷有爭議，請查最新指引。
 - 外科：decompression & stabilization

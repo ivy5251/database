@@ -20,7 +20,7 @@ status: "reviewing"
 ## Diagnosis
 
 ### 中風的鑑別診斷（stroke mimics）
-- 中風的鑑別診斷包括[低血糖](../../08_Meta/低血糖.md)、Todd's paralysis、偏頭痛（有 aura）、腦瘤／轉移瘤、腦炎／[腦膜炎](../../04_Infection/Meningitis.md)及轉換障礙
+- 中風的鑑別診斷包括[低血糖](../../08_Meta/02-Diseases/低血糖.md)、Todd's paralysis、偏頭痛（有 aura）、腦瘤／轉移瘤、腦炎／[腦膜炎](../../04_Infection/02-Diseases/Meningitis.md)及轉換障礙
 - 其他很像 stroke 的鑑別診斷：Seizure、Hypoglycemia
 - Risk factor：有兩成是 AF／atrial flutter
 

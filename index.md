@@ -10,8 +10,8 @@ title: Ivy's Emergency Medicine Notes
 > [!quick] 常用速查
 > - [[01_流程與處置/ACLS]]
 > - [[01_流程與處置/常用藥物]]
-> - [抗生素](04_Infection/抗生素.md)
-> - [[03_Chest/Investigations/ABG與酸鹼平衡|ABG]]
+> - [抗生素](04_Infection/05-Medications/抗生素.md)
+> - [[03_Chest/04-Investigations/ABG與酸鹼平衡|ABG]]
 > - [[06_Neuro/05-Scores/NIHSS score|NIHSS]]
 
 ## 症狀導向
@@ -29,7 +29,7 @@ title: Ivy's Emergency Medicine Notes
 > - [[01_流程與處置/初級評估x-ABCDE]]
 > - [[01_流程與處置/ACLS]]
 > - [[01_流程與處置/插管與氣道]]
-> - [[04_Infection/Shock]]
+> - [[04_Infection/02-Diseases/Shock]]
 > - [[01_流程與處置/POCUS]]
 
 ## 依系統瀏覽
@@ -46,21 +46,21 @@ title: Ivy's Emergency Medicine Notes
 > [!section] Respiratory & Acid–Base 呼吸與酸鹼
 > - [[03_Chest/00-Respiratory Medicine|呼吸系統總覽]] · [[呼吸困難|Dyspnea]]
 > - [[呼吸衰竭]] · [[HFNC]] · [[ROX Index]]
-> - [[03_Chest/Investigations/ABG與酸鹼平衡|ABG與酸鹼平衡]]
-> - [[03_Chest/Diseases/Asthma|Asthma]]
-> - [[03_Chest/Diseases/COPD|COPD]]
-> - [[03_Chest/Diseases/Pneumonia|Pneumonia]]
-> - [[03_Chest/Diseases/Pneumothorax|Pneumothorax]]
-> - [[03_Chest/Investigations/Chest_X-Ray判讀|Chest X-Ray 判讀]]
+> - [[03_Chest/04-Investigations/ABG與酸鹼平衡|ABG與酸鹼平衡]]
+> - [[03_Chest/02-Diseases/Asthma|Asthma]]
+> - [[03_Chest/02-Diseases/COPD|COPD]]
+> - [[03_Chest/02-Diseases/Pneumonia|Pneumonia]]
+> - [[03_Chest/02-Diseases/Pneumothorax|Pneumothorax]]
+> - [[03_Chest/04-Investigations/Chest_X-Ray判讀|Chest X-Ray 判讀]]
 
 > [!section] Shock & Infection 休克與感染
 > - [[00-Infectious Diseases|感染總覽]] · [[發燒Fever|發燒]]
-> - [[04_Infection/Shock]] · [[Vasopressors|升壓劑]]
+> - [[04_Infection/02-Diseases/Shock]] · [[Vasopressors|升壓劑]]
 > - [[Influenza|流感 Influenza]]
-> - [[04_Infection/抗生素]]
-> - [[04_Infection/Meningitis]]
-> - [[04_Infection/Febrile_Neutropenia|Febrile Neutropenia]]
-> - [[04_Infection/軟組織感染]]
+> - [[04_Infection/05-Medications/抗生素]]
+> - [[04_Infection/02-Diseases/Meningitis]]
+> - [[04_Infection/02-Diseases/Febrile_Neutropenia|Febrile Neutropenia]]
+> - [[04_Infection/02-Diseases/軟組織感染]]
 
 > [!section] GI & GU
 > - [[05_GI & GU/00-GI & GU|腸胃泌尿總覽]] · [[腹痛]] · [[腹瀉]]
@@ -83,13 +83,13 @@ title: Ivy's Emergency Medicine Notes
 
 > [!section] Electrolytes & Endocrine 電解質與內分泌
 > - [[00-Nephrology & Electrolytes|腎臟電解質總覽]] · [[00-Endocrinology & Metabolism|內分泌代謝總覽]]
-> - [[08_Meta/DKA與HHS]]
-> - [[07_Nephro/高血鉀]] · [[07_Nephro/低血鉀與鉀離子|低血鉀]]
-> - [[07_Nephro/低血鈉與SIADH]] · [[07_Nephro/高血鈉|高血鈉]]
-> - [[07_Nephro/高血鈣]]
-> - [[08_Meta/低血糖]]
-> - [[Thyroid Storm]] · [[08_Meta/內分泌急症|內分泌急症]]
-> - [[07_Nephro/輸液]]
+> - [[08_Meta/02-Diseases/DKA與HHS]]
+> - [[07_Nephro/02-Diseases/高血鉀]] · [[07_Nephro/02-Diseases/低血鉀與鉀離子|低血鉀]]
+> - [[07_Nephro/02-Diseases/低血鈉與SIADH]] · [[07_Nephro/02-Diseases/高血鈉|高血鈉]]
+> - [[07_Nephro/02-Diseases/高血鈣]]
+> - [[08_Meta/02-Diseases/低血糖]]
+> - [[Thyroid Storm]] · [[08_Meta/02-Diseases/內分泌急症|內分泌急症]]
+> - [[07_Nephro/05-Medications/輸液]]
 
 > [!section] Trauma & Surgery 外傷與外科
 > - [[00-Trauma|外傷總覽]] · [[Trauma總論]]

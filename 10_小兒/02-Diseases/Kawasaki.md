@@ -14,7 +14,7 @@ status: "reviewing"
 [[#Criteria ⭐️⭐️|診斷條件：發燒五天＋4/5]] · [[發燒Fever]]
 
 
-> Related: [Fever](../../04_Infection/發燒Fever.md)
+> Related: [Fever](../../04_Infection/01-Presentations/發燒Fever.md)
 
 ## Diagnosis
 

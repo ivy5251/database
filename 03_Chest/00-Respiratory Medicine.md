@@ -16,7 +16,7 @@ status: "organized"
 ## 從主訴到疾病
 [[03_Chest/Dyspnea Map.canvas|打開 Dyspnea 白板]]　·　[[呼吸困難|文字版鑑別]]　·　[[胸痛]]
 
-- **氣道**　[[Asthma]] · [[COPD]] · [[Concepts/呼吸音與吸入裝置|呼吸音與吸入裝置]]
+- **氣道**　[[Asthma]] · [[COPD]] · [[07-Concepts/呼吸音與吸入裝置|呼吸音與吸入裝置]]
 - **肺部**　[[Pneumonia]] · [[抗生素]] · [[ARDS]] · [[Pulmonary_edema|肺水腫]]
 - **胸膜**　[[Pneumothorax]] · [[胸水與膿胸]]
 - **心血管**　[[Heart Failure]] · [[Pulmonary_Embolism|PE]] · [[Cardiac_Tamponade|Tamponade]] · [[ACS急性冠心症|ACS]]
@@ -42,4 +42,4 @@ status: "organized"
 
 ![[Systems.base#All]]
 
-[[Diseases.base|跨科疾病庫]]
+[[Diseases.base|跨科疾病庫]] · [[index|回首頁]]

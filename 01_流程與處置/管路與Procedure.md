@@ -3,10 +3,10 @@
 ## Key Points
 
 ### Echo-guided CVC
-- **Indication**：生理監測、[休克](../04_Infection/Shock.md)病患給予大量輸液、高濃度藥物注射
+- **Indication**：生理監測、[休克](../04_Infection/02-Diseases/Shock.md)病患給予大量輸液、高濃度藥物注射
 - **Contraindication**：沒有絕對禁忌症
 - **CVC 尖端位置**：**RA & SVC 交界上方 1–2 cm**
-  - [CXR](../03_Chest/Investigations/Chest_X-Ray判讀.md) landmark：① 與 right main bronchus 平行處 ② 第 6 肋間
+  - [CXR](../03_Chest/04-Investigations/Chest_X-Ray判讀.md) landmark：① 與 right main bronchus 平行處 ② 第 6 肋間
 
 ### Lumbar puncture：Contraindication
 - 不確定的話，puncture 前先做 CT
@@ -23,7 +23,7 @@
 
 ### Lumbar puncture：用途
 - 診斷工具
-  - 腦膜炎（[meningitis](../04_Infection/Meningitis.md)）
+  - 腦膜炎（[meningitis](../04_Infection/02-Diseases/Meningitis.md)）
   - 蛛網膜下腔出血（subarachnoid hemorrhage）
   - 顱內低壓（intracranial hypotension）
   - 癌性腦膜炎（carcinomatous meningitis）
@@ -33,10 +33,10 @@
 - **Indication**
   1. 引流 pleural space 的東西
      1. 血 ⇒ Hemothorax
-     2. 水 ⇒ [pleural effusion](../03_Chest/Diseases/胸水與膿胸.md)
+     2. 水 ⇒ [pleural effusion](../03_Chest/02-Diseases/胸水與膿胸.md)
      3. 乳糜 ⇒ chylothorax
      4. 膿 ⇒ empyema
-     5. 氣 ⇒ [pneumothorax](../03_Chest/Diseases/Pneumothorax.md)：
+     5. 氣 ⇒ [pneumothorax](../03_Chest/02-Diseases/Pneumothorax.md)：
         - large or progressive
         - 呼吸器（→ barotrauma）
         - broncho-pleural fistula

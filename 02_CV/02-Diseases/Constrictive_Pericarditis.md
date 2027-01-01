@@ -7,6 +7,9 @@ status: draft
 
 # Constrictive Pericarditis
 
+> [!summary] 速查｜[[00-Cardiovascular Medicine|心血管總覽]]
+> [[#Diagnosis|診斷]] · [[#Clinical Pearls|臨床重點]] · [[Cardiac_Tamponade|心包填塞]]
+
 ## Key Points
 - 病生理：**Intrathoracic–intracardiac dissociation**
   - 吸氣時 pericardial 壓力下降不如 thoracic 壓力的下降
@@ -18,15 +21,6 @@ status: draft
 - **Kussmaul sign**：吸氣時 JVP 不減反增
 - [EKG](../04-Investigations/EKG判讀.md)：Pericarditis 可見 Spodick sign
 
-## Management
-（待補）
-
-## Medications
-（待補）
-
-## Disposition
-（待補）
-
 ## Clinical Pearls
 - 與 [Cardiac Tamponade](Cardiac_Tamponade.md) 鑑別：tamponade → pulsus paradoxus；constrictive → Kussmaul sign
 
@@ -34,6 +28,8 @@ status: draft
 > ![[Clinical Questions.base#Related Questions]]
 
 > [!example]- Related Notes｜共同連結與引用
+> 依共同連結數排列，供延伸閱讀。可切換 Backlinks 與 Outgoing 查看引用方向。
+>
 > ![[Related.base#Related]]
 
 ## References
