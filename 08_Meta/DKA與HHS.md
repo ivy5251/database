@@ -1,6 +1,22 @@
+---
+aliases: ["DKA", "HHS", "糖尿病酮酸中毒", "高血糖高滲透壓狀態", "Diabetic ketoacidosis", "Hyperosmolar hyperglycemic state", "Euglycemic DKA", "EDKA", "RI line"]
+type: "disease"
+system: ["endocrine"]
+presentation: ["[[意識改變_AMS]]"]
+topics: ["[[低血鉀與鉀離子]]", "[[輸液]]", "[[ABG與酸鹼平衡]]", "[[住院血糖控制]]"]
+status: "reviewing"
+---
+
 # DKA & HHS
 
-## 誘發因子（Heptabase）
+## ⚡ Quick Reference
+
+[[#Diagnosis|診斷標準]] · [[#輸液]] · [[#Insulin]] · [[#鉀離子]] · [[#Sodium bicarbonate（Jusomin）|Bicarbonate]] · [[#DKA 的 order 範例|Order 範例]] · [[#DKA resolution 後怎麼辦？|緩解後處置]] · [[孕婦內科合併症#DKA in Pregnancy|孕婦 DKA]]
+
+
+## Key Points
+
+### 誘發因子（Heptabase）
 - DKA 的誘發因子（**6I**）
   - Insulin deficiency
   - Iatrogenic（類固醇、SGLT2i）
@@ -35,7 +51,10 @@
 
 ![DKA／HHS 診斷標準比較](assets/OBN_DKA_1.png)
 
-## 治療（OBN）
+## Management
+
+本節整理自 OBN。
+
 - 參考：ADA guideline、英國 JBDS guideline（[JBDS DKA guideline 2023](https://abcd.care/sites/default/files/site_uploads/JBDS_Guidelines_Current/JBDS_02_DKA_Guideline_with_QR_code_March_2023.pdf)）
 - ⭐ **絕對不要在 finger show high、沒有 lab data 的病人 bolus RI**
   - 小孩：absolute contraindication，容易 cerebral edema
@@ -75,6 +94,7 @@
 - **Uncomplicated DKA－SC route**：rapid-acting insulin 0.3 U/kg，1 小時後 0.2 U/kg → 之後 0.2 U/kg SC Q2H
 - 第一個小時血糖沒有降 50–70 mg/dL → IV 或 SC insulin bolus 加倍
 - 血糖到 **200 mg/dL** → regular insulin 減到 **0.02–0.05 U/kg/hr** IV，或 rapid-acting insulin 0.1 U/kg SC Q2H；血糖維持 **150–200 mg/dL** 直到 DKA 緩解
+  - ⚠️ 待核對：RI 減量時機不一致，上方成人 DKA 寫血糖到 250 減到 0.05 U/kg/hr，此處寫到 200 減到 0.02–0.05 U/kg/hr。
 - 投影片註解
   - N/S 500 cc + RI 50 U run BW cc/hr；FS Q2H（下次測量少 100 可接受）
   - Euglycemic DKA：FS 正常，可依 mild／moderate／severe 評估；擔心血糖過低，可從 BW/2 開始
@@ -134,6 +154,12 @@
 ## Clinical Pearls
 - 高血糖不會死人，但低血鉀會；finger show high 沒有 lab 不要 bolus RI（OBN）
 - DKA 的 acidosis 比 ketosis 先消失：不酸了但酮體還高，RI 要繼續、繼續 NPO（OBN）
+
+> [!question]- 💭 Questions I've Had
+> ![[Clinical Questions.base#Related Questions]]
+
+> [!example]- Related Notes｜共同連結與引用
+> ![[Related.base#Related]]
 
 ## References
 

@@ -79,12 +79,13 @@ title: Ivy's Emergency Medicine Notes
 > - [[06_Neuro/04-Investigations/00_ Neurologic Exam 神經學檢查|Neurologic Exam 神經學檢查]]
 
 > [!section] Electrolytes & Endocrine 電解質與內分泌
-> - [[Nephrology & Electrolytes|腎臟電解質總覽]]
+> - [[Nephrology & Electrolytes|腎臟電解質總覽]] · [[Endocrinology & Metabolism|內分泌代謝總覽]]
 > - [[08_Meta/DKA與HHS]]
 > - [[07_Nephro/高血鉀]] · [[07_Nephro/低血鉀與鉀離子|低血鉀]]
 > - [[07_Nephro/低血鈉與SIADH]] · [[07_Nephro/高血鈉|高血鈉]]
 > - [[07_Nephro/高血鈣]]
 > - [[08_Meta/低血糖]]
+> - [[Thyroid Storm]] · [[08_Meta/內分泌急症|內分泌急症]]
 > - [[07_Nephro/輸液]]
 
 > [!section] Trauma & Surgery 外傷與外科
