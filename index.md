@@ -4,7 +4,7 @@ title: Ivy's EM Notes
 
 個人急診醫學學習筆記，僅供學習參考。請依最新指引與臨床判斷使用。
 
-## QUICK ACCESS
+## Quick Access
 
 - [[ACLS]]
 - [[插管與氣道]]
@@ -19,7 +19,7 @@ title: Ivy's EM Notes
 - [[POCUS]]
 - [[NIHSS score|NIHSS]]
 
-## CHIEF COMPLAINTS
+## Chief Complaints
 
 - [[胸痛]]
 - [[呼吸困難]]
@@ -34,7 +34,7 @@ title: Ivy's EM Notes
 - [[腹瀉]]
 - [[Hemoptysis 咳血|咳血]]
 
-## PROCEDURES
+## Procedures
 
 - [[插管與氣道|Airway]]
 - [[HFNC]]
@@ -43,7 +43,7 @@ title: Ivy's EM Notes
 - [[Lumbar Puncture|腰椎穿刺]]
 - [[氣切管 Tracheostomy|氣切管]]
 
-## SYSTEMS
+## Systems
 
 - [[00-Resuscitation & Procedures|急救與處置]] *Resuscitation & Procedures*
 - [[00-Cardiovascular Medicine|心血管]] *Cardiovascular*
@@ -58,14 +58,14 @@ title: Ivy's EM Notes
 - [[00-Trauma|外傷]] *Trauma*
 - [[00-Obstetrics & Gynecology|婦產科]] *Obstetrics & Gynecology*
 
-## OTHER TOPICS
+## Other Topics
 
 - [[精神科急診]]
 - [[皮疹與藥物過敏]]
 - [[急診影像注意事項]]
 - [[麻醉重點]]
 
-## RECENTLY UPDATED
+## Recently Updated
 
 ```base
 filters:
@@ -95,7 +95,7 @@ views:
         direction: ASC
 ```
 
-## QUESTIONS I'VE HAD
+## Questions I've Had
 
 ```base
 filters:
@@ -124,7 +124,7 @@ views:
         direction: ASC
 ```
 
-## RESOURCES
+## Resources
 
 - [[Clinical Questions|臨床問題庫]]
 - [[Tintinalli_索引|Tintinalli 索引]]
