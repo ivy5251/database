@@ -27,7 +27,7 @@ status: "reviewing"
 3. **肝指數**上升
 4. **Capillary refilling time**：最快速的評估
 
-### 分類（R1 Checklist：hypovolemic／cardiogenic／obstructive／distributive）
+### 分類（hypovolemic／cardiogenic／obstructive／distributive）
 **Distributive shock**：vasodilation → 血壓低 → 器官灌流不足
 - **Septic shock**
 - [SIRS](https://www.mdcalc.com/calc/1096/sirs-sepsis-septic-shock-criteria)
@@ -37,7 +37,8 @@ status: "reviewing"
 
 Afterload（SVRI）：septic、neurogenic、anaphylactic 低；cardiogenic 高
 
-### Shock 的鑑別診斷（Heptabase）
+### Shock 的鑑別診斷
+
 | | JVD | Pulmonary congestion | 末梢冰冷 |
 |---|---|---|---|
 | Cardiogenic | O | O | O |
@@ -45,10 +46,10 @@ Afterload（SVRI）：septic、neurogenic、anaphylactic 低；cardiogenic 高
 | Obstructive | O | X/O | O |
 | Distributive | X/O | X/O | **X（嚴重時還是會冰冷）** |
 
-### Cardiogenic shock（Heptabase）
+### Cardiogenic shock
 - 可以先想三個：1. Volume　2. Pump　3. Rate
 
-### Hypovolemic shock（Heptabase）
+### Hypovolemic shock
 - **失血**
   - Hemorrhage stage：750 ml 開始心跳加快（Hb 大概掉 1.5）；1500 ml 開始掉血壓
   - 🖼️ 圖片轉錄
