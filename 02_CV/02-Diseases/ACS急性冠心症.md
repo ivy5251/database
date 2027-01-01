@@ -185,6 +185,7 @@ status: draft
 ![Statins 強度與劑量](../assets/OBN_MI用藥_7.png)
 
 🖼️ 圖片轉錄（MI 後常規醫學療法）
+
 | 藥物 | 適應症 | 劑量／給藥 | 避免／注意 |
 |---|---|---|---|
 | **Beta-blocker** | 口服：沒有禁忌證；IV：難治性高血壓或持續缺血且無禁忌 | Metoprolol tartrate 25–50 mg PO Q6–12H，2–3 天後改 BID 或 metoprolol succinate 每日最多 200 mg；Carvedilol 6.25 mg BID，最多 25 mg；Metoprolol tartrate IV 5 mg Q5min，最多 3 劑 | 心衰竭跡象、低輸出狀態、心因性休克風險增加、長期第一度或高度房室節阻滯、反應性氣道疾病 |

@@ -69,6 +69,7 @@ TMA 包含 TTP、HUS、atypical HUS
 ![ITP、TTP、DIC、AIHA 比較](../assets/OBN_Anemia_3.png)
 
 🖼️ 圖片轉錄
+
 | | ITP | TTP | DIC | AIHA |
 |---|---|---|---|---|
 | Hb | − | ↓ | ↓ | ↓ |

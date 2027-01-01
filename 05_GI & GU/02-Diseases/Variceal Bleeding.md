@@ -56,6 +56,7 @@ status: "reviewing"
 ![Somatostatin、Terlipressin、Octreotide 比較](../assets/OBN_GIbleeding_4.png)
 
 🖼️ 圖片轉錄（三種藥比較）
+
 | | Stilamin 3 mg（somatostatin） | Glypressin 1 mg（terlipressin） | Sandostatin 0.1 mg（octreotide） |
 |---|---|---|---|
 | 適應症 | 食道靜脈曲張引起的嚴重急性出血；胃／十二指腸潰瘍或出血性胃炎的嚴重急性出血；胰臟術後併發症預防；胰、膽、腸道瘻管輔助治療 | 出血性食道靜脈曲張；第一型肝腎症候群 | 肢端肥大症；胃腸胰內分泌腫瘤症狀；預防胰臟術後併發症；治療胃食道靜脈曲張出血及預防再出血（國外無此適應症） |

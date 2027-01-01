@@ -62,6 +62,7 @@ status: "reviewing"
 
 ### Croup vs Epiglottitis（Heptabase 圖片，上課翻拍）
 🖼️ 圖片轉錄
+
 | | Croup | Epiglottitis |
 |---|---|---|
 | 年齡 | 6 months – 3 years（peak 1 year） | Classic = 3.5 years, but now seen with teenagers too |

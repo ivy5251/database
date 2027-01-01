@@ -53,17 +53,19 @@ Afterload（SVRI）：septic、neurogenic、anaphylactic 低；cardiogenic 高
 - **失血**
   - Hemorrhage stage：750 ml 開始心跳加快（Hb 大概掉 1.5）；1500 ml 開始掉血壓
   - 🖼️ 圖片轉錄
-    | | Class I | Class II | Class III | Class IV |
-    |---|---|---|---|---|
-    | Blood loss（mL） | Up to 750 | 750–1,500 | 1,500–2,000 | >2,000 |
-    | Blood loss（%） | Up to 15 | 15–30 | 30–40 | 40 |
-    | Heart rate | <100 | >100 | >120 | >140 |
-    | Blood pressure | Normal | Normal | Decreased | Decreased |
-    | Pulse pressure | Normal | Decreased | Decreased | Decreased |
-    | Respiratory rate | 14–20 | 20–30 | 30–40 | >35 |
-    | Urine output（mL/hr） | >30 | 20–30 | 5–15 | Minimal |
-    | Mental status | Normal | Mildly anxious | Anxious and confused | Confused and lethargic |
-    | Fluid replacement | Crystalloid | Crystalloid | Crystalloid and blood | Crystalloid and blood |
+
+| | Class I | Class II | Class III | Class IV |
+|---|---|---|---|---|
+| Blood loss（mL） | Up to 750 | 750–1,500 | 1,500–2,000 | >2,000 |
+| Blood loss（%） | Up to 15 | 15–30 | 30–40 | 40 |
+| Heart rate | <100 | >100 | >120 | >140 |
+| Blood pressure | Normal | Normal | Decreased | Decreased |
+| Pulse pressure | Normal | Decreased | Decreased | Decreased |
+| Respiratory rate | 14–20 | 20–30 | 30–40 | >35 |
+| Urine output（mL/hr） | >30 | 20–30 | 5–15 | Minimal |
+| Mental status | Normal | Mildly anxious | Anxious and confused | Confused and lethargic |
+| Fluid replacement | Crystalloid | Crystalloid | Crystalloid and blood | Crystalloid and blood |
+
 - **血漿流失**：中暑、中毒休克症候群
 - **體液、電解質流失**：acute pancreatitis、嘔吐[腹瀉](../../05_GI%20&%20GU/01-Presentations/腹瀉.md)、HHS/[DKA](../../08_Meta/02-Diseases/DKA與HHS.md)
 

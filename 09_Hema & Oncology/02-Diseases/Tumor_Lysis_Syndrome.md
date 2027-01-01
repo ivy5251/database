@@ -52,6 +52,7 @@ status: "reviewing"
 ![TLS 高尿酸血症治療藥物比較表](../assets/OBN_TLS_3.png)
 
 🖼️ 圖片轉錄（表二：TLS 引起高尿酸血症之治療藥物比較表）
+
 | | Rasburicase | Allopurinol | Febuxostat |
 |---|---|---|---|
 | 作用機轉 | 降低血液中**已存在**的尿酸 | 減少**新合成**的尿酸 | 減少**新合成**的尿酸 |

@@ -96,6 +96,7 @@ status: "reviewing"
 ![JTA HR control](../assets/OBN_ThyroidStorm_7.png)
 
 🖼️ 圖片轉錄（JTA：pulse ≥150 bpm 與嚴重度、死亡率相關）
+
 | | Pulse <150, Killip ≤III | Pulse <150, Killip IV | Pulse ≥150, Killip ≤III | Pulse ≥150, Killip IV |
 |---|---|---|---|---|
 | Af (−) | Landiolol 或 β1-blocker PO（bisoprolol 有心衰竭適應症） | 不需要 | Landiolol | 考慮 landiolol |

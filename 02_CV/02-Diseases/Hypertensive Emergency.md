@@ -24,6 +24,7 @@ status: reviewing
 
 ### HTN crisis 之處置（Heptabase，臨床藥理精要）
 🖼️ 圖片轉錄
+
 | | 目標 | 第一線用藥 | 第二線用藥 |
 |---|---|---|---|
 | HTN emergency（IV 給藥） | 在第一個小時 ↓10%，接下來 2–4 小時 ↓25%。如合併 [aortic dissection](Aortic_Dissection.md) 則需在 20 分鐘內降到 SBP <120 & HR <70 bpm | Labetalol（20–80 mg IVP q10min，↓HR） | Nicardipine 5–15 mg/h；NTG（5–1000 µg/min）；Nitroprusside（0.25–10 µg/kg/min） |

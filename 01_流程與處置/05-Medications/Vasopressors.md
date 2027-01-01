@@ -88,6 +88,7 @@ status: "reviewing"
 ![升壓劑受體作用表](../../04_Infection/assets/OBN_升壓劑_2.png)
 
 🖼️ 圖片轉錄（受體與血行動力學效應）
+
 | Drug | α1 | β1 | β2 | Dopamine | SVR | HR | CO | BP |
 |---|---|---|---|---|---|---|---|---|
 | Phenylephrine | +++ | 0 | 0 | 0 | ↑↑ | ↔/↑ | ↓ | ↑↑ |
